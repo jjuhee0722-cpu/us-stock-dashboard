@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-29T23:57:14+00:00",
+    "generatedAt": "2026-11-30T07:47:35+00:00",
     "source": "Yahoo Finance via yfinance",
     "refreshCadence": "GitHub Actions schedule: every 3 hours",
     "universe": "S&P 500 구성종목 + 주요 ETF + 추가 티커 + 한국 주요 종목/ETF",
@@ -703,9 +703,9 @@
       "Industry": "Auto Manufacturers",
       "Business Summary": "Kia Corporation manufactures and sells vehicles in South Korea, North America, and Europe. The company offers cars, SUVs and MPV, commercial, electric, and hybrid vehicles. It sells its products through a network of dealers. The company was formerly known as Kia Motors Corporation and changed its name to Kia Corporation in January 2021. Kia Corporation was founded in 1944 and is headquartered in Seoul, South Korea.",
       "Currency": "KRW",
-      "Price": 94700.0,
+      "Price": 99000.0,
       "Target Price": 155933.33,
-      "Target Upside(%)": 64.6603273495248,
+      "Target Upside(%)": 57.50841414141412,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 11.4259996,
@@ -713,26 +713,26 @@
       "Gross Margin(%)": 17.922,
       "Profit Margin(%)": 5.662,
       "PER": null,
-      "Forward PER": 4.970885,
+      "Forward PER": 5.1965957,
       "PBR": null,
-      "PSR": 0.30113307,
+      "PSR": 0.3148065,
       "Dividend Yield(%)": 718.0,
       "Revenue Growth(%)": 10.100000000000001,
       "Earnings Growth(%)": -9.700000000000001,
       "Debt/Equity": 3.156,
       "Current Ratio": 1.563,
       "Cash/Debt": 10.928907436257354,
-      "Market Cap": 36805726437376.0,
+      "Market Cap": 38476946866176.0,
       "Total Revenue": 122224124100608.0,
       "Net Income": 6920176926720.0,
       "Free Cashflow": 972822740992.0,
       "52W High": 212500.0,
-      "52W High Gap(%)": -55.43529411764706,
+      "52W High Gap(%)": -53.41176470588236,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 105008.0,
-      "MA200": 140165.5,
-      "One Year Return(%)": -16.929824561403507,
+      "MA50": 104552.0,
+      "MA200": 139890.5,
+      "One Year Return(%)": -11.843276936776492,
       "Valuation": "중립"
     },
     {
@@ -745,9 +745,9 @@
       "Industry": "Semiconductors",
       "Business Summary": "SK hynix Inc. through its subsidiaries, engages in research, develops, manufactures, distributes, and sells semiconductor devices in Korea, China, rest of Asia, the United States, Europe, and internationally. It offers DRAM, such as server memory, graphics memory, mobile memory, PC memory, consumer memory; NAND flash memory; SSD; and MCP products. It also engages in foundry business, produces non-memory semiconductors. The company serves its products for server, networking, mobile, personal computer, consumer, and automotive applications. The company was formerly known as Hynix Semiconductor Inc. and changed its name to SK hynix Inc. in March 2012. SK hynix Inc. was incorporated in 1949 and is headquartered in Icheon-si, South Korea.",
       "Currency": "KRW",
-      "Price": 1110000.0,
+      "Price": 1237000.0,
       "Target Price": 2957152.2,
-      "Target Upside(%)": 166.41010810810815,
+      "Target Upside(%)": 139.0583831851253,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 92.541003,
@@ -755,26 +755,26 @@
       "Gross Margin(%)": 77.380997,
       "Profit Margin(%)": 70.137,
       "PER": null,
-      "Forward PER": 2.0646467,
+      "Forward PER": 2.300872,
       "PBR": null,
-      "PSR": 2.9061804,
+      "PSR": 3.2386894,
       "Dividend Yield(%)": 204.0,
       "Revenue Growth(%)": 327.9,
       "Earnings Growth(%)": 205.10000000000002,
       "Debt/Equity": 5.865,
       "Current Ratio": 3.115,
       "Cash/Debt": 6.3143455742082075,
-      "Market Cap": 782742354657280.0,
+      "Market Cap": 872299402100736.0,
       "Total Revenue": 269337164251136.0,
       "Net Income": 188904590278656.0,
       "Free Cashflow": null,
       "52W High": 2987000.0,
-      "52W High Gap(%)": -62.83896886508202,
+      "52W High Gap(%)": -58.58721124874455,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 1419480.0,
-      "MA200": 1534970.0,
-      "One Year Return(%)": 104.04411764705883,
+      "MA50": 1410420.0,
+      "MA200": 1536620.0,
+      "One Year Return(%)": 129.92565055762083,
       "Valuation": "중립"
     },
     {
@@ -787,9 +787,9 @@
       "Industry": "Consumer Electronics",
       "Business Summary": "LG Corp., through its subsidiaries, operates in the electronics, chemicals, and telecommunication and services sectors. The company offers TVs, home appliances, air solutions, monitors, automotive components and solutions; LG displays, including mobile, IT, TV, and automotive display products. It also provides vehicle sensing, communication, and lighting solutions, as well as substrates for AI and semiconductors, such as FC-BGA. In addition, the company offers advanced materials, and petrochemical and life science products; daily necessities, cosmetics, and beverages; automotive, mobility and IT, and energy storage system batteries; telecommunications services; cable TV and internet services; mobile services as a mobile virtual network operator; and localTV channel that realizes regional values through media. Further, it provides IT solutions and services, including customized system development, strategic consulting, and IT services outsourcing; space solutions; economic analysis, countermeasure preparation, and industrial research and corporate management consulting services; and professional sports management services. LG Corp. was founded in 1947 and is based in Seoul, South Korea.",
       "Currency": "KRW",
-      "Price": 93300.0,
+      "Price": 94300.0,
       "Target Price": 118076.92,
-      "Target Upside(%)": 26.556184351554137,
+      "Target Upside(%)": 25.214125132555676,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 3.141,
@@ -797,26 +797,26 @@
       "Gross Margin(%)": 17.674999,
       "Profit Margin(%)": 8.656,
       "PER": null,
-      "Forward PER": 9.134781,
+      "Forward PER": 9.232688,
       "PBR": null,
-      "PSR": 1.9174709,
+      "PSR": 1.9380226,
       "Dividend Yield(%)": 332.0,
       "Revenue Growth(%)": 2.1999999999999997,
       "Earnings Growth(%)": -34.699999999999996,
       "Debt/Equity": 1.957,
       "Current Ratio": 2.847,
       "Cash/Debt": 5.1205097533725645,
-      "Market Cap": 14387158974464.0,
+      "Market Cap": 14541361512448.0,
       "Total Revenue": 7503195144192.0,
       "Net Income": 634922008576.0,
       "Free Cashflow": 585917857792.0,
       "52W High": 185900.0,
-      "52W High Gap(%)": -49.81172673480366,
+      "52W High Gap(%)": -49.27380311995697,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 100468.0,
-      "MA200": 102617.0,
-      "One Year Return(%)": 18.250950570342205,
+      "MA50": 100068.0,
+      "MA200": 102631.0,
+      "One Year Return(%)": 18.915510718789406,
       "Valuation": "중립"
     },
     {
@@ -829,9 +829,9 @@
       "Industry": "Auto Manufacturers",
       "Business Summary": "Hyundai Motor Company, together with its subsidiaries, manufactures and distributes motor vehicles and parts. The company operates through Vehicle, Finance, and Others segments. It offers cars under the ELANTRA, SONATA, AZERA, i30, ACCENT, i20, and i10 names; eco vehicles under the IONIQ 9, NEXO, PALISADE Hybrid, IONIQ 6, INSTER, IONIQ 5, ELANTRA Hybrid, KONA Hybrid, KONA Electric, TUCSON Hybrid, SANTA FE Hybrid, SONATA Hybrid, AZERA Hybrid, i30 Hybrid, and STARIA Hybrid names; SUVs under the PALISADE, TUCSON, SANTA FE, KONA, and VENUE names; MPVs under the STARIA name; and commercial vehicles under the STARIA, H-1, and H-100 names, as well as N series and N Line series vehicles under various names. The company also provides trucks and vans; vehicle financing, credit card processing, and other financing activities; train manufacturing services and other activities; and marketing, engineering, mobility, logistics, and insurance services, as well as operates a football club. Further, it is involved in research and development, investment, racing team, and real estate development activities. Hyundai Motor Company was incorporated in 1967 and is headquartered in Seoul, South Korea.",
       "Currency": "KRW",
-      "Price": 269000.0,
+      "Price": 282000.0,
       "Target Price": 505100.94,
-      "Target Upside(%)": 87.76986617100371,
+      "Target Upside(%)": 79.1138085106383,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 6.7589999999999995,
@@ -839,26 +839,26 @@
       "Gross Margin(%)": 17.058999999999997,
       "Profit Margin(%)": 4.0560003,
       "PER": null,
-      "Forward PER": 6.5608644,
+      "Forward PER": 6.877932,
       "PBR": null,
-      "PSR": 0.37776217,
+      "PSR": 0.39601833,
       "Dividend Yield(%)": 372.0,
       "Revenue Growth(%)": -3.4000000000000004,
       "Earnings Growth(%)": -25.1,
       "Debt/Equity": 135.353,
       "Current Ratio": 1.363,
       "Cash/Debt": 0.45370046722118307,
-      "Market Cap": 70680456462336.0,
+      "Market Cap": 74096238919680.0,
       "Total Revenue": 187103052824576.0,
       "Net Income": 7589604098048.0,
       "Free Cashflow": -4834884321280.0,
       "52W High": 783000.0,
-      "52W High Gap(%)": -65.64495530012772,
+      "52W High Gap(%)": -63.98467432950192,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 304820.0,
-      "MA200": 457012.5,
-      "One Year Return(%)": 2.8680688336520044,
+      "MA50": 303120.0,
+      "MA200": 455965.0,
+      "One Year Return(%)": 10.805500982318271,
       "Valuation": "중립"
     },
     {
@@ -871,9 +871,9 @@
       "Industry": "Steel",
       "Business Summary": "POSCO Holdings Inc., together with its subsidiaries, operates as an integrated steel producer in Korea and internationally. It operates through six segments: Steel, Trading, Construction, Logistics and Others, Green Materials and Energy, and Others. The company engages in the production, import, sale, and export of steel products, such as hot and cold rolled steel, stainless steel, plates, wire rods, and silicon steel sheets, as well as pig iron, billets, blooms, and slabs; trading of steel and raw materials, textiles, agricultural commodities, and other goods; natural resources development and power generation activities; and planning, designing, and construction of industrial plants, civil engineering projects, and commercial and residential buildings. It is also involved in the manufacture and sale of various energy-related and other industrial materials, including anode and cathode materials for rechargeable batteries; investment business; and provision of alternative environmentally-friendly energy solutions, as well as information technology and operational technology, and integrated logistics services. POSCO Holdings Inc. was incorporated in 1968 and is based in Seoul, South Korea.",
       "Currency": "KRW",
-      "Price": 258500.0,
+      "Price": 259500.0,
       "Target Price": 427142.84,
-      "Target Upside(%)": 65.2390096711799,
+      "Target Upside(%)": 64.60225048169559,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 2.1710001,
@@ -881,26 +881,26 @@
       "Gross Margin(%)": 8.147000499999999,
       "Profit Margin(%)": 1.598,
       "PER": null,
-      "Forward PER": 9.567358,
+      "Forward PER": 9.604369,
       "PBR": null,
-      "PSR": 0.26734918,
+      "PSR": 0.2683834,
       "Dividend Yield(%)": 309.0,
       "Revenue Growth(%)": 10.9,
       "Earnings Growth(%)": -43.4,
       "Debt/Equity": 44.201,
       "Current Ratio": 2.062,
       "Cash/Debt": 0.5412548899613878,
-      "Market Cap": 19547971125248.0,
+      "Market Cap": 19623592329216.0,
       "Total Revenue": 73117749739520.0,
       "Net Income": 1168096362496.0,
       "Free Cashflow": -1776073441280.0,
       "52W High": 542000.0,
-      "52W High Gap(%)": -52.30627306273063,
+      "52W High Gap(%)": -52.12177121771218,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 287220.0,
-      "MA200": 344315.0,
-      "One Year Return(%)": -17.41214057507987,
+      "MA50": 285770.0,
+      "MA200": 343827.5,
+      "One Year Return(%)": -16.019417475728158,
       "Valuation": "중립"
     },
     {
@@ -913,9 +913,9 @@
       "Industry": "Consumer Electronics",
       "Business Summary": "Samsung Electronics Co., Ltd. engages in the consumer electronics, information technology and mobile communications, and device solutions businesses worldwide. The company operates through four divisions: Device eXperience (DX), Device Solutions (DS), SDC, and Harman. The company offers smartphones, tablets, audio sounds, watches, switches, and accessories; TVs, and sound devices; appliances, including refrigerators, washing machines and dryers, vacuum cleaners, cooking appliances, dishwashers, air conditioners, and air purifiers; monitors and memory storage products; displays, and smart and LED signages; and other accessories. It also engages in venture capital investments, cloud services, network devices installation, semiconductor equipment services, digital advertising platforms, marketing, consulting, connected services provider, logistics, financing, and software design activities. In addition, the company provides toll processing and sales of semiconductors and display panels; development and sale of network solutions; manufacture of semiconductors and food; the provision of repair services for electronic devices; and development and supply of semiconductor process defect and quality control software, as well as digital televisions, foundry, system large scale integration (LSI). Further, it provides connected car systems, audio and visual products, enterprise automation solutions, and connected services. The company operates an industrial space. Samsung Electronics Co., Ltd. was incorporated in 1969 and is based in Suwon-si, South Korea.",
       "Currency": "KRW",
-      "Price": 179100.0,
+      "Price": 191700.0,
       "Target Price": 455166.66,
-      "Target Upside(%)": 154.14107202680066,
+      "Target Upside(%)": 137.43696400625979,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 41.577,
@@ -923,26 +923,26 @@
       "Gross Margin(%)": 64.045995,
       "Profit Margin(%)": 35.808997999999995,
       "PER": null,
-      "Forward PER": 2.3112648,
+      "Forward PER": 2.4738665,
       "PBR": null,
-      "PSR": 1.961914,
+      "PSR": 2.099938,
       "Dividend Yield(%)": 1028.0,
       "Revenue Growth(%)": 126.89999999999999,
       "Earnings Growth(%)": 525.8,
       "Debt/Equity": 2.799,
       "Current Ratio": 3.098,
       "Cash/Debt": 12.496072513560215,
-      "Market Cap": 1166286155415552.0,
+      "Market Cap": 1248336405331968.0,
       "Total Revenue": 594463470649344.0,
       "Net Income": 212870843334656.0,
       "Free Cashflow": 118200394055680.0,
       "52W High": 374500.0,
-      "52W High Gap(%)": -52.1762349799733,
+      "52W High Gap(%)": -48.81174899866488,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 225786.0,
-      "MA200": 242095.75,
-      "One Year Return(%)": 73.04347826086956,
+      "MA50": 224650.0,
+      "MA200": 242216.75,
+      "One Year Return(%)": 90.17857142857142,
       "Valuation": "중립"
     },
     {
@@ -955,9 +955,9 @@
       "Industry": "Electrical Equipment & Parts",
       "Business Summary": "Samsung SDI Co., Ltd. manufactures and sells batteries in South Korea, Europe, China, North America, Southeast Asia, and internationally. The company operates through Energy Solutions and Electronic Materials segments. It offers automotive battery, ESS (Energy Storage System), small-sized li-ion battery used in laptops, tablets, mobile phones, smart watches, earbuds, power tools, outdoor power equipment, vacuum cleaners, e-bikes, e-scooters, and robot; automotive batteries; and energy storage systems for use in residential, utility, commercial, and UPS applications. In addition, the company provides electronic materials, including semiconductor products, such as spin-on hardmasks, spin-on dielectrics, chemical mechanical planarization slurry, extreme ultra violet materials, CMOS image sensor color resist, epoxy molding compounds, and photo imageable dielectric; display materials, such as foldable optical clear adhesive, OLED processing protective films, organic light emitting diode materials, thin film encapsulation, and quantum dot; and battery materials, which includes separators. Further, it manufactures and sells cathode active material for rechargeable battery; and invests in new technology venture business. Samsung SDI Co., Ltd. was incorporated in 1970 and is headquartered in Yongin-Si, South Korea.",
       "Currency": "KRW",
-      "Price": 452500.0,
+      "Price": 470500.0,
       "Target Price": 740967.75,
-      "Target Upside(%)": 63.74977900552486,
+      "Target Upside(%)": 57.48517534537725,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 3.971,
@@ -965,26 +965,26 @@
       "Gross Margin(%)": 23.274,
       "Profit Margin(%)": 3.7159999999999997,
       "PER": null,
-      "Forward PER": 25.425274,
+      "Forward PER": 26.436666,
       "PBR": null,
-      "PSR": 2.242052,
+      "PSR": 2.3312385,
       "Dividend Yield(%)": 0.0,
       "Revenue Growth(%)": 52.6,
       "Earnings Growth(%)": 1154.2,
       "Debt/Equity": 34.809,
       "Current Ratio": 1.197,
       "Cash/Debt": 0.4010734111903357,
-      "Market Cap": 35608869208064.0,
+      "Market Cap": 37025352777728.0,
       "Total Revenue": 15882266869760.0,
       "Net Income": 595908689920.0,
       "Free Cashflow": 126409965568.0,
       "52W High": 723000.0,
-      "52W High Gap(%)": -37.41355463347165,
+      "52W High Gap(%)": -34.923928077455045,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 506290.0,
-      "MA200": 496702.5,
-      "One Year Return(%)": 49.339933993399335,
+      "MA50": 504760.0,
+      "MA200": 497182.5,
+      "One Year Return(%)": 57.35785953177257,
       "Valuation": "중립"
     },
     {
@@ -997,36 +997,36 @@
       "Industry": "Aerospace & Defense",
       "Business Summary": "HD Korea Shipbuilding & Offshore Engineering Co., Ltd. engages in shipbuilding and offshore engineering business in South Korea. The company offers ship types, including tankers, container ships, petrochemical carriers, LNG carriers, LNG-FSRUs, LPG carriers, LEG carriers, car carriers, Ro-Pax, Ro-Ro, LNG bunkering carriers, and LCO2 ships; and offshore plant business includes the manufacturing and installation of offshore structures, floating crude oil production facilities, power generation facilities, and other individual equipment units. It also specializes in building various types of special-purpose ships, such as destroyers, frigates, corvettes, logistics support ships, amphibious, minelaying, marine intelligence, surface, rescue, and training ships, support vessels, high-speed boats, and patrol/rescue ships; and engine and machinery division, the company provides heavy and medium engines, propellers, marine axle meters, selective catalytic reduction systems, and methanation catalytic systems. In addition, it develops and supplies photovoltaic modules and systems, solid oxide fuel cells for onshore power generation and marine applications, and solid oxide electrolyzers; gas and green system offerings include Methanol LFSS, Ammonia LFSS, LPG CHS, Re-Liquefaction Unit, Re-Gasifier, and Hi-ALS; and shipbuilding also provides green ship propulsion solutions, including four-stroke marine engines, as well as electric power systems such as batteries and fuel cells to drive propulsion motors without the use of traditional power generation engines. Further, it provides other offerings including equipment such as propellers, shafts, SCR systems, ballast water treatment systems, engine power plants, industrial boilers, solar modules and systems, ITER, industrial cranes, and comprehensive marine system solutions. The company was formerly known as Korea Shipbuilding & Offshore Engineering Co., Ltd. The company was founded in 1972 and is based in Seongnam-si, South Korea.",
       "Currency": "KRW",
-      "Price": 230500.0,
+      "Price": 238500.0,
       "Target Price": 403466.66,
-      "Target Upside(%)": 75.03976572668111,
-      "Opinion Score": null,
-      "Opinion": "의견 없음",
+      "Target Upside(%)": 69.1684109014675,
+      "Opinion Score": 4.0,
+      "Opinion": "매수추천",
       "ROE(%)": 25.823,
       "Operating Margin(%)": 16.372,
       "Gross Margin(%)": 21.288,
       "Profit Margin(%)": 10.262,
       "PER": null,
-      "Forward PER": 3.747811,
+      "Forward PER": 3.877887,
       "PBR": null,
-      "PSR": 0.48647514,
+      "PSR": 0.5033593,
       "Dividend Yield(%)": 677.0,
       "Revenue Growth(%)": 9.3,
       "Earnings Growth(%)": -1.6,
       "Debt/Equity": 12.073,
       "Current Ratio": 1.234,
       "Cash/Debt": 5.68701837432022,
-      "Market Cap": 16299722801152.0,
+      "Market Cap": 16865440038912.0,
       "Total Revenue": 33505767587840.0,
       "Net Income": 3438506409984.0,
       "Free Cashflow": 2674843189248.0,
       "52W High": 488000.0,
-      "52W High Gap(%)": -52.76639344262295,
+      "52W High Gap(%)": -51.127049180327866,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 269270.0,
-      "MA200": 362292.5,
-      "One Year Return(%)": -46.01873536299765,
+      "MA50": 267260.0,
+      "MA200": 361397.5,
+      "One Year Return(%)": -40.81885856079405,
       "Valuation": "중립"
     },
     {
@@ -1039,9 +1039,9 @@
       "Industry": "Aerospace & Defense",
       "Business Summary": "Samsung Heavy Industries Co., Ltd. engages in shipbuilding, offshore, and energy and infra businesses worldwide. The company offers shipbuilding products, including LNG carriers, LNG-FSRU, small LNG carriers/LNG bunkering vessels, VLEC ethane carriers, VLAC ammonia carriers, LCO2, container ships, crude oil tankers, shuttle tankers, arctic shuttle tankers, petroleum carriers/chemical carriers, and wind turbine installation vessels. Its offshore projects include products and services, such as FLNG; floating production, storage, and offloading facility; floating production units (FPU) and TLP; drillships; semi-submersible; jack-up rigs; and fixed offshore platforms. In addition, the company offers digital solutions, including smartship, autonomous operation and ship, and virtual reality technology solutions; smart yard solutions comprising engineering, robotic welding, pipe welding, cargo containment, cable laying, and robotic process automation solutions; design engineering and market research services; and green solutions, such as alternative fuel and CCS technologies, and energy saving devices. Samsung Heavy Industries Co., Ltd. was incorporated in 1974 and is based in Seongnam-si, South Korea.",
       "Currency": "KRW",
-      "Price": 14650.0,
+      "Price": 15100.0,
       "Target Price": 28431.818,
-      "Target Upside(%)": 94.07384300341297,
+      "Target Upside(%)": 88.29018543046357,
       "Opinion Score": null,
       "Opinion": "의견 없음",
       "ROE(%)": 21.974,
@@ -1049,26 +1049,26 @@
       "Gross Margin(%)": 14.973,
       "Profit Margin(%)": 7.374,
       "PER": null,
-      "Forward PER": 8.563161,
+      "Forward PER": 8.826194,
       "PBR": null,
-      "PSR": 1.0323395,
+      "PSR": 1.0640496,
       "Dividend Yield(%)": 0.0,
       "Revenue Growth(%)": 19.6,
       "Earnings Growth(%)": 229.9,
       "Debt/Equity": 32.164,
       "Current Ratio": 0.875,
       "Cash/Debt": 1.5873139209213738,
-      "Market Cap": 12513303330816.0,
+      "Market Cap": 12897671446528.0,
       "Total Revenue": 12121306824704.0,
       "Net Income": 893754998784.0,
       "Free Cashflow": 1504876036096.0,
       "52W High": 35350.0,
-      "52W High Gap(%)": -58.55728429985856,
+      "52W High Gap(%)": -57.28429985855728,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 17598.2,
-      "MA200": 23940.5,
-      "One Year Return(%)": -42.094861660079054,
+      "MA50": 17486.2,
+      "MA200": 23872.75,
+      "One Year Return(%)": -37.603305785123965,
       "Valuation": "중립"
     },
     {
@@ -1081,9 +1081,9 @@
       "Industry": "Auto Parts",
       "Business Summary": "Hyundai Mobis Co.,Ltd engages in the auto parts business in Korea, China, the United States, Europe, and internationally. It operates in two segments, Auto Parts and After-Sales Services. The Auto Parts segment sells auto modules and parts for manufacturing vehicles. The After-Sales Services segment engages in sale of after-sales services parts and accessories. It offers autonomous driving solutions, including driving, parking, in-cabin sensing, and electronic control; and lamps, such as headlamps, rear, small, and grille lamps, as well as lamp parts. The company provides electrification products comprising power conversion, drive, battery, and 48V mild hybrid; safety products consisting of airbag modules and control units; IVI systems, which comprise infotainment head unit, CSD, cluster, HUD, and sound; and braking solutions that include integrated Mobis electronic brake, VEB, MEB, and EPB, as well as steering systems. In addition, it offers chassis modules, cockpit modules, front end modules, and bumpers. The company was formerly known as Hyundai Precision Industry Co., Ltd and changed its name to Hyundai Mobis Co.,Ltd in November 2000. Hyundai Mobis Co.,Ltd was founded in 1977 and is headquartered in Seoul, South Korea.",
       "Currency": "KRW",
-      "Price": 339000.0,
+      "Price": 357000.0,
       "Target Price": 585266.7,
-      "Target Upside(%)": 72.6450442477876,
+      "Target Upside(%)": 63.94025210084033,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 6.7940004,
@@ -1091,26 +1091,26 @@
       "Gross Margin(%)": 14.819999000000001,
       "Profit Margin(%)": 5.2389998,
       "PER": null,
-      "Forward PER": 7.0397096,
+      "Forward PER": 7.4135,
       "PBR": null,
-      "PSR": 0.4798274,
+      "PSR": 0.50530493,
       "Dividend Yield(%)": 192.0,
       "Revenue Growth(%)": 4.6,
       "Earnings Growth(%)": -35.0,
       "Debt/Equity": 4.857,
       "Current Ratio": 2.232,
       "Cash/Debt": 4.566665130363998,
-      "Market Cap": 30232218173440.0,
+      "Market Cap": 31837468491776.0,
       "Total Revenue": 63006444617728.0,
       "Net Income": 3300801118208.0,
       "Free Cashflow": 1523194003456.0,
       "52W High": 822000.0,
-      "52W High Gap(%)": -58.75912408759124,
-      "Above MA50": false,
+      "52W High Gap(%)": -56.56934306569343,
+      "Above MA50": true,
       "Above MA200": false,
-      "MA50": 354730.0,
-      "MA200": 453602.5,
-      "One Year Return(%)": 11.33004926108374,
+      "MA50": 353980.0,
+      "MA200": 453165.0,
+      "One Year Return(%)": 17.627677100494243,
       "Valuation": "중립"
     },
     {
@@ -1123,9 +1123,9 @@
       "Industry": "Engineering & Construction",
       "Business Summary": "Samsung C&T Corporation engages in the engineering and construction, trading and investment, fashion, and resort businesses in South Korea, Europe, the Middle East, Africa, and the Americas. Its engineering and construction business cover building, civil infrastructure, plant, housing construction, electrical testing, commissioning, engineering, operations and maintenance, equipment hire, and calibration services. The company trades in chemicals such as polymers, fertilizers, methanol, general chemical, and mining materials; hot and cold-rolled, stainless steel, coated/colored steel, plates, and wire rods products; energy resources comprising renewable energy, biofuel, hydrogen, LNG power plants, and project organizing; and industrial materials, including component and process chemical, equipment, consumables, ore concentrate, electrolytic copper and precious metals, and battery materials. In addition, the company provides men and women clothing under the GALAXY, BEANPOLE, KUHO, LEBEIGE, and 8 Seconds brand names. Further, it engages in theme park, water park, golf club, and landscaping business. The company was formerly known as Cheil Industries Inc. and changed its name to Samsung C&T Corporation in September 2015. Samsung C&T Corporation was founded in 1938 and is headquartered in Seoul, South Korea.",
       "Currency": "KRW",
-      "Price": 259000.0,
+      "Price": 276000.0,
       "Target Price": 500000.0,
-      "Target Upside(%)": 93.05019305019304,
+      "Target Upside(%)": 81.15942028985508,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 6.0249999999999995,
@@ -1133,26 +1133,26 @@
       "Gross Margin(%)": 18.448,
       "Profit Margin(%)": 6.1479997,
       "PER": null,
-      "Forward PER": 10.923011,
+      "Forward PER": 11.639966,
       "PBR": null,
-      "PSR": 0.9355463,
+      "PSR": 0.9969528,
       "Dividend Yield(%)": 108.0,
       "Revenue Growth(%)": 18.3,
       "Earnings Growth(%)": -1.5,
       "Debt/Equity": 3.737,
       "Current Ratio": 1.488,
       "Cash/Debt": 1.8988448287479827,
-      "Market Cap": 42381508345856.0,
+      "Market Cap": 45163304976384.0,
       "Total Revenue": 45301347909632.0,
       "Net Income": 2762969710592.0,
       "Free Cashflow": 1293375242240.0,
       "52W High": 565000.0,
-      "52W High Gap(%)": -54.15929203539823,
+      "52W High Gap(%)": -51.1504424778761,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 303440.0,
-      "MA200": 344837.5,
-      "One Year Return(%)": 11.879049676025911,
+      "MA50": 302020.0,
+      "MA200": 344642.5,
+      "One Year Return(%)": 21.85430463576159,
       "Valuation": "중립"
     },
     {
@@ -1165,9 +1165,9 @@
       "Industry": "Insurance - Life",
       "Business Summary": "Samsung Life Insurance Co., Ltd., together with its subsidiaries, engages in the life insurance business to corporate and individual customers in South Korea and internationally. The company operates through Domestic Insurance; Credit Card Service, Installment Financing and Leasing; and Overseas segments. It also offers various loan products for companies, household, and stocks and bonds, as well as mortgage loans; and retirement pension, funds, and asset management services. The company was formerly known as Dongbang Life Insurance and changed its name to Samsung Life Insurance Co., Ltd. in July 1989. Samsung Life Insurance Co., Ltd. was founded in 1957 and is headquartered in Seoul, South Korea.",
       "Currency": "KRW",
-      "Price": 235500.0,
+      "Price": 261500.0,
       "Target Price": 369705.88,
-      "Target Upside(%)": 56.98763481953291,
+      "Target Upside(%)": 41.37892160611856,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 3.2649999999999997,
@@ -1175,26 +1175,26 @@
       "Gross Margin(%)": 44.134,
       "Profit Margin(%)": 8.924999999999999,
       "PER": null,
-      "Forward PER": 8.433022,
+      "Forward PER": 9.364056,
       "PBR": null,
-      "PSR": 1.3469626,
+      "PSR": 1.4956717,
       "Dividend Yield(%)": 225.0,
       "Revenue Growth(%)": 63.3,
       "Earnings Growth(%)": -9.1,
       "Debt/Equity": 21.298,
       "Current Ratio": 42.578,
       "Cash/Debt": 11.602370020479176,
-      "Market Cap": 42289862803456.0,
+      "Market Cap": 46958806827008.0,
       "Total Revenue": 31396464689152.0,
       "Net Income": 2802190123008.0,
       "Free Cashflow": -133065988898816.0,
       "52W High": 516500.0,
-      "52W High Gap(%)": -54.404646660212975,
-      "Above MA50": false,
+      "52W High Gap(%)": -49.37076476282671,
+      "Above MA50": true,
       "Above MA200": false,
-      "MA50": 259260.0,
-      "MA200": 285665.0,
-      "One Year Return(%)": 53.52020860495437,
+      "MA50": 258780.0,
+      "MA200": 286041.0,
+      "One Year Return(%)": 70.0260078023407,
       "Valuation": "중립"
     },
     {
@@ -1207,9 +1207,9 @@
       "Industry": "Specialty Industrial Machinery",
       "Business Summary": "Doosan Enerbility Co., Ltd. operates as an energy company in South Korea, the Americas, Asia, the Middle East, Europe, and internationally. The company offers new energy solutions, including wind power solutions, gas turbines for power generation, small modular reactors, hydrogen energy, and energy storage systems. It also engages in the manufacture of power generation equipment, including boilers, turbines, and generators; engineering, procurement, and construction of thermal power plants; general construction; seawater desalination; 3D printing technology; and castings and forgings for power plants, marine vessels, steelworks, molds and tool steel, and other various industrial facilities. In addition, it is involved in construction works, including roads, railways, bridges, industrial complexes and ports, multipurpose buildings, apartments, business facilities, educational and research facilities, and thermal and combined cycle power plants. Further, the company provides professional and financial investment services, software and system engineering, and construction equipment; produces and sells fuel cells; and operates resort and golf clubs. Doosan Enerbility Co., Ltd. was incorporated in 1962 and is headquartered in Changwon-si, South Korea.",
       "Currency": "KRW",
-      "Price": 43900.0,
+      "Price": 46800.0,
       "Target Price": 107980.63,
-      "Target Upside(%)": 145.96954441913442,
+      "Target Upside(%)": 130.72784188034188,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 3.032,
@@ -1217,26 +1217,26 @@
       "Gross Margin(%)": 17.416,
       "Profit Margin(%)": 1.189,
       "PER": null,
-      "Forward PER": 45.633167,
+      "Forward PER": 48.64766,
       "PBR": null,
-      "PSR": 1.5336152,
+      "PSR": 1.6349245,
       "Dividend Yield(%)": 0.0,
       "Revenue Growth(%)": 14.7,
       "Earnings Growth(%)": null,
       "Debt/Equity": 64.85,
       "Current Ratio": 0.997,
       "Cash/Debt": 0.3525578548453862,
-      "Market Cap": 28057930825728.0,
+      "Market Cap": 29911414734848.0,
       "Total Revenue": 18295287709696.0,
       "Net Income": 217454002176.0,
       "Free Cashflow": -42930626560.0,
       "52W High": 139200.0,
-      "52W High Gap(%)": -68.46264367816092,
+      "52W High Gap(%)": -66.37931034482759,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 61819.0,
-      "MA200": 86333.25,
-      "One Year Return(%)": -43.427835051546396,
+      "MA50": 61031.0,
+      "MA200": 86111.25,
+      "One Year Return(%)": -37.516688918558074,
       "Valuation": "중립"
     },
     {
@@ -1249,9 +1249,9 @@
       "Industry": "Internet Content & Information",
       "Business Summary": "NAVER Corporation, together with its subsidiaries, provides online search portal and information services in South Korea and internationally. It is involved in the electronic financial; film and audio content production and distribution; Webtoon service development and operation; language learning application development; monitoring and advertisement operation; mobile service operation; trading platform operation; clothes, accessories, and news distribution; web novel platform support; and e-commerce businesses. In addition, the company engages in the provision of cloud service management, business support, workforce supply, and employee dispatch; camera and communication application development service; groupware service operation and distribution; exhibition and performance planning; new technology development and research; global business support; software consulting, development, and distribution; IT investment and research; online live broadcast service and local marketing; contents production and reinforcement; IT infrastructure operation; commerce platform; and customer center operation businesses. NAVER Corporation was formerly known as NHN Corporation. The company was founded in 1999 and is based in Seongnam-si, South Korea.",
       "Currency": "KRW",
-      "Price": 163400.0,
+      "Price": 164200.0,
       "Target Price": 273551.72,
-      "Target Upside(%)": 67.41231334149325,
+      "Target Upside(%)": 66.59666260657733,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 5.3990003,
@@ -1259,26 +1259,26 @@
       "Gross Margin(%)": 100.0,
       "Profit Margin(%)": 12.76,
       "PER": null,
-      "Forward PER": 12.46082,
+      "Forward PER": 12.521828,
       "PBR": null,
-      "PSR": 1.9224807,
+      "PSR": 1.9318932,
       "Dividend Yield(%)": 161.0,
       "Revenue Growth(%)": 10.7,
       "Earnings Growth(%)": -45.1,
       "Debt/Equity": 17.282,
       "Current Ratio": 1.472,
       "Cash/Debt": 1.6326069732947146,
-      "Market Cap": 25563735523328.0,
+      "Market Cap": 25688895651840.0,
       "Total Revenue": 13297264885760.0,
       "Net Income": 1676013469696.0,
       "Free Cashflow": 418422620160.0,
       "52W High": 304000.0,
-      "52W High Gap(%)": -46.25,
+      "52W High Gap(%)": -45.98684210526316,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 180754.0,
-      "MA200": 208791.0,
-      "One Year Return(%)": -35.02982107355865,
+      "MA50": 179918.0,
+      "MA200": 208267.0,
+      "One Year Return(%)": -32.427983539094654,
       "Valuation": "중립"
     },
     {
@@ -1291,9 +1291,9 @@
       "Industry": "Internet Content & Information",
       "Business Summary": "Kakao Corp. operates mobile and online platforms in South Korea. The company offers Kakao Pay, a financial service solution; Kakao Bank, a banking solution; Kakao Mobility for mobility services; Kakao Style, a lifestyle solution; Kakao Entertainment, a solution for entertainment industry; Kakao Games, a solution for the gaming industry; Kakao piccoma, a content service platform; Kakao Brain, an artificial intelligence solution; Kakao Enterprise, a cloud service solution; and Kakao Healthcare, a mobile-based personal healthcare solution. It also provides Linkagelab, a workplace for individuals with disabilities; investment services in start-ups under the Kakao Investment name; and various solutions under the KakaoTalk, Kakao Business Service, Daum, Kakao Ventures, and Kakao Map names. The company was formerly known as Daum Kakao Corp. and changed its name to Kakao Corp. in October 2015. Kakao Corp. was founded in 1995 and is headquartered in Jeju-si, South Korea.",
       "Currency": "KRW",
-      "Price": 31050.0,
+      "Price": 31500.0,
       "Target Price": 44015.383,
-      "Target Upside(%)": 41.75646698872786,
+      "Target Upside(%)": 39.731374603174615,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 3.739,
@@ -1301,26 +1301,26 @@
       "Gross Margin(%)": 93.321,
       "Profit Margin(%)": 4.427,
       "PER": null,
-      "Forward PER": 17.324688,
+      "Forward PER": 17.57577,
       "PBR": null,
-      "PSR": 1.5806055,
+      "PSR": 1.6035129,
       "Dividend Yield(%)": 24.0,
       "Revenue Growth(%)": 6.3,
       "Earnings Growth(%)": 28.4,
       "Debt/Equity": 20.927,
       "Current Ratio": 1.576,
       "Cash/Debt": 3.883766478864981,
-      "Market Cap": 13591401988096.0,
+      "Market Cap": 13788379086848.0,
       "Total Revenue": 8598857973760.0,
       "Net Income": 559880732672.0,
       "Free Cashflow": 1172777861120.0,
       "52W High": 64500.0,
-      "52W High Gap(%)": -51.860465116279066,
+      "52W High Gap(%)": -51.162790697674424,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 31710.0,
-      "MA200": 40509.75,
-      "One Year Return(%)": -47.98994974874372,
+      "MA50": 31650.0,
+      "MA200": 40371.25,
+      "One Year Return(%)": -47.05882352941176,
       "Valuation": "중립"
     },
     {
@@ -1333,9 +1333,9 @@
       "Industry": "Chemicals",
       "Business Summary": "LG Chem, Ltd., together with its subsidiaries, operates as a chemical company in Korea, China, Asia/Oceania, the United States, Europe, and internationally. It offers ethylene-based synthetic resin products, such as ethylene vinyl acetate, high density polyethylene, low density polyethylene, linear low-density polyethylene, polyolefin elastomer, polyvinyl chloride, metallocene PE, and UNIQABLE, a recyclable all-PE packaging solution; and styrene-based synthetic resin, including acrylonitrile butadiene styrene, acrylonitrile styrene acrylate, expandable polystyrene, polystyrene, styrene acrylonitrile copolymer. The company also provides polycarbonate, a benzene-based synthetic resin product; polypropylene, a propylene-based synthetic resin; superabsorbent polymer; butadiene rubber, nitrile butadiene rubber, nitrile butadiene rubber latex, styrene butadiene latex, and solution styrene butadiene rubber; caustic soda; plasticizer; and base oil. In addition, it offers bisphenol A; acrylate, alcohol, isopropyl alcohol, methacrylate butadiene styrene, neopentyl glycol, and styrene butadiene styrene; aerogel; anode binder and carbon nanotube; KEYFLEX BT, KEYFLEX TO, LUCEL, LUCON, LUMID/LUXY, LUMILOY, LUMIPLAS, LUPOL, LUPOS, LUPOX/LUMAX, LUPOY, and LUSEP high-performance plastics; display materials; adhesives for automotive bodyshop and cathode material paintshop, cathode material, dispersant for conductive agent, flame barrier material, and separators. Further, the company provides semiconductor materials and automobiles materials; life science products for arthritis, diabetes, growth hormone, fertility, anemia, anti-adhesive agent, antimicrobials, bovine somatotropin, vaccines, and crop protection agents. LG Chem, Ltd. was founded in 1947 and is headquartered in Seoul, South Korea.",
       "Currency": "KRW",
-      "Price": 220500.0,
+      "Price": 223500.0,
       "Target Price": 361217.4,
-      "Target Upside(%)": 63.81741496598641,
+      "Target Upside(%)": 61.61852348993288,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": -8.299,
@@ -1343,26 +1343,26 @@
       "Gross Margin(%)": 16.497999999999998,
       "Profit Margin(%)": -4.401,
       "PER": null,
-      "Forward PER": 10.410595,
+      "Forward PER": 10.552236,
       "PBR": null,
-      "PSR": 0.33318648,
+      "PSR": 0.33771962,
       "Dividend Yield(%)": 91.0,
       "Revenue Growth(%)": 34.0,
       "Earnings Growth(%)": null,
       "Debt/Equity": 81.585,
       "Current Ratio": 1.293,
       "Cash/Debt": 0.2588177481480713,
-      "Market Cap": 17259660574720.0,
+      "Market Cap": 17494486024192.0,
       "Total Revenue": 51801806077952.0,
       "Net Income": -2941276913664.0,
       "Free Cashflow": -7630884438016.0,
       "52W High": 437500.0,
-      "52W High Gap(%)": -49.6,
+      "52W High Gap(%)": -48.91428571428571,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 243142.0,
-      "MA200": 297750.5,
-      "One Year Return(%)": -44.24778761061947,
+      "MA50": 242182.0,
+      "MA200": 297335.5,
+      "One Year Return(%)": -39.91935483870967,
       "Valuation": "중립"
     },
     {
@@ -1375,9 +1375,9 @@
       "Industry": "Banks - Regional",
       "Business Summary": "Shinhan Financial Group Co., Ltd. provides financial products and services in South Korea and overseas. It offers credit, lending and receiving deposits; credit cards, short-term and long-term card loan services, installment financing, and leases; securities trading, consignment trading, and underwriting; life and non-life insurance business; facility rental and new technology business financing; and real estate trust, investment advisory services, venture business investment, and other businesses. Shinhan Financial Group Co., Ltd. was founded in 1982 and is based in Seoul, South Korea.",
       "Currency": "KRW",
-      "Price": 83900.0,
+      "Price": 85400.0,
       "Target Price": 130122.73,
-      "Target Upside(%)": 55.09264600715136,
+      "Target Upside(%)": 52.36853629976581,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 9.193,
@@ -1385,26 +1385,26 @@
       "Gross Margin(%)": 0.0,
       "Profit Margin(%)": 33.361000000000004,
       "PER": null,
-      "Forward PER": 6.32846,
+      "Forward PER": 6.441603,
       "PBR": null,
-      "PSR": 2.3396437,
+      "PSR": 2.381473,
       "Dividend Yield(%)": 369.0,
       "Revenue Growth(%)": 1.0,
       "Earnings Growth(%)": 15.6,
       "Debt/Equity": null,
       "Current Ratio": null,
       "Cash/Debt": 0.8166955904508335,
-      "Market Cap": 38838294544384.0,
+      "Market Cap": 39532661571584.0,
       "Total Revenue": 16600088444928.0,
       "Net Income": 5338659028992.0,
       "Free Cashflow": null,
       "52W High": 116500.0,
-      "52W High Gap(%)": -27.982832618025753,
+      "52W High Gap(%)": -26.69527896995708,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 94538.0,
-      "MA200": 98523.5,
-      "One Year Return(%)": 7.15197956577267,
+      "MA50": 94002.0,
+      "MA200": 98510.5,
+      "One Year Return(%)": 7.15181932245923,
       "Valuation": "중립"
     },
     {
@@ -1417,9 +1417,9 @@
       "Industry": "Consumer Electronics",
       "Business Summary": "LG Electronics Inc., together with its subsidiaries, manufactures and sells consumer and commercial products in South Korea and internationally. It operates through the Home Appliance & Air Solution, Home Entertainment, Vehicle Component Solutions, Business Solutions, LG Innotek Co., Ltd. (Innotek), and Other segments. The Home Appliance & Air Solution segment provides refrigerators, washing machines, vacuum cleaners, and residential and commercial air conditioners. Its Home Entertainment segment offers televisions and digital media products. The Vehicle Component Solutions segment designs and manufactures automobile parts. Its Business Solutions segment provides monitors, PCs, information displays, and other products. The Innotek segment offers optics solutions, substrate materials, and automotive components, as well as camera modules and motors/sensors. Its Other segment engages in equipment production and other activities. The company was formerly known as GoldStar and changed its name to LG Electronics Inc. in 1995. LG Electronics Inc. was founded in 1958 and is headquartered in Seoul, South Korea.",
       "Currency": "KRW",
-      "Price": 144800.0,
+      "Price": 154500.0,
       "Target Price": 237846.16,
-      "Target Upside(%)": 64.25839779005524,
+      "Target Upside(%)": 53.94573462783172,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 6.271,
@@ -1427,26 +1427,26 @@
       "Gross Margin(%)": 24.587,
       "Profit Margin(%)": 1.385,
       "PER": null,
-      "Forward PER": 8.963224,
+      "Forward PER": 9.563662,
       "PBR": null,
-      "PSR": 0.27268508,
+      "PSR": 0.29095197,
       "Dividend Yield(%)": 93.0,
       "Revenue Growth(%)": 8.9,
       "Earnings Growth(%)": 72.89999999999999,
       "Debt/Equity": 44.29,
       "Current Ratio": 1.244,
       "Cash/Debt": 0.6309821567506404,
-      "Market Cap": 25967781216256.0,
+      "Market Cap": 27707335245824.0,
       "Total Revenue": 95229927489536.0,
       "Net Income": 1228388958208.0,
       "Free Cashflow": 1536259129344.0,
       "52W High": 438000.0,
-      "52W High Gap(%)": -66.94063926940639,
+      "52W High Gap(%)": -64.72602739726028,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 167474.0,
-      "MA200": 170275.5,
-      "One Year Return(%)": 69.55503512880563,
+      "MA50": 166524.0,
+      "MA200": 170546.5,
+      "One Year Return(%)": 80.91334894613583,
       "Valuation": "중립"
     },
     {
@@ -1459,9 +1459,9 @@
       "Industry": "Biotechnology",
       "Business Summary": "Celltrion, Inc., a biopharmaceutical company, engages in the development, production, and sale of development, production, and sale of medicinal products. It offers biosimilars, including Remsima for rheumatoid arthritis and inflammatory bowel disease; Truxima for non-hodgkin's lymphoma and chronic lymphocytic leukemia; Herzuma for metastatic breast and gastric cancer; Remsima SC and Yuflyma for rheumatoid arthritis and inflammatory bowel disease; Vegzelma for metastatic colorectal cancer and non-small cell lung cancer; Omlyclo for Asthma and urticaria; Eydenzelt for diabetic macular edema and wet age-related macular degeneration; Steqeyma for psoriasis and inflammatory bowel disease; Stoboclo/Osenvelt for osteoporosis; Avtozma for rheumatoid arthritis and active systemic juvenile idiopathic arthritis; Zymfentra for inflammatory bowel disease; and Regkirona for COVID-19, as well as CT-G07 for HIV/AIDS and Donerion Patch for Alzheimer's dementia symptoms. The company is also developing biosimilars, which are in Phase 3 clinical trials include CT-P44 for multiple myeloma, CT-P51 for melanoma and lung cancer, CT-P53 for multiple sclerosis, and CT-P55 for psoriasis, as well as CT-G20 for hypertrophic cardiomyopathy. It distributes its products in approximately 100 countries, including the United States and Europe. The company was founded in 2002 and is headquartered in Incheon, South Korea.",
       "Currency": "KRW",
-      "Price": 221000.0,
+      "Price": 221500.0,
       "Target Price": 282636.38,
-      "Target Upside(%)": 27.889764705882357,
+      "Target Upside(%)": 27.601074492099322,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 7.738,
@@ -1469,26 +1469,26 @@
       "Gross Margin(%)": 61.687999999999995,
       "Profit Margin(%)": 24.240999,
       "PER": null,
-      "Forward PER": 27.581682,
+      "Forward PER": 27.644083,
       "PBR": null,
-      "PSR": 9.235574,
+      "PSR": 9.256469,
       "Dividend Yield(%)": 32.0,
       "Revenue Growth(%)": 53.1,
       "Earnings Growth(%)": -77.2,
       "Debt/Equity": 21.753,
       "Current Ratio": 1.361,
       "Cash/Debt": 0.3176878850468153,
-      "Market Cap": 50282008412160.0,
+      "Market Cap": 50395770519552.0,
       "Total Revenue": 5444383801344.0,
       "Net Income": 1319798177792.0,
       "Free Cashflow": 311951523840.0,
       "52W High": 239047.62,
-      "52W High Gap(%)": -7.549801165140235,
+      "52W High Gap(%)": -7.3406378193600075,
       "Above MA50": true,
       "Above MA200": true,
-      "MA50": 194488.0,
-      "MA200": 190656.285625,
-      "One Year Return(%)": 25.296975713346328,
+      "MA50": 195368.0,
+      "MA200": 190775.690390625,
+      "One Year Return(%)": 25.174923478704358,
       "Valuation": "중립"
     },
     {
@@ -1501,7 +1501,7 @@
       "Industry": null,
       "Business Summary": null,
       "Currency": "KRW",
-      "Price": 76705.0,
+      "Price": 81665.0,
       "Target Price": null,
       "Target Upside(%)": null,
       "Opinion Score": null,
@@ -1525,12 +1525,12 @@
       "Net Income": null,
       "Free Cashflow": null,
       "52W High": 152455.0,
-      "52W High Gap(%)": -49.68679282411203,
+      "52W High Gap(%)": -46.4333737824276,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 92426.5,
-      "MA200": 101961.375,
-      "One Year Return(%)": 35.82115980522356,
+      "MA50": 91974.3,
+      "MA200": 101978.25,
+      "One Year Return(%)": 46.945569050832205,
       "Valuation": "비싼 편"
     },
     {
@@ -1543,9 +1543,9 @@
       "Industry": null,
       "Business Summary": null,
       "Currency": "KRW",
-      "Price": 72900.0,
+      "Price": 75300.0,
       "Target Price": 45000.0,
-      "Target Upside(%)": -38.27160493827161,
+      "Target Upside(%)": -40.23904382470119,
       "Opinion Score": null,
       "Opinion": "의견 없음",
       "ROE(%)": null,
@@ -1562,17 +1562,17 @@
       "Debt/Equity": null,
       "Current Ratio": null,
       "Cash/Debt": null,
-      "Market Cap": 9875469893632.0,
+      "Market Cap": 10200588222464.0,
       "Total Revenue": null,
       "Net Income": null,
       "Free Cashflow": null,
       "52W High": 190000.0,
-      "52W High Gap(%)": -61.63157894736842,
+      "52W High Gap(%)": -60.36842105263158,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 76776.0,
-      "MA200": 111670.0,
-      "One Year Return(%)": -10.989010989010994,
+      "MA50": 76594.0,
+      "MA200": 111197.5,
+      "One Year Return(%)": -19.032258064516128,
       "Valuation": "비싼 편"
     },
     {
@@ -1585,9 +1585,9 @@
       "Industry": "Banks - Regional",
       "Business Summary": "Hana Financial Group Inc., through its subsidiaries, provides financial services in South Korea, Hong Kong, Singapore, the United States, Japan, China, Indonesia, the United Kingdom, Canada, and internationally. It operates through five segments: Banking, Securities, Credit Card, Capital Financing, and Others. The company engages in banking services; financial investments; credit card business; installment credit financing; real estate trust; system development service; mutual savings banking; life and non-life insurance; transfer agent; asset management; investment and management service for non-performing loan asset-backed securities; private placed fund; trust account; special purpose vehicle; and trust and collective investment. It is also involved in seafood processing; payment processing; technology financial; asset securitization; other financial; real estate; and elderly care and welfare facilities businesses. The company was founded in 1971 and is headquartered in Seoul, South Korea.",
       "Currency": "KRW",
-      "Price": 118200.0,
+      "Price": 118600.0,
       "Target Price": 163500.0,
-      "Target Upside(%)": 38.3248730964467,
+      "Target Upside(%)": 37.858347386172,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": null,
@@ -1595,26 +1595,26 @@
       "Gross Margin(%)": 0.0,
       "Profit Margin(%)": 32.027,
       "PER": null,
-      "Forward PER": 6.6640906,
+      "Forward PER": 6.6866426,
       "PBR": null,
-      "PSR": 2.4111035,
+      "PSR": 2.419263,
       "Dividend Yield(%)": 409.0,
       "Revenue Growth(%)": 8.4,
       "Earnings Growth(%)": null,
       "Debt/Equity": null,
       "Current Ratio": null,
       "Cash/Debt": 0.9186184100883285,
-      "Market Cap": 31572076003328.0,
+      "Market Cap": 31678919606272.0,
       "Total Revenue": 13094451412992.0,
       "Net Income": 4026806042624.0,
       "Free Cashflow": null,
       "52W High": 142500.0,
-      "52W High Gap(%)": -17.052631578947363,
+      "52W High Gap(%)": -16.771929824561404,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 124036.0,
-      "MA200": 122914.0,
-      "One Year Return(%)": 26.688102893890676,
+      "MA50": 123656.0,
+      "MA200": 122956.0,
+      "One Year Return(%)": 25.635593220338993,
       "Valuation": "중립"
     },
     {
@@ -1627,7 +1627,7 @@
       "Industry": null,
       "Business Summary": null,
       "Currency": "KRW",
-      "Price": 87585.0,
+      "Price": 93010.0,
       "Target Price": null,
       "Target Upside(%)": null,
       "Opinion Score": null,
@@ -1651,12 +1651,12 @@
       "Net Income": null,
       "Free Cashflow": null,
       "52W High": 188760.0,
-      "52W High Gap(%)": -53.599809281627465,
+      "52W High Gap(%)": -50.725789362152994,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 113118.7,
-      "MA200": 122037.8,
-      "One Year Return(%)": 57.201830745759665,
+      "MA50": 112525.0,
+      "MA200": 122058.95,
+      "One Year Return(%)": 65.66034375278298,
       "Valuation": "비싼 편"
     },
     {
@@ -1669,9 +1669,9 @@
       "Industry": "Oil & Gas Refining & Marketing",
       "Business Summary": "SK Innovation Co., Ltd., together with its subsidiaries, engages in the development, production, and sale of petroleum, natural gas, petrochemical, lubricants, and base oil products in South Korea, Asia, Europe, the United States, and internationally. The company operates through Energy & Chemicals, Battery & Materials, E&S, and Others segments. The company is also involved in insurance, power, district energy, renewable, city gas, LNG, manufacturing, trading, and oil exploration businesses; storage and sale of petroleum products; manufacturing of industrial gas and separator for secondary batteries; operating gas station and sports club; selling asphalt; issuance and redemption of floating securities; evaluation, certification, manufacturing, and selling of lithium battery; collection and disposal of waste batteries; battery separators; invests in carbon capture and storage, as well as in equity; and installation of electric wire. In addition, it provides business consulting, resource development, information and communication, transporting, and software development services. Further, the company offers energy solutions and operates in hydrogen industry. The company was formerly known as SK Energy Co., Ltd. and changed its name to SK Innovation Co., Ltd. in January 2011. SK Innovation Co., Ltd. was founded in 1962 and is headquartered in Seoul, South Korea.",
       "Currency": "KRW",
-      "Price": 96000.0,
+      "Price": 97400.0,
       "Target Price": 187631.58,
-      "Target Upside(%)": 95.44956249999998,
+      "Target Upside(%)": 92.64022587268992,
       "Opinion Score": null,
       "Opinion": "의견 없음",
       "ROE(%)": -0.40800000000000003,
@@ -1679,26 +1679,26 @@
       "Gross Margin(%)": 13.211,
       "Profit Margin(%)": 1.5070000000000001,
       "PER": null,
-      "Forward PER": 7.9395714,
+      "Forward PER": 8.055357,
       "PBR": null,
-      "PSR": 0.16130337,
+      "PSR": 0.16365571,
       "Dividend Yield(%)": 0.0,
       "Revenue Growth(%)": 39.7,
       "Earnings Growth(%)": null,
       "Debt/Equity": 97.458,
       "Current Ratio": 1.132,
       "Cash/Debt": 0.3774264540496645,
-      "Market Cap": 16336172351488.0,
+      "Market Cap": 16574408818688.0,
       "Total Revenue": 101276075425792.0,
       "Net Income": 1969778327552.0,
       "Free Cashflow": 182485958656.0,
       "52W High": 165400.0,
-      "52W High Gap(%)": -41.958887545344616,
+      "52W High Gap(%)": -41.112454655380894,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 130392.0,
-      "MA200": 121766.0,
-      "One Year Return(%)": -17.525773195876294,
+      "MA50": 129506.0,
+      "MA200": 121705.5,
+      "One Year Return(%)": -15.008726003490402,
       "Valuation": "중립"
     },
     {
@@ -1711,7 +1711,7 @@
       "Industry": null,
       "Business Summary": null,
       "Currency": "KRW",
-      "Price": 76520.0,
+      "Price": 81505.0,
       "Target Price": null,
       "Target Upside(%)": null,
       "Opinion Score": null,
@@ -1735,12 +1735,12 @@
       "Net Income": null,
       "Free Cashflow": null,
       "52W High": 152560.0,
-      "52W High Gap(%)": -49.84268484530676,
+      "52W High Gap(%)": -46.575117986366024,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 92475.2,
-      "MA200": 102024.575,
-      "One Year Return(%)": 35.32584667079317,
+      "MA50": 92012.3,
+      "MA200": 102040.7,
+      "One Year Return(%)": 46.53901474289823,
       "Valuation": "비싼 편"
     },
     {
@@ -1753,9 +1753,9 @@
       "Industry": "Banks - Regional",
       "Business Summary": "KB Financial Group Inc. provides financial products and services in South Korea, the United States, New Zealand, China, Cambodia, the United Kingdom, Indonesia, and internationally. The company offers deposit products, such as demand and time deposits, certificates of deposit, foreign currency deposits, and savings deposits for housing subscription; loan products, including mortgage loans to finance home purchases, construction, improvements, or rentals; and home equity loans, overdraft loans, and other consumer loans. It also provides debit and credit cards; working capital loans and facility loans; mortgage loans to home builders or developers; securities underwriting; financing and financial advisory services for mergers and acquisitions; project finance and financial advisory services for social overhead capital projects such as highway, port, power, water, and sewage projects; financing and financial advisory services for real estate development projects; and structured finance. In addition, the company offers brokerage services for stocks, futures, options, equity, derivative-linked securities, and debt instruments; foreign exchange services and derivatives dealing; import and export-related services; offshore lending, syndicated loans, and foreign currency securities investment; and trust account management services. Further, it provides long-term insurance products, automobile insurance products, and general property and casualty insurance products; life insurance comprising annuities, savings insurance, variable life insurance, whole life insurance, term life insurance, and health insurance; bancassurance; consumer finance services; and mortgage financing and construction loans. Additionally, the company is involved in real estate trust management; capital investment; and software advisory, development, and supply. KB Financial Group Inc. was founded in 1963 and is headquartered in Seoul, South Korea.",
       "Currency": "KRW",
-      "Price": 145000.0,
+      "Price": 145400.0,
       "Target Price": 214363.64,
-      "Target Upside(%)": 47.836993103448286,
+      "Target Upside(%)": 47.43028885832188,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 10.383000000000001,
@@ -1763,26 +1763,26 @@
       "Gross Margin(%)": 0.0,
       "Profit Margin(%)": 36.769,
       "PER": null,
-      "Forward PER": 7.219263,
+      "Forward PER": 7.239178,
       "PBR": null,
-      "PSR": 2.9123976,
+      "PSR": 2.9204319,
       "Dividend Yield(%)": 350.0,
       "Revenue Growth(%)": 2.1999999999999997,
       "Earnings Growth(%)": 8.799999999999999,
       "Debt/Equity": null,
       "Current Ratio": null,
       "Cash/Debt": 0.9159152455982674,
-      "Market Cap": 50336186236928.0,
+      "Market Cap": 50475042865152.0,
       "Total Revenue": 17283418161152.0,
       "Net Income": 6174464802816.0,
       "Free Cashflow": null,
       "52W High": 194500.0,
-      "52W High Gap(%)": -25.449871465295626,
+      "52W High Gap(%)": -25.244215938303338,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 159686.0,
-      "MA200": 160526.5,
-      "One Year Return(%)": 17.219078415521416,
+      "MA50": 159078.0,
+      "MA200": 160559.5,
+      "One Year Return(%)": 15.12272367379255,
       "Valuation": "중립"
     },
     {
@@ -1795,9 +1795,9 @@
       "Industry": null,
       "Business Summary": null,
       "Currency": "KRW",
-      "Price": 15600.0,
+      "Price": 15540.0,
       "Target Price": 30000.0,
-      "Target Upside(%)": 92.3076923076923,
+      "Target Upside(%)": 93.05019305019304,
       "Opinion Score": null,
       "Opinion": "의견 없음",
       "ROE(%)": null,
@@ -1814,17 +1814,17 @@
       "Debt/Equity": null,
       "Current Ratio": null,
       "Cash/Debt": null,
-      "Market Cap": 527408103424.0,
+      "Market Cap": 525379600384.0,
       "Total Revenue": null,
       "Net Income": null,
       "Free Cashflow": null,
       "52W High": 34850.0,
-      "52W High Gap(%)": -55.23672883787661,
+      "52W High Gap(%)": -55.40889526542324,
       "Above MA50": true,
       "Above MA200": false,
-      "MA50": 14479.0,
-      "MA200": 18646.9,
-      "One Year Return(%)": -38.582677165354326,
+      "MA50": 14471.8,
+      "MA200": 18577.1,
+      "One Year Return(%)": -45.569176882662,
       "Valuation": "중립"
     },
     {
@@ -1837,9 +1837,9 @@
       "Industry": "Biotechnology",
       "Business Summary": "ALTEOGEN Inc., a bio company, focuses on developing long-acting biobetters, proprietary antibody-drug conjugates, and antibody biosimilars. The company develops ALT-P1, a long-acting human growth hormone that is in the Phase IIa clinical trial; and ALT-Q2, a long-acting active form of coagulation factor VII for the treatment of hemophilia based on its NexP technology. It is also involved in the development of ALT-P7, a targeted breast/gastric cancer drug that is in the Phase I clinical trial; ALT-Q5, an antibody-drug conjugate (ADC) for the treatment of ovarian cancer based on its NexMab ADC technology; and ALT-LS2, a SC (subcutaneous) formulation of trastuzuamb for the treatment of breast and gastric cancer. The company has a strategic alliance with Kissei Pharmaceutical for the development of ALT-L9, a biosimilar of Eylea (Aflibercept) which is currently under Phase 1 trial; Cristalia for the development of ALT-L2, a biosimilar of Herceptin (Trastuzumab), a monoclonal antibody for the treatment of breast cancer, which is in the Phase II clinical trial; and Biogen Inc. to develop subcutaneous (SC) formulations of biologics utilizing ALT-B4. ALTEOGEN Inc. was founded in 2008 and is headquartered in Daejeon, South Korea.",
       "Currency": "KRW",
-      "Price": 186300.0,
+      "Price": 193800.0,
       "Target Price": 337375.0,
-      "Target Upside(%)": 81.09232420826625,
+      "Target Upside(%)": 74.0841073271414,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 37.733,
@@ -1847,26 +1847,26 @@
       "Gross Margin(%)": 83.516,
       "Profit Margin(%)": 65.373003,
       "PER": null,
-      "Forward PER": 33.740414,
+      "Forward PER": 35.098724,
       "PBR": null,
-      "PSR": 39.87294,
+      "PSR": 41.47813,
       "Dividend Yield(%)": 15.0,
       "Revenue Growth(%)": 144.4,
       "Earnings Growth(%)": 158.0,
       "Debt/Equity": 1.0,
       "Current Ratio": 5.804,
       "Cash/Debt": 65.60957765817356,
-      "Market Cap": 12950382313472.0,
+      "Market Cap": 13471734300672.0,
       "Total Revenue": 324791271424.0,
       "Net Income": 212325531648.0,
       "Free Cashflow": -12971712512.0,
       "52W High": 424615.38,
-      "52W High Gap(%)": -56.12499952309782,
+      "52W High Gap(%)": -54.35869515607277,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 216938.0,
-      "MA200": 262351.037890625,
-      "One Year Return(%)": -53.51439399935203,
+      "MA50": 215614.0,
+      "MA200": 261770.037890625,
+      "One Year Return(%)": -53.51660355800058,
       "Valuation": "중립"
     },
     {
@@ -1879,9 +1879,9 @@
       "Industry": "Biotechnology",
       "Business Summary": "Samsung Biologics Co.,Ltd., together with its subsidiaries engages in the manufacturing, commercializing, distributing, and selling of biopharmaceuticals products in South Korea, Europe, the United States, and internationally. Its development services include late discovery, cell line development, process development, analytical development, and non-GMP / CGMP manufacturing. The company also offers aseptic filling, lyophilization, finishing, cold chain storage and shipping, and regulatory support services; and quality services and analytical testing services, such as IPC and release testing, stability study and testing, environmental monitoring, biosafety testing, as well as manufactures drug substance. In addition, it engages in the development and manufacture of antibody-drug conjugates and mRNA products. The company was founded in 2011 and is headquartered in Incheon, South Korea.",
       "Currency": "KRW",
-      "Price": 1351000.0,
+      "Price": 1340000.0,
       "Target Price": 1865285.8,
-      "Target Upside(%)": 38.067046632124345,
+      "Target Upside(%)": 39.200432835820905,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 16.715,
@@ -1889,26 +1889,26 @@
       "Gross Margin(%)": 51.934999999999995,
       "Profit Margin(%)": 33.637002,
       "PER": null,
-      "Forward PER": 29.12397,
+      "Forward PER": 28.886839,
       "PBR": null,
-      "PSR": 12.240496,
+      "PSR": 12.140832,
       "Dividend Yield(%)": 0.0,
       "Revenue Growth(%)": 18.5,
       "Earnings Growth(%)": -31.8,
       "Debt/Equity": 11.937,
       "Current Ratio": 2.02,
       "Cash/Debt": 2.2584454357810744,
-      "Market Cap": 65536360710144.0,
+      "Market Cap": 65002757160960.0,
       "Total Revenue": 5354061037568.0,
       "Net Income": 1744052027392.0,
       "Free Cashflow": 1381157961728.0,
       "52W High": 1987000.0,
-      "52W High Gap(%)": -32.00805234021138,
+      "52W High Gap(%)": -32.56165072974333,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 1379292.23,
-      "MA200": 1473003.0575,
-      "One Year Return(%)": -17.922235722964764,
+      "MA50": 1377852.23,
+      "MA200": 1470958.0575,
+      "One Year Return(%)": -18.73862947240752,
       "Valuation": "중립"
     },
     {
@@ -1921,9 +1921,9 @@
       "Industry": "Electrical Equipment & Parts",
       "Business Summary": "EcoPro BM Co., Ltd. manufactures and sells cathode materials used in batteries in the United States, Korea, Japan, China, Hungary, Malaysia, and internationally. It offers cathode active materials and precursors for electric vehicles (EV), electric energy storage systems (ESS), uninterruptible power supply (UPS), and smart grids, as well as aerospace, medical, and military purposes applications. The company was founded in 2016 and is headquartered in Cheongju, South Korea.",
       "Currency": "KRW",
-      "Price": 92000.0,
+      "Price": 95000.0,
       "Target Price": 140895.86,
-      "Target Upside(%)": 53.14767391304347,
+      "Target Upside(%)": 48.31143157894735,
       "Opinion Score": null,
       "Opinion": "의견 없음",
       "ROE(%)": 1.4460000000000002,
@@ -1931,26 +1931,26 @@
       "Gross Margin(%)": 9.1359995,
       "Profit Margin(%)": 0.49300000000000005,
       "PER": null,
-      "Forward PER": 256.31906,
+      "Forward PER": 264.6773,
       "PBR": null,
-      "PSR": 4.4303775,
+      "PSR": 4.5748467,
       "Dividend Yield(%)": 11.0,
       "Revenue Growth(%)": -10.7,
       "Earnings Growth(%)": null,
       "Debt/Equity": 139.353,
       "Current Ratio": 0.743,
       "Cash/Debt": 0.12644788581555683,
-      "Market Cap": 9910753427456.0,
+      "Market Cap": 10233930842112.0,
       "Total Revenue": 2236999794688.0,
       "Net Income": 11027251200.0,
       "Free Cashflow": -360983855104.0,
       "52W High": 260000.0,
-      "52W High Gap(%)": -64.61538461538461,
+      "52W High Gap(%)": -63.46153846153846,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 98908.0,
-      "MA200": 150119.4250390625,
-      "One Year Return(%)": -37.414965986394556,
+      "MA50": 98668.0,
+      "MA200": 149499.4250390625,
+      "One Year Return(%)": -40.21397105097546,
       "Valuation": "중립"
     },
     {
@@ -1963,9 +1963,9 @@
       "Industry": "Electronic Gaming & Multimedia",
       "Business Summary": "Kakao Games Corp. operates a mobile and PC online game service platform for gamers worldwide. The company develops and publishes various genres of games, including PC, mobile, and VR platforms. It provides mobile game services, such as kakao and snack games, mobile game play channel, play by star, and Cacao game shop; and PC online game services comprising PC/online game portal and Cacao games PC room. The company was incorporated in 2013 and is based in Seongnam-si, South Korea.",
       "Currency": "KRW",
-      "Price": 13310.0,
+      "Price": 13360.0,
       "Target Price": 12210.0,
-      "Target Upside(%)": -8.264462809917351,
+      "Target Upside(%)": -8.607784431137722,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": -15.689,
@@ -1973,26 +1973,26 @@
       "Gross Margin(%)": 100.0,
       "Profit Margin(%)": -57.14900000000001,
       "PER": null,
-      "Forward PER": 20.564602,
+      "Forward PER": 20.641853,
       "PBR": null,
-      "PSR": 4.345033,
+      "PSR": 4.3613553,
       "Dividend Yield(%)": 0.0,
       "Revenue Growth(%)": -45.800000000000004,
       "Earnings Growth(%)": null,
       "Debt/Equity": 73.153,
       "Current Ratio": 1.199,
       "Cash/Debt": 0.9856215411093543,
-      "Market Cap": 1416067678208.0,
+      "Market Cap": 1421387235328.0,
       "Total Revenue": 325904924672.0,
       "Net Income": -177358766080.0,
       "Free Cashflow": -150625583104.0,
       "52W High": 18440.0,
-      "52W High Gap(%)": -27.819956616052067,
+      "52W High Gap(%)": -27.54880694143167,
       "Above MA50": true,
       "Above MA200": true,
-      "MA50": 10944.4,
-      "MA200": 10764.6,
-      "One Year Return(%)": -14.184397163120565,
+      "MA50": 11014.0,
+      "MA200": 10750.55,
+      "One Year Return(%)": -16.500000000000004,
       "Valuation": "비싼 편"
     },
     {
@@ -2005,7 +2005,7 @@
       "Industry": null,
       "Business Summary": null,
       "Currency": "KRW",
-      "Price": 12320.0,
+      "Price": 12665.0,
       "Target Price": null,
       "Target Upside(%)": null,
       "Opinion Score": null,
@@ -2029,12 +2029,12 @@
       "Net Income": null,
       "Free Cashflow": null,
       "52W High": 22860.0,
-      "52W High Gap(%)": -46.10673665791776,
+      "52W High Gap(%)": -44.59755030621172,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 13740.1,
-      "MA200": 15903.525,
-      "One Year Return(%)": -19.76554868121133,
+      "MA50": 13695.7,
+      "MA200": 15880.85,
+      "One Year Return(%)": -17.303297420829256,
       "Valuation": "비싼 편"
     },
     {
@@ -2047,9 +2047,9 @@
       "Industry": "Electrical Equipment & Parts",
       "Business Summary": "LG Energy Solution, Ltd. provides energy solutions worldwide. The company offers automotive batteries, which include pouch-type battery cells, modules/packs, and battery management system products for use in electric vehicle batteries; mobility and IT batteries for various applications in IT devices, such as smartphones and laptops, as well as light electric vehicles, electric bicycles, power tools, and wireless earphones; and energy storage systems that are used in power grids, UPS, and commercial and residential applications. It operates in South Korea, China, and the United States. The company also owns lithium ores. LG Energy Solution, Ltd. was founded in 2020 and is headquartered in Seoul, South Korea. LG Energy Solution, Ltd. is a subsidiary of LG Chem, Ltd.",
       "Currency": "KRW",
-      "Price": 316500.0,
+      "Price": 321000.0,
       "Target Price": 480556.66,
-      "Target Upside(%)": 51.83464770932069,
+      "Target Upside(%)": 49.70612461059189,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": -8.408999999999999,
@@ -2057,26 +2057,26 @@
       "Gross Margin(%)": 15.769,
       "Profit Margin(%)": -8.437,
       "PER": null,
-      "Forward PER": 44.915405,
+      "Forward PER": 45.554012,
       "PBR": null,
-      "PSR": 2.590799,
+      "PSR": 2.6276355,
       "Dividend Yield(%)": 0.0,
       "Revenue Growth(%)": 59.0,
       "Earnings Growth(%)": null,
       "Debt/Equity": 98.566,
       "Current Ratio": 1.126,
       "Cash/Debt": 0.16654144489645362,
-      "Market Cap": 74060998377472.0,
+      "Market Cap": 75114003562496.0,
       "Total Revenue": 28586159374336.0,
       "Net Income": -2411769888768.0,
       "Free Cashflow": -5426421170176.0,
       "52W High": 497500.0,
-      "52W High Gap(%)": -36.38190954773869,
+      "52W High Gap(%)": -35.47738693467337,
       "Above MA50": false,
       "Above MA200": false,
-      "MA50": 357300.0,
-      "MA200": 379035.0,
-      "One Year Return(%)": -27.73972602739726,
+      "MA50": 356410.0,
+      "MA200": 378685.0,
+      "One Year Return(%)": -22.27602905569007,
       "Valuation": "중립"
     },
     {
@@ -2350,7 +2350,7 @@
       "Operating Margin(%)": 16.419001,
       "Gross Margin(%)": 32.05,
       "Profit Margin(%)": 11.279,
-      "PER": 17.834808,
+      "PER": 17.730204,
       "Forward PER": 15.196319,
       "PBR": 4.562416,
       "PSR": 1.9258198,
@@ -2938,7 +2938,7 @@
       "Operating Margin(%)": 17.072001,
       "Gross Margin(%)": 26.166,
       "Profit Margin(%)": 11.078000000000001,
-      "PER": 19.983131,
+      "PER": 19.651659,
       "Forward PER": 10.822472,
       "PBR": 1.1781838,
       "PSR": 1.5904896,
@@ -4022,16 +4022,16 @@
       "Business Summary": "ASML Holding N.V. provides lithography solutions for the development, production, marketing, sales, upgrading, and servicing of advanced semiconductor equipment systems. The company offers lithography, metrology, and inspection systems. It also provides extreme ultraviolet lithography systems; and deep ultraviolet lithography systems comprising immersion and dry lithography systems solutions to manufacture various range of semiconductor nodes and technologies. In addition, the company offers metrology and inspection systems, including YieldStar optical metrology systems, a diffraction-based wafer metrology platform to assess the quality of patterns on the wafers; and HMI electron beam solutions to locate and analyze individual chip defects. Further, it provides computational lithography solutions, and lithography systems and control software solutions; and refurbishes and upgrades lithography systems, as well as offers customer support and related services. Additionally, the company offers hardware, software, and services to chipmakers to produce the patterns of integrated circuits. It operates in Japan, South Korea, Singapore, Taiwan, China, rest of Asia, the Netherlands, rest of Europe, the Middle East, Africa, and the United States. The company was formerly known as ASM Lithography Holding N.V. and changed its name to ASML Holding N.V. in 2001. ASML Holding N.V. was founded in 1984 and is headquartered in Veldhoven, the Netherlands.",
       "Currency": "USD",
       "Price": 1325.8199462890625,
-      "Target Price": 2128.2327,
-      "Target Upside(%)": 60.52200043881306,
+      "Target Price": 2124.9795,
+      "Target Upside(%)": 60.27662775384888,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 65.636003,
       "Operating Margin(%)": 38.551998,
       "Gross Margin(%)": 54.337,
       "Profit Margin(%)": 34.135,
-      "PER": 32.623524,
-      "Forward PER": 20.912222,
+      "PER": 32.063362,
+      "Forward PER": 20.724653,
       "PBR": 1138.414,
       "PSR": 12.945254,
       "Dividend Yield(%)": 70.0,
@@ -4240,7 +4240,7 @@
       "Operating Margin(%)": 1.538,
       "Gross Margin(%)": 57.255,
       "Profit Margin(%)": 7.5649999999999995,
-      "PER": 116.8746,
+      "PER": 110.14546,
       "Forward PER": 38.485973,
       "PBR": 7.863958,
       "PSR": 8.662294,
@@ -4400,8 +4400,8 @@
       "Business Summary": "Alibaba Group Holding Limited, through its subsidiaries, provides technology infrastructure and marketing reach to help merchants, brands, retailers, and other businesses in the People's Republic of China and internationally. It operates through the Alibaba China E-Commerce Group, Alibaba International Digital Commerce Group, Cloud Intelligence Group, and All Others segments. The Alibaba China E-commerce Group segment operates Taobao and Tmall, which are digital retail platforms; Taobao Instant Commerce, a local services and on-demand delivery platform; 1688.com, a domestic wholesale marketplace; and Xianyu, a consumer-to-consumer community and marketplace for idle goods. Its Alibaba International Digital Commerce Group segment includes AliExpress, a global e-commerce platform; Trendyol, an e-commerce platform in Turkey; Lazada, an e-commerce platform in Southeast Asia; Daraz, an e-commerce platform in South Asia, primarily in Pakistan and Bangladesh; and Alibaba.com, an integrated international online wholesale marketplace. The Cloud Intelligence Group segment offers a suite of cloud services based on infrastructure-as-a-service, platform-as-a-service, and model-as-a-service. Its All Others segment comprises Amap, a provider of mobile digital maps, navigation, and real-time traffic information in China; Cainiao, which provides logistics solutions; Youku, an online long-form video platform in China; Freshippo, a retail platform for groceries and fresh goods; and Alibaba Health, a pharmaceutical and healthcare services platform. Alibaba Group Holding Limited was incorporated in 1999 and is based in Hangzhou, China.",
       "Currency": "USD",
       "Price": 89.68000030517578,
-      "Target Price": 158.0486,
-      "Target Upside(%)": 76.2361724600467,
+      "Target Price": 157.84906,
+      "Target Upside(%)": 76.01367023065222,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 9.6999995,
@@ -4450,7 +4450,7 @@
       "Operating Margin(%)": 35.306,
       "Gross Margin(%)": 0.0,
       "Profit Margin(%)": 28.064,
-      "PER": 11.711217,
+      "PER": 11.573113,
       "Forward PER": 9.47279,
       "PBR": 1.2500318,
       "PSR": 2.947493,
@@ -4786,7 +4786,7 @@
       "Operating Margin(%)": 2.6780000000000004,
       "Gross Margin(%)": 5.2059997,
       "Profit Margin(%)": 1.24,
-      "PER": 15.704467,
+      "PER": 15.157545,
       "Forward PER": 8.291844,
       "PBR": 1.0776777,
       "PSR": 0.18789114,
@@ -5332,8 +5332,8 @@
       "Operating Margin(%)": 19.639,
       "Gross Margin(%)": 67.977995,
       "Profit Margin(%)": 16.621,
-      "PER": 19.092829,
-      "Forward PER": 14.456684,
+      "PER": 19.012604,
+      "Forward PER": 14.476479,
       "PBR": 2.5590997,
       "PSR": 3.1128936,
       "Dividend Yield(%)": 0.0,
@@ -5458,7 +5458,7 @@
       "Operating Margin(%)": 31.990000000000002,
       "Gross Margin(%)": 0.0,
       "Profit Margin(%)": 23.208000000000002,
-      "PER": 11.266081,
+      "PER": 11.050669,
       "Forward PER": 8.848819,
       "PBR": 0.99982697,
       "PSR": 2.296847,
@@ -5836,7 +5836,7 @@
       "Operating Margin(%)": 15.923999,
       "Gross Margin(%)": 55.379999999999995,
       "Profit Margin(%)": 11.3690004,
-      "PER": 12.400881,
+      "PER": 12.346491,
       "Forward PER": 10.906625,
       "PBR": 2.682485,
       "PSR": 1.3717527,
@@ -6046,7 +6046,7 @@
       "Operating Margin(%)": 34.072,
       "Gross Margin(%)": 0.0,
       "Profit Margin(%)": 27.019,
-      "PER": 12.634344,
+      "PER": 12.483033,
       "Forward PER": 9.623952,
       "PBR": 1.1477547,
       "PSR": 3.1232378,
@@ -6592,8 +6592,8 @@
       "Operating Margin(%)": 21.837999,
       "Gross Margin(%)": 40.758,
       "Profit Margin(%)": 9.716,
-      "PER": 25.642859,
-      "Forward PER": 17.290997,
+      "PER": 25.551603,
+      "Forward PER": 17.29133,
       "PBR": 2.369637,
       "PSR": 2.5090053,
       "Dividend Yield(%)": 318.0,
@@ -6634,7 +6634,7 @@
       "Operating Margin(%)": 1.9199998999999999,
       "Gross Margin(%)": 11.3409996,
       "Profit Margin(%)": 0.8090001,
-      "PER": 22.60481,
+      "PER": 22.222973,
       "Forward PER": 11.807999,
       "PBR": 1.4661763,
       "PSR": 0.18050967,
@@ -8272,7 +8272,7 @@
       "Operating Margin(%)": 18.853001,
       "Gross Margin(%)": 57.032000000000004,
       "Profit Margin(%)": 13.086,
-      "PER": 70.53165,
+      "PER": 70.23529,
       "Forward PER": 57.78904,
       "PBR": 2.288703,
       "PSR": 9.088761,
@@ -8482,8 +8482,8 @@
       "Operating Margin(%)": 19.502,
       "Gross Margin(%)": 28.874,
       "Profit Margin(%)": 12.028,
-      "PER": 19.741047,
-      "Forward PER": 17.360085,
+      "PER": 19.91662,
+      "Forward PER": 17.381964,
       "PBR": -2.9799974,
       "PSR": 2.326455,
       "Dividend Yield(%)": 222.00000000000003,
@@ -8692,7 +8692,7 @@
       "Operating Margin(%)": 15.168001,
       "Gross Margin(%)": 32.276002,
       "Profit Margin(%)": 6.494,
-      "PER": 12.451931,
+      "PER": 12.321348,
       "Forward PER": 9.72239,
       "PBR": -17.643463,
       "PSR": 0.73029035,
@@ -9106,8 +9106,8 @@
       "Price": 112.0199966430664,
       "Target Price": 116.49286,
       "Target Upside(%)": 3.9929150963873283,
-      "Opinion Score": 4.0,
-      "Opinion": "매수추천",
+      "Opinion Score": null,
+      "Opinion": "의견 없음",
       "ROE(%)": 9.284,
       "Operating Margin(%)": 11.863,
       "Gross Margin(%)": 76.02600000000001,
@@ -9868,7 +9868,7 @@
       "Operating Margin(%)": 44.807997,
       "Gross Margin(%)": 74.85300000000001,
       "Profit Margin(%)": 29.53,
-      "PER": 32.882114,
+      "PER": 32.81542,
       "Forward PER": 32.995922,
       "PBR": 2.630612,
       "PSR": 10.024784,
@@ -10078,7 +10078,7 @@
       "Operating Margin(%)": 29.054999999999996,
       "Gross Margin(%)": 50.605,
       "Profit Margin(%)": 21.544,
-      "PER": 22.177076,
+      "PER": 22.26878,
       "Forward PER": 14.864608,
       "PBR": 5.6908364,
       "PSR": 4.600416,
@@ -10834,7 +10834,7 @@
       "Operating Margin(%)": 10.386,
       "Gross Margin(%)": 15.421000000000001,
       "Profit Margin(%)": 8.2399994,
-      "PER": 21.386698,
+      "PER": 21.199533,
       "Forward PER": 19.15504,
       "PBR": 3.5922885,
       "PSR": 1.7372344,
@@ -10919,7 +10919,7 @@
       "Gross Margin(%)": 30.064999999999998,
       "Profit Margin(%)": 17.313999,
       "PER": 36.2349,
-      "Forward PER": 34.826904,
+      "Forward PER": 34.823498,
       "PBR": 19.104742,
       "PSR": 6.3668594,
       "Dividend Yield(%)": 57.99999999999999,
@@ -11372,8 +11372,8 @@
       "Business Summary": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, and YouTube. It is also involved in the sale of apps and in-app purchases and digital content in Google Play and YouTube; and devices, as well as the provision of YouTube consumer subscription services, such as YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One. The Google Cloud segment offers consumption-based fees and subscriptions for AI solutions, including AI infrastructure, Vertex AI platform, and Gemini enterprise. It also provides cybersecurity, and data and analytics services; Google Workspace that include cloud-based communication and collaboration tools for enterprises, such as Calendar, Gmail, Docs, Drive, and Meet; and other enterprise services. The Other Bets segment sells transportation and internet services. Alphabet Inc. was incorporated in 1998 and is headquartered in Mountain View, California.",
       "Currency": "USD",
       "Price": 274.9599914550781,
-      "Target Price": 395.1078,
-      "Target Upside(%)": 43.69646940600489,
+      "Target Price": 395.01547,
+      "Target Upside(%)": 43.662889975226115,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 44.285999999999994,
@@ -11926,8 +11926,8 @@
       "Operating Margin(%)": 58.486000000000004,
       "Gross Margin(%)": 79.455,
       "Profit Margin(%)": 32.825002,
-      "PER": 49.924427,
-      "Forward PER": 35.36992,
+      "PER": 49.39119,
+      "Forward PER": 35.401432,
       "PBR": -12.51785,
       "PSR": 15.893659,
       "Dividend Yield(%)": 16.0,
@@ -11968,7 +11968,7 @@
       "Operating Margin(%)": 20.263,
       "Gross Margin(%)": 37.21,
       "Profit Margin(%)": 18.684,
-      "PER": 11.327714,
+      "PER": 11.1617,
       "Forward PER": 23.135645,
       "PBR": 3.234611,
       "PSR": 1.921153,
@@ -12472,7 +12472,7 @@
       "Operating Margin(%)": 77.586,
       "Gross Margin(%)": 92.661005,
       "Profit Margin(%)": 16.676001,
-      "PER": 29.858782,
+      "PER": 28.551096,
       "Forward PER": 23.581863,
       "PBR": 5.703142,
       "PSR": 18.885166,
@@ -12514,7 +12514,7 @@
       "Operating Margin(%)": 18.383,
       "Gross Margin(%)": 57.965,
       "Profit Margin(%)": 15.989,
-      "PER": 21.167234,
+      "PER": 20.77722,
       "Forward PER": 18.73337,
       "PBR": 6.5978727,
       "PSR": 3.3558362,
@@ -12809,7 +12809,7 @@
       "Gross Margin(%)": 40.152,
       "Profit Margin(%)": -20.089000000000002,
       "PER": null,
-      "Forward PER": 32.0588,
+      "Forward PER": 32.097702,
       "PBR": 2.6523728,
       "PSR": 5.093852,
       "Dividend Yield(%)": 0.0,
@@ -14102,8 +14102,8 @@
       "Business Summary": "The Kroger Co. operates as a food and drug retailer in the United States. The company operates combination food and drug stores, multi-department stores, marketplace stores, and price impact warehouses. Its combination food and drug stores offer natural food and organic sections, pharmacies, general merchandise, pet centers, fresh seafood, and organic produce; and its multi-department stores provide apparel, home fashion and furnishings, outdoor living, electronics, automotive products, and toys. The company's marketplace stores offer full-service grocery, pharmacy, health and beauty care, and perishable goods, as well as general merchandise, including apparel, home goods, and toys; and its price impact warehouse stores provide grocery, and health and beauty care items, as well as meat, dairy, baked goods, and fresh produce items. It also manufactures and processes food products for sale in its supermarkets and online; and sells fuel through its fuel centers. The company sells its products through its stores, fuel centers, and online platforms. The Kroger Co. was founded in 1883 and is based in Cincinnati, Ohio.",
       "Currency": "USD",
       "Price": 69.36000061035156,
-      "Target Price": 70.21739,
-      "Target Upside(%)": 1.2361438611643738,
+      "Target Price": 70.52174,
+      "Target Upside(%)": 1.6749414351577174,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 14.442,
@@ -16420,7 +16420,7 @@
       "Operating Margin(%)": 48.962002999999996,
       "Gross Margin(%)": 100.0,
       "Profit Margin(%)": 36.055002,
-      "PER": 29.819672,
+      "PER": 29.260054,
       "Forward PER": 22.982407,
       "PBR": 5.0793505,
       "PSR": 10.479003,
@@ -17084,8 +17084,8 @@
       "Business Summary": "Novo Nordisk A/S, together with its subsidiaries, engages in the research and development, manufacture, and distribution of pharmaceutical products. It operates through two segments, Obesity and Diabetes Care, and Rare Disease. The Obesity and Diabetes care segment provides products for diabetes, obesity, cardiovascular, and other emerging therapy areas. The Rare Disease segment offers products in the areas of rare blood disorders, rare endocrine disorders, and hormone replacement therapy. The company also provides NovoPen 6 and NovoPen Echo Plus, smart insulin pens; Dose Check, an insulin dose guidance application; growth hormone pens and injection needles; and Wegovy pill an oral glucagon-like peptide-1 (GLP-1) receptor agonist therapy for weight management. The company has a collaboration with Anthropic accelerate the development of new medicines and advance AI-driven software development. It operates in Europe, Canada, the United States, Japan, Korea, Oceania, Southeast Asia, Mainland China, Hong Kong and Taiwan, Latin America, the Middle East, and Africa. It has a strategic collaboration with Orbis Medicines to discover and develop oral macrocycle therapeutics for cardiometabolic diseases. The company was formerly known as Novo Industri A/S and changed its name to Novo Nordisk A/S in April 1989. The company was founded in 1923 and is headquartered in Bagsvaerd, Denmark.",
       "Currency": "USD",
       "Price": 41.06999969482422,
-      "Target Price": 45.543922,
-      "Target Upside(%)": 10.893407203359695,
+      "Target Price": 45.482174,
+      "Target Upside(%)": 10.743059016218638,
       "Opinion Score": 3.0,
       "Opinion": "중립",
       "ROE(%)": 58.384,
@@ -18100,7 +18100,7 @@
       "Operating Margin(%)": 24.884999999999998,
       "Gross Margin(%)": 50.590999999999994,
       "Profit Margin(%)": 18.229,
-      "PER": 26.033133,
+      "PER": 26.072397,
       "Forward PER": 23.27761,
       "PBR": 7.371743,
       "PSR": 4.5569024,
@@ -18260,8 +18260,8 @@
       "Business Summary": "Packaging Corporation of America manufactures and sells containerboard and uncoated freesheet (UFS) paper products in North America. The company operates through Packaging and Paper segments. The Packaging segment offers various linerboard and corrugated packaging products, such as conventional shipping containers used to protect and transport manufactured goods; multi-color boxes and displays that help to merchandise the packaged product in retail locations; and honeycomb protective packaging products, as well as packaging for meat, fresh fruit and vegetables, processed food, beverages, and other industrial and consumer products. This segment sells its corrugated products through a direct sales and marketing organization. The Paper segment manufactures and sells commodity and specialty papers, as well as communication papers, including cut-size office papers, and printing and converting papers; and white papers. This segment sells papers through its sales and marketing organization. Packaging Corporation of America was founded in 1867 and is headquartered in Lake Forest, Illinois.",
       "Currency": "USD",
       "Price": 251.22999572753906,
-      "Target Price": 269.22223,
-      "Target Upside(%)": 7.161658471695276,
+      "Target Price": 273.33334,
+      "Target Upside(%)": 8.798051446226275,
       "Opinion Score": null,
       "Opinion": "의견 없음",
       "ROE(%)": 15.21,
@@ -18269,7 +18269,7 @@
       "Gross Margin(%)": 21.599,
       "Profit Margin(%)": 7.402,
       "PER": 30.45212,
-      "Forward PER": 17.453035,
+      "Forward PER": 17.49693,
       "PBR": 4.6300287,
       "PSR": 2.2786806,
       "Dividend Yield(%)": 239.0,
@@ -19738,7 +19738,7 @@
       "Operating Margin(%)": 16.662,
       "Gross Margin(%)": 55.911,
       "Profit Margin(%)": 8.607,
-      "PER": 67.23111,
+      "PER": 66.93363,
       "Forward PER": 25.3963,
       "PBR": 2.3222291,
       "PSR": 5.7406416,
@@ -19822,7 +19822,7 @@
       "Operating Margin(%)": 10.949000999999999,
       "Gross Margin(%)": 22.557,
       "Profit Margin(%)": 6.665,
-      "PER": 49.23077,
+      "PER": 48.789238,
       "Forward PER": 29.207348,
       "PBR": -16.173628,
       "PSR": 3.2719839,
@@ -19948,8 +19948,8 @@
       "Operating Margin(%)": 8.155999999999999,
       "Gross Margin(%)": 44.952,
       "Profit Margin(%)": 5.7940002999999995,
-      "PER": 24.859713,
-      "Forward PER": 14.490505,
+      "PER": 24.080141,
+      "Forward PER": 14.623206,
       "PBR": 3.222362,
       "PSR": 1.3960955,
       "Dividend Yield(%)": 0.0,
@@ -20578,7 +20578,7 @@
       "Operating Margin(%)": 45.87,
       "Gross Margin(%)": 81.308,
       "Profit Margin(%)": 63.09,
-      "PER": 16.987003,
+      "PER": 16.889446,
       "Forward PER": 34.70059,
       "PBR": 18.75558,
       "PSR": 12.44917,
@@ -20788,7 +20788,7 @@
       "Operating Margin(%)": 11.4989996,
       "Gross Margin(%)": 15.903999999999998,
       "Profit Margin(%)": 8.8190004,
-      "PER": 16.396603,
+      "PER": 16.018038,
       "Forward PER": 9.549097,
       "PBR": 3.2132516,
       "PSR": 1.4209663,
@@ -20948,8 +20948,8 @@
       "Business Summary": "Smurfit Westrock Plc, together with its subsidiaries, manufactures, distributes, and sells containerboard, corrugated containers, and other paper-based packaging products in North America, South America, Europe, Asia, Africa, Australia, and internationally. The company produces containerboard and paperboard; packaging of corrugated containers; consumer packaging; and offers solid board, kraft paper, and graphic board, as well as other packaging products, such as solidboard packaging, paper sacks and bag-in-box. It produces linerboard and corrugated medium and paperboard; and other paper-based packaging, such as folding cartons, inserts, labels and displays. The company primarily serves food and beverage, healthcare, beauty and personal care, garden, consumer goods, industrial, and foodservice markets. It markets its products through its own sales force, independent sales representatives, and independent distributors. Smurfit Westrock Plc was founded in 1934 and is headquartered in Dublin, Ireland.",
       "Currency": "USD",
       "Price": 43.59000015258789,
-      "Target Price": 53.84667,
-      "Target Upside(%)": 23.529868803643915,
+      "Target Price": 54.11333,
+      "Target Upside(%)": 24.141614614762386,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 2.566,
@@ -22544,8 +22544,8 @@
       "Business Summary": "Ulta Beauty, Inc. operates as a specialty beauty retailer in the United States, Mexico, and Kuwait. The company offers branded and private label beauty products, including cosmetics, fragrance, haircare, skincare, bath and body products, professional hair products, and salon styling tools through its Ulta Beauty stores, shop-in-shops, Ulta.com website, and its mobile applications. It also provides wellness products. The company was formerly known as ULTA Salon, Cosmetics & Fragrance, Inc. and changed its name to Ulta Beauty, Inc. in January 2017. Ulta Beauty, Inc. was incorporated in 1990 and is based in Bolingbrook, Illinois.",
       "Currency": "USD",
       "Price": 642.5,
-      "Target Price": 655.56,
-      "Target Upside(%)": 2.0326848249027085,
+      "Target Price": 659.96,
+      "Target Upside(%)": 2.717509727626455,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 46.117002,
@@ -22678,7 +22678,7 @@
       "Operating Margin(%)": 9.121,
       "Gross Margin(%)": 22.37,
       "Profit Margin(%)": 4.84,
-      "PER": 21.701347,
+      "PER": 21.494276,
       "Forward PER": 13.912254,
       "PBR": 6.392531,
       "PSR": 1.0496125,
@@ -23435,7 +23435,7 @@
       "Gross Margin(%)": 41.134,
       "Profit Margin(%)": -4.127,
       "PER": null,
-      "Forward PER": 7.127559,
+      "Forward PER": 7.069364,
       "PBR": 1.6922175,
       "PSR": 1.5725229,
       "Dividend Yield(%)": 238.0,
@@ -23476,7 +23476,7 @@
       "Operating Margin(%)": 16.683999999999997,
       "Gross Margin(%)": 49.705002,
       "Profit Margin(%)": 4.3,
-      "PER": 352.9,
+      "PER": 336.09525,
       "Forward PER": 26.73799,
       "PBR": 1.9229513,
       "PSR": 2.6681535,
@@ -24721,18 +24721,6 @@
   "charts": {
     "000270.KS": [
       {
-        "date": "2025-11-27",
-        "close": 114000.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 114100.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
         "date": "2025-12-01",
         "close": 112300.0,
         "ma50": null,
@@ -25017,13 +25005,13 @@
       {
         "date": "2026-02-09",
         "close": 153800.0,
-        "ma50": 135138.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 154700.0,
-        "ma50": 135952.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -25918,13 +25906,13 @@
         "date": "2026-09-21",
         "close": 120000.0,
         "ma50": 131916.0,
-        "ma200": 146861.0
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 118500.0,
         "ma50": 131336.0,
-        "ma200": 146883.5
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -26189,21 +26177,15 @@
         "close": 94700.0,
         "ma50": 105008.0,
         "ma200": 140165.5
+      },
+      {
+        "date": "2026-11-30",
+        "close": 99000.0,
+        "ma50": 104552.0,
+        "ma200": 139890.5
       }
     ],
     "000660.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 544000.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 530000.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 538000.0,
@@ -26489,13 +26471,13 @@
       {
         "date": "2026-02-09",
         "close": 887000.0,
-        "ma50": 684920.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 876000.0,
-        "ma50": 691560.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -27390,13 +27372,13 @@
         "date": "2026-09-21",
         "close": 1868000.0,
         "ma50": 1700640.0,
-        "ma200": 1374050.0
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 1840000.0,
         "ma50": 1693840.0,
-        "ma200": 1380530.0
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -27661,21 +27643,15 @@
         "close": 1110000.0,
         "ma50": 1419480.0,
         "ma200": 1534970.0
+      },
+      {
+        "date": "2026-11-30",
+        "close": 1237000.0,
+        "ma50": 1410420.0,
+        "ma200": 1536620.0
       }
     ],
     "003550.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 78900.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 78800.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 79300.0,
@@ -27961,13 +27937,13 @@
       {
         "date": "2026-02-09",
         "close": 91600.0,
-        "ma50": 84900.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 92900.0,
-        "ma50": 85180.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -28862,13 +28838,13 @@
         "date": "2026-09-21",
         "close": 111300.0,
         "ma50": 108550.0,
-        "ma200": 99237.0
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 116500.0,
         "ma50": 108854.0,
-        "ma200": 99425.0
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -29133,21 +29109,15 @@
         "close": 93300.0,
         "ma50": 100468.0,
         "ma200": 102617.0
+      },
+      {
+        "date": "2026-11-30",
+        "close": 94300.0,
+        "ma50": 100068.0,
+        "ma200": 102631.0
       }
     ],
     "005380.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 261500.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 261500.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 254500.0,
@@ -29433,13 +29403,13 @@
       {
         "date": "2026-02-09",
         "close": 478000.0,
-        "ma50": 371030.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 480500.0,
-        "ma50": 375410.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -30334,13 +30304,13 @@
         "date": "2026-09-21",
         "close": 359000.0,
         "ma50": 399340.0,
-        "ma200": 470497.5
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 360500.0,
         "ma50": 397400.0,
-        "ma200": 470992.5
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -30605,21 +30575,15 @@
         "close": 269000.0,
         "ma50": 304820.0,
         "ma200": 457012.5
+      },
+      {
+        "date": "2026-11-30",
+        "close": 282000.0,
+        "ma50": 303120.0,
+        "ma200": 455965.0
       }
     ],
     "005490.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 313000.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 309500.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 309000.0,
@@ -30905,13 +30869,13 @@
       {
         "date": "2026-02-09",
         "close": 363500.0,
-        "ma50": 327870.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 371000.0,
-        "ma50": 329030.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -31806,13 +31770,13 @@
         "date": "2026-09-21",
         "close": 317000.0,
         "ma50": 321940.0,
-        "ma200": 353550.0
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 317500.0,
         "ma50": 322020.0,
-        "ma200": 353572.5
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -32077,21 +32041,15 @@
         "close": 258500.0,
         "ma50": 287220.0,
         "ma200": 344315.0
+      },
+      {
+        "date": "2026-11-30",
+        "close": 259500.0,
+        "ma50": 285770.0,
+        "ma200": 343827.5
       }
     ],
     "005930.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 103500.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 100500.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 100800.0,
@@ -32377,13 +32335,13 @@
       {
         "date": "2026-02-09",
         "close": 166400.0,
-        "ma50": 130718.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 165800.0,
-        "ma50": 131964.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -33278,13 +33236,13 @@
         "date": "2026-09-21",
         "close": 274000.0,
         "ma50": 254930.0,
-        "ma200": 220671.75
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 276500.0,
         "ma50": 254760.0,
-        "ma200": 221536.75
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -33549,21 +33507,15 @@
         "close": 179100.0,
         "ma50": 225786.0,
         "ma200": 242095.75
+      },
+      {
+        "date": "2026-11-30",
+        "close": 191700.0,
+        "ma50": 224650.0,
+        "ma200": 242216.75
       }
     ],
     "006400.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 303000.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 299500.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 299000.0,
@@ -33849,13 +33801,13 @@
       {
         "date": "2026-02-09",
         "close": 380000.0,
-        "ma50": 315710.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 381000.0,
-        "ma50": 317270.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -34750,13 +34702,13 @@
         "date": "2026-09-21",
         "close": 533000.0,
         "ma50": 484160.0,
-        "ma200": 453070.0
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 529000.0,
         "ma50": 486060.0,
-        "ma200": 454200.0
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -35021,21 +34973,15 @@
         "close": 452500.0,
         "ma50": 506290.0,
         "ma200": 496702.5
+      },
+      {
+        "date": "2026-11-30",
+        "close": 470500.0,
+        "ma50": 504760.0,
+        "ma200": 497182.5
       }
     ],
     "009540.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 427000.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 410000.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 403000.0,
@@ -35321,13 +35267,13 @@
       {
         "date": "2026-02-09",
         "close": 390000.0,
-        "ma50": 423750.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 382000.0,
-        "ma50": 422850.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -36222,13 +36168,13 @@
         "date": "2026-09-21",
         "close": 339000.0,
         "ma50": 359540.0,
-        "ma200": 399212.5
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 339500.0,
         "ma50": 359520.0,
-        "ma200": 398775.0
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -36493,21 +36439,15 @@
         "close": 230500.0,
         "ma50": 269270.0,
         "ma200": 362292.5
+      },
+      {
+        "date": "2026-11-30",
+        "close": 238500.0,
+        "ma50": 267260.0,
+        "ma200": 361397.5
       }
     ],
     "010140.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 25300.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 24600.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 24200.0,
@@ -36793,13 +36733,13 @@
       {
         "date": "2026-02-09",
         "close": 27950.0,
-        "ma50": 26949.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 27850.0,
-        "ma50": 27000.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -37694,13 +37634,13 @@
         "date": "2026-09-21",
         "close": 20600.0,
         "ma50": 21364.8,
-        "ma200": 26089.95
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 20600.0,
         "ma50": 21329.8,
-        "ma200": 26066.45
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -37965,21 +37905,15 @@
         "close": 14650.0,
         "ma50": 17598.2,
         "ma200": 23940.5
+      },
+      {
+        "date": "2026-11-30",
+        "close": 15100.0,
+        "ma50": 17486.2,
+        "ma200": 23872.75
       }
     ],
     "012330.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 304500.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 309500.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 303500.0,
@@ -38265,13 +38199,13 @@
       {
         "date": "2026-02-09",
         "close": 435000.0,
-        "ma50": 395030.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 437000.0,
-        "ma50": 397680.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -39166,13 +39100,13 @@
         "date": "2026-09-21",
         "close": 373000.0,
         "ma50": 462990.0,
-        "ma200": 462292.5
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 372500.0,
         "ma50": 460680.0,
-        "ma200": 462632.5
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -39437,21 +39371,15 @@
         "close": 339000.0,
         "ma50": 354730.0,
         "ma200": 453602.5
+      },
+      {
+        "date": "2026-11-30",
+        "close": 357000.0,
+        "ma50": 353980.0,
+        "ma200": 453165.0
       }
     ],
     "028260.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 231500.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 225000.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 226500.0,
@@ -39737,13 +39665,13 @@
       {
         "date": "2026-02-09",
         "close": 312500.0,
-        "ma50": 266930.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 317000.0,
-        "ma50": 268640.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -40638,13 +40566,13 @@
         "date": "2026-09-21",
         "close": 367500.0,
         "ma50": 356180.0,
-        "ma200": 336885.0
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 367000.0,
         "ma50": 355690.0,
-        "ma200": 337562.5
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -40909,21 +40837,15 @@
         "close": 259000.0,
         "ma50": 303440.0,
         "ma200": 344837.5
+      },
+      {
+        "date": "2026-11-30",
+        "close": 276000.0,
+        "ma50": 302020.0,
+        "ma200": 344642.5
       }
     ],
     "032830.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 153400.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 152900.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 153800.0,
@@ -41209,13 +41131,13 @@
       {
         "date": "2026-02-09",
         "close": 193000.0,
-        "ma50": 166518.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 197700.0,
-        "ma50": 167404.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -42110,13 +42032,13 @@
         "date": "2026-09-21",
         "close": 291000.0,
         "ma50": 300870.0,
-        "ma200": 264835.5
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 291000.0,
         "ma50": 299880.0,
-        "ma200": 265523.5
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -42381,21 +42303,15 @@
         "close": 235500.0,
         "ma50": 259260.0,
         "ma200": 285665.0
+      },
+      {
+        "date": "2026-11-30",
+        "close": 261500.0,
+        "ma50": 258780.0,
+        "ma200": 286041.0
       }
     ],
     "034020.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 77600.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 76400.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 74900.0,
@@ -42681,13 +42597,13 @@
       {
         "date": "2026-02-09",
         "close": 95400.0,
-        "ma50": 83796.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 94100.0,
-        "ma50": 84126.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -43582,13 +43498,13 @@
         "date": "2026-09-21",
         "close": 85300.0,
         "ma50": 77714.0,
-        "ma200": 91642.0
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 86500.0,
         "ma50": 77882.0,
-        "ma200": 91686.5
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -43853,21 +43769,15 @@
         "close": 43900.0,
         "ma50": 61819.0,
         "ma200": 86333.25
+      },
+      {
+        "date": "2026-11-30",
+        "close": 46800.0,
+        "ma50": 61031.0,
+        "ma200": 86111.25
       }
     ],
     "035420.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 251500.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 244000.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 243000.0,
@@ -44153,13 +44063,13 @@
       {
         "date": "2026-02-09",
         "close": 250000.0,
-        "ma50": 250400.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 254000.0,
-        "ma50": 250450.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -45054,13 +44964,13 @@
         "date": "2026-09-21",
         "close": 197900.0,
         "ma50": 209434.0,
-        "ma200": 224765.5
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 201000.0,
         "ma50": 209628.0,
-        "ma200": 224513.0
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -45325,21 +45235,15 @@
         "close": 163400.0,
         "ma50": 180754.0,
         "ma200": 208791.0
+      },
+      {
+        "date": "2026-11-30",
+        "close": 164200.0,
+        "ma50": 179918.0,
+        "ma200": 208267.0
       }
     ],
     "035720.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 59700.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 58700.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 59500.0,
@@ -45625,13 +45529,13 @@
       {
         "date": "2026-02-09",
         "close": 57500.0,
-        "ma50": 59456.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 58300.0,
-        "ma50": 59428.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -46526,13 +46430,13 @@
         "date": "2026-09-21",
         "close": 33200.0,
         "ma50": 36341.0,
-        "ma200": 46839.5
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 34150.0,
         "ma50": 36317.0,
-        "ma200": 46711.75
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -46797,21 +46701,15 @@
         "close": 31050.0,
         "ma50": 31710.0,
         "ma200": 40509.75
+      },
+      {
+        "date": "2026-11-30",
+        "close": 31500.0,
+        "ma50": 31650.0,
+        "ma200": 40371.25
       }
     ],
     "051910.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 395500.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 374000.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 372000.0,
@@ -47097,13 +46995,13 @@
       {
         "date": "2026-02-09",
         "close": 310500.0,
-        "ma50": 343790.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 321000.0,
-        "ma50": 342300.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -47998,13 +47896,13 @@
         "date": "2026-09-21",
         "close": 258500.0,
         "ma50": 266050.0,
-        "ma200": 321837.5
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 254000.0,
         "ma50": 265850.0,
-        "ma200": 321130.0
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -48269,21 +48167,15 @@
         "close": 220500.0,
         "ma50": 243142.0,
         "ma200": 297750.5
+      },
+      {
+        "date": "2026-11-30",
+        "close": 223500.0,
+        "ma50": 242182.0,
+        "ma200": 297335.5
       }
     ],
     "055550.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 78300.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 78000.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 79700.0,
@@ -48569,13 +48461,13 @@
       {
         "date": "2026-02-09",
         "close": 93400.0,
-        "ma50": 80554.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 97900.0,
-        "ma50": 80946.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -49470,13 +49362,13 @@
         "date": "2026-09-21",
         "close": 113100.0,
         "ma50": 107262.0,
-        "ma200": 95550.5
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 113200.0,
         "ma50": 107342.0,
-        "ma200": 95725.0
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -49741,21 +49633,15 @@
         "close": 83900.0,
         "ma50": 94538.0,
         "ma200": 98523.5
+      },
+      {
+        "date": "2026-11-30",
+        "close": 85400.0,
+        "ma50": 94002.0,
+        "ma200": 98510.5
       }
     ],
     "066570.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 85400.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 85600.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 85400.0,
@@ -50041,13 +49927,13 @@
       {
         "date": "2026-02-09",
         "close": 102600.0,
-        "ma50": 95736.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 104000.0,
-        "ma50": 96108.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -50942,13 +50828,13 @@
         "date": "2026-09-21",
         "close": 202500.0,
         "ma50": 190382.0,
-        "ma200": 154819.0
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 216500.0,
         "ma50": 191064.0,
-        "ma200": 155474.5
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -51213,21 +51099,15 @@
         "close": 144800.0,
         "ma50": 167474.0,
         "ma200": 170275.5
+      },
+      {
+        "date": "2026-11-30",
+        "close": 154500.0,
+        "ma50": 166524.0,
+        "ma200": 170546.5
       }
     ],
     "068270.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 176380.953125,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 176761.90625,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 176952.375,
@@ -51513,13 +51393,13 @@
       {
         "date": "2026-02-09",
         "close": 219047.625,
-        "ma50": 189939.0484375,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 216666.671875,
-        "ma50": 190744.7628125,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -52414,13 +52294,13 @@
         "date": "2026-09-21",
         "close": 181400.0,
         "ma50": 185602.0,
-        "ma200": 188809.952421875
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 178500.0,
         "ma50": 185668.0,
-        "ma200": 188820.54765625
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -52685,21 +52565,15 @@
         "close": 221000.0,
         "ma50": 194488.0,
         "ma200": 190656.285625
+      },
+      {
+        "date": "2026-11-30",
+        "close": 221500.0,
+        "ma50": 195368.0,
+        "ma200": 190775.690390625
       }
     ],
     "069500.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 56475.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 55650.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 55575.0,
@@ -52985,13 +52859,13 @@
       {
         "date": "2026-02-09",
         "close": 78340.0,
-        "ma50": 65408.2,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 78435.0,
-        "ma50": 65847.4,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -53886,13 +53760,13 @@
         "date": "2026-09-21",
         "close": 111700.0,
         "ma50": 106097.7,
-        "ma200": 95960.225
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 111880.0,
         "ma50": 105923.2,
-        "ma200": 96237.25
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -54157,21 +54031,15 @@
         "close": 76705.0,
         "ma50": 92426.5,
         "ma200": 101961.375
+      },
+      {
+        "date": "2026-11-30",
+        "close": 81665.0,
+        "ma50": 91974.3,
+        "ma200": 101978.25
       }
     ],
     "086520.KQ": [
-      {
-        "date": "2025-11-27",
-        "close": 81900.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 84500.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 93000.0,
@@ -54457,13 +54325,13 @@
       {
         "date": "2026-02-09",
         "close": 159300.0,
-        "ma50": 111534.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 156000.0,
-        "ma50": 113016.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -55358,13 +55226,13 @@
         "date": "2026-09-21",
         "close": 79900.0,
         "ma50": 83374.0,
-        "ma200": 118268.0
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 80100.0,
         "ma50": 83260.0,
-        "ma200": 118259.0
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -55629,21 +55497,15 @@
         "close": 72900.0,
         "ma50": 76776.0,
         "ma200": 111670.0
+      },
+      {
+        "date": "2026-11-30",
+        "close": 75300.0,
+        "ma50": 76594.0,
+        "ma200": 111197.5
       }
     ],
     "086790.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 93300.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 93300.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 94400.0,
@@ -55929,13 +55791,13 @@
       {
         "date": "2026-02-09",
         "close": 118800.0,
-        "ma50": 97488.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 122200.0,
-        "ma50": 98066.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -56830,13 +56692,13 @@
         "date": "2026-09-21",
         "close": 135700.0,
         "ma50": 132272.0,
-        "ma200": 116829.0
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 136000.0,
         "ma50": 132422.0,
-        "ma200": 117042.5
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -57101,21 +56963,15 @@
         "close": 118200.0,
         "ma50": 124036.0,
         "ma200": 122914.0
+      },
+      {
+        "date": "2026-11-30",
+        "close": 118600.0,
+        "ma50": 123656.0,
+        "ma200": 122956.0
       }
     ],
     "091160.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 55715.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 55660.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 56145.0,
@@ -57401,13 +57257,13 @@
       {
         "date": "2026-02-09",
         "close": 88570.0,
-        "ma50": 67304.2,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 86705.0,
-        "ma50": 67924.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -58302,13 +58158,13 @@
         "date": "2026-09-21",
         "close": 135250.0,
         "ma50": 123803.7,
-        "ma200": 111630.55
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 136695.0,
         "ma50": 123610.0,
-        "ma200": 112035.45
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -58573,21 +58429,15 @@
         "close": 87585.0,
         "ma50": 113118.7,
         "ma200": 122037.8
+      },
+      {
+        "date": "2026-11-30",
+        "close": 93010.0,
+        "ma50": 112525.0,
+        "ma200": 122058.95
       }
     ],
     "096770.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 116400.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 115000.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 114600.0,
@@ -58873,13 +58723,13 @@
       {
         "date": "2026-02-09",
         "close": 109700.0,
-        "ma50": 108966.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 111800.0,
-        "ma50": 108874.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -59774,13 +59624,13 @@
         "date": "2026-09-21",
         "close": 140700.0,
         "ma50": 124830.0,
-        "ma200": 117143.5
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 141000.0,
         "ma50": 125592.0,
-        "ma200": 117266.5
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -60045,21 +59895,15 @@
         "close": 96000.0,
         "ma50": 130392.0,
         "ma200": 121766.0
+      },
+      {
+        "date": "2026-11-30",
+        "close": 97400.0,
+        "ma50": 129506.0,
+        "ma200": 121705.5
       }
     ],
     "102110.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 56545.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 55725.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 55620.0,
@@ -60345,13 +60189,13 @@
       {
         "date": "2026-02-09",
         "close": 78380.0,
-        "ma50": 65450.2,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 78395.0,
-        "ma50": 65887.2,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -61246,13 +61090,13 @@
         "date": "2026-09-21",
         "close": 111945.0,
         "ma50": 106289.9,
-        "ma200": 96029.2
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 112180.0,
         "ma50": 106120.5,
-        "ma200": 96307.375
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -61517,21 +61361,15 @@
         "close": 76520.0,
         "ma50": 92475.2,
         "ma200": 102024.575
+      },
+      {
+        "date": "2026-11-30",
+        "close": 81505.0,
+        "ma50": 92012.3,
+        "ma200": 102040.7
       }
     ],
     "105560.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 123700.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 124800.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 126300.0,
@@ -61817,13 +61655,13 @@
       {
         "date": "2026-02-09",
         "close": 151400.0,
-        "ma50": 130240.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 155500.0,
-        "ma50": 130876.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -62718,13 +62556,13 @@
         "date": "2026-09-21",
         "close": 177500.0,
         "ma50": 172142.0,
-        "ma200": 153980.0
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 175700.0,
         "ma50": 171968.0,
-        "ma200": 154240.0
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -62989,21 +62827,15 @@
         "close": 145000.0,
         "ma50": 159686.0,
         "ma200": 160526.5
+      },
+      {
+        "date": "2026-11-30",
+        "close": 145400.0,
+        "ma50": 159078.0,
+        "ma200": 160559.5
       }
     ],
     "112040.KQ": [
-      {
-        "date": "2025-11-27",
-        "close": 25400.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 26150.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 28550.0,
@@ -63289,13 +63121,13 @@
       {
         "date": "2026-02-09",
         "close": 29800.0,
-        "ma50": 27545.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 29500.0,
-        "ma50": 27627.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -64190,13 +64022,13 @@
         "date": "2026-09-21",
         "close": 15200.0,
         "ma50": 15859.8,
-        "ma200": 21564.4
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 14970.0,
         "ma50": 15782.6,
-        "ma200": 21512.25
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -64461,21 +64293,15 @@
         "close": 15600.0,
         "ma50": 14479.0,
         "ma200": 18646.9
+      },
+      {
+        "date": "2026-11-30",
+        "close": 15540.0,
+        "ma50": 14471.8,
+        "ma200": 18577.1
       }
     ],
     "196170.KQ": [
-      {
-        "date": "2025-11-27",
-        "close": 400769.21875,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 410000.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 416923.0625,
@@ -64761,13 +64587,13 @@
       {
         "date": "2026-02-09",
         "close": 296923.0625,
-        "ma50": 345669.230625,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 290769.21875,
-        "ma50": 343469.230625,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -65662,13 +65488,13 @@
         "date": "2026-09-21",
         "close": 255000.0,
         "ma50": 272310.7684375,
-        "ma200": 293533.461015625
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 249500.0,
         "ma50": 272316.153125,
-        "ma200": 292777.114921875
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -65933,21 +65759,15 @@
         "close": 186300.0,
         "ma50": 216938.0,
         "ma200": 262351.037890625
+      },
+      {
+        "date": "2026-11-30",
+        "close": 193800.0,
+        "ma50": 215614.0,
+        "ma200": 261770.037890625
       }
     ],
     "207940.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 1646000.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 1607000.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 1649000.0,
@@ -66233,13 +66053,13 @@
       {
         "date": "2026-02-09",
         "close": 1694000.0,
-        "ma50": 1751880.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 1710000.0,
-        "ma50": 1753160.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -67134,13 +66954,13 @@
         "date": "2026-09-21",
         "close": 1402000.0,
         "ma50": 1479360.0,
-        "ma200": 1558385.0
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 1381619.875,
         "ma50": 1479092.3975,
-        "ma200": 1557063.099375
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -67405,21 +67225,15 @@
         "close": 1351000.0,
         "ma50": 1379292.23,
         "ma200": 1473003.0575
+      },
+      {
+        "date": "2026-11-30",
+        "close": 1340000.0,
+        "ma50": 1377852.23,
+        "ma200": 1470958.0575
       }
     ],
     "247540.KQ": [
-      {
-        "date": "2025-11-27",
-        "close": 147000.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 149900.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 158900.0,
@@ -67705,13 +67519,13 @@
       {
         "date": "2026-02-09",
         "close": 206500.0,
-        "ma50": 171504.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 202000.0,
-        "ma50": 172604.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -68606,13 +68420,13 @@
         "date": "2026-09-21",
         "close": 103400.0,
         "ma50": 109201.70015625,
-        "ma200": 165590.4250390625
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 104300.0,
         "ma50": 108855.70015625,
-        "ma200": 165376.9250390625
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -68877,21 +68691,15 @@
         "close": 92000.0,
         "ma50": 98908.0,
         "ma200": 150119.4250390625
+      },
+      {
+        "date": "2026-11-30",
+        "close": 95000.0,
+        "ma50": 98668.0,
+        "ma200": 149499.4250390625
       }
     ],
     "293490.KQ": [
-      {
-        "date": "2025-11-27",
-        "close": 15510.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 15610.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 16000.0,
@@ -69177,13 +68985,13 @@
       {
         "date": "2026-02-09",
         "close": 15720.0,
-        "ma50": 15522.4,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 15800.0,
-        "ma50": 15528.2,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -70078,13 +69886,13 @@
         "date": "2026-09-21",
         "close": 8910.0,
         "ma50": 8504.8,
-        "ma200": 11749.3
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 8890.0,
         "ma50": 8515.8,
-        "ma200": 11716.2
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -70349,21 +70157,15 @@
         "close": 13310.0,
         "ma50": 10944.4,
         "ma200": 10764.6
+      },
+      {
+        "date": "2026-11-30",
+        "close": 13360.0,
+        "ma50": 11014.0,
+        "ma200": 10750.55
       }
     ],
     "305720.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 15355.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 15135.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 15315.0,
@@ -70649,13 +70451,13 @@
       {
         "date": "2026-02-09",
         "close": 17050.0,
-        "ma50": 15459.8,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 16985.0,
-        "ma50": 15492.4,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -71550,13 +71352,13 @@
         "date": "2026-09-21",
         "close": 14375.0,
         "ma50": 14013.9,
-        "ma200": 16271.625
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 14305.0,
         "ma50": 14027.7,
-        "ma200": 16266.375
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -71821,21 +71623,15 @@
         "close": 12320.0,
         "ma50": 13740.1,
         "ma200": 15903.525
+      },
+      {
+        "date": "2026-11-30",
+        "close": 12665.0,
+        "ma50": 13695.7,
+        "ma200": 15880.85
       }
     ],
     "373220.KS": [
-      {
-        "date": "2025-11-27",
-        "close": 438000.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-11-28",
-        "close": 408000.0,
-        "ma50": null,
-        "ma200": null
-      },
       {
         "date": "2025-12-01",
         "close": 413000.0,
@@ -72121,13 +71917,13 @@
       {
         "date": "2026-02-09",
         "close": 394500.0,
-        "ma50": 401760.0,
+        "ma50": null,
         "ma200": null
       },
       {
         "date": "2026-02-10",
         "close": 390500.0,
-        "ma50": 400810.0,
+        "ma50": null,
         "ma200": null
       },
       {
@@ -73022,13 +72818,13 @@
         "date": "2026-09-21",
         "close": 352000.0,
         "ma50": 347520.0,
-        "ma200": 389377.5
+        "ma200": null
       },
       {
         "date": "2026-09-22",
         "close": 350500.0,
         "ma50": 348010.0,
-        "ma200": 388940.0
+        "ma200": null
       },
       {
         "date": "2026-09-23",
@@ -73293,6 +73089,12 @@
         "close": 316500.0,
         "ma50": 357300.0,
         "ma200": 379035.0
+      },
+      {
+        "date": "2026-11-30",
+        "close": 321000.0,
+        "ma50": 356410.0,
+        "ma200": 378685.0
       }
     ],
     "A": [
