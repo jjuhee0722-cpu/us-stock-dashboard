@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T04:51:27+00:00",
+    "generatedAt": "2026-12-19T11:50:15+00:00",
     "source": "Yahoo Finance via yfinance",
     "refreshCadence": "GitHub Actions schedule: every 3 hours",
     "universe": "S&P 500 구성종목 + 주요 ETF + 추가 티커 + 한국 주요 종목/ETF",
@@ -1000,8 +1000,8 @@
       "Price": 252500.0,
       "Target Price": 403466.66,
       "Target Upside(%)": 59.78877623762375,
-      "Opinion Score": null,
-      "Opinion": "의견 없음",
+      "Opinion Score": 4.0,
+      "Opinion": "매수추천",
       "ROE(%)": 25.823,
       "Operating Margin(%)": 16.372,
       "Gross Margin(%)": 21.288,
@@ -1082,8 +1082,8 @@
       "Business Summary": "Hyundai Mobis Co.,Ltd engages in the auto parts business in Korea, China, the United States, Europe, and internationally. It operates in two segments, Auto Parts and After-Sales Services. The Auto Parts segment sells auto modules and parts for manufacturing vehicles. The After-Sales Services segment engages in sale of after-sales services parts and accessories. It offers autonomous driving solutions, including driving, parking, in-cabin sensing, and electronic control; and lamps, such as headlamps, rear, small, and grille lamps, as well as lamp parts. The company provides electrification products comprising power conversion, drive, battery, and 48V mild hybrid; safety products consisting of airbag modules and control units; IVI systems, which comprise infotainment head unit, CSD, cluster, HUD, and sound; and braking solutions that include integrated Mobis electronic brake, VEB, MEB, and EPB, as well as steering systems. In addition, it offers chassis modules, cockpit modules, front end modules, and bumpers. The company was formerly known as Hyundai Precision Industry Co., Ltd and changed its name to Hyundai Mobis Co.,Ltd in November 2000. Hyundai Mobis Co.,Ltd was founded in 1977 and is headquartered in Seoul, South Korea.",
       "Currency": "KRW",
       "Price": 412000.0,
-      "Target Price": 565741.94,
-      "Target Upside(%)": 37.31600485436892,
+      "Target Price": 567032.25,
+      "Target Upside(%)": 37.629186893203894,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 6.7940004,
@@ -2140,7 +2140,7 @@
       "Operating Margin(%)": 33.009997,
       "Gross Margin(%)": 48.786,
       "Profit Margin(%)": 27.604,
-      "PER": 37.612476,
+      "PER": 36.59372,
       "Forward PER": 31.945704,
       "PBR": 43.791004,
       "PSR": 10.250713,
@@ -2342,28 +2342,28 @@
       "Business Summary": "Accenture plc provides consulting and managed services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It offers artificial intelligence and data; cloud consulting; cybersecurity consulting; digital engineering and manufacturing; ecosystem partners; emerging technology; finance and risk management consulting; infrastructure and capital projects; digital learning; supply chain consulting; technology consulting; sustainability consulting; and metaverse solutions, as well as customer services. The company also provides proprietary assets and platforms, such as GenWizard, SynOps and reinvention.AI to clients. It serves aerospace and defense, automotive, banking, capital markets, chemicals, communications and media, consumer goods and services, energy, health, high tech, industrial, insurance, life sciences, natural resources, private equity, public service, retail, software and platforms, travel, and utilities industries. Accenture plc was founded in 1951 and is based in Dublin, Ireland.",
       "Currency": "USD",
       "Price": 222.14999389648438,
-      "Target Price": 245.2036,
-      "Target Upside(%)": 10.377495717716712,
+      "Target Price": 244.8436,
+      "Target Upside(%)": 10.215443046147566,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
-      "ROE(%)": 26.025,
-      "Operating Margin(%)": 16.419001,
-      "Gross Margin(%)": 32.05,
-      "Profit Margin(%)": 11.279,
+      "ROE(%)": 26.72,
+      "Operating Margin(%)": 16.476,
+      "Gross Margin(%)": 32.076,
+      "Profit Margin(%)": 11.4779994,
       "PER": 15.7776985,
       "Forward PER": 14.176951,
       "PBR": 4.1909556,
-      "PSR": 1.7661852,
-      "Dividend Yield(%)": 310.0,
-      "Revenue Growth(%)": 6.2,
-      "Earnings Growth(%)": 46.400000000000006,
-      "Debt/Equity": 40.283,
-      "Current Ratio": 1.427,
-      "Cash/Debt": 0.9582577326695303,
+      "PSR": 1.7498089,
+      "Dividend Yield(%)": 320.0,
+      "Revenue Growth(%)": 3.6999999999999997,
+      "Earnings Growth(%)": 14.799999999999999,
+      "Debt/Equity": 43.047,
+      "Current Ratio": 1.214,
+      "Cash/Debt": 0.509559637693697,
       "Market Cap": 131021692928.0,
-      "Total Revenue": 74183442432.0,
-      "Net Income": 8367055872.0,
-      "Free Cashflow": 10684486656.0,
+      "Total Revenue": 74877714432.0,
+      "Net Income": 8594613248.0,
+      "Free Cashflow": 9498833920.0,
       "52W High": 291.09,
       "52W High Gap(%)": -23.683398984340098,
       "Above MA50": false,
@@ -2384,8 +2384,8 @@
       "Business Summary": "Adobe Inc. operates as a technology company worldwide. The Digital Media segment offers products and services that enable individuals, teams, and enterprises to create, publish, and promote content. This segment serves photographers, video editors, graphic and experience designers, game developers, content creators, students, marketers, business owners, knowledge workers, and consumers. The Digital Experience segment provides an integrated platform; and products, services, and solutions that enable brands and businesses to create, manage, execute, measure, monetize, and optimize customer experiences from analytics to commerce. This segment serves marketers, advertisers, agencies, publishers, merchandisers, merchants, web analysts, data scientists, developers, and executives across the C-suite. The Publishing and Advertising segment offers e-learning, technical document publishing, web conferencing, document and forms platform, web application development, printing, and Adobe Advertising solutions. It also provides consulting, training, customer management, technical support, and learning services. The company offers its solutions to enterprise customers, and businesses and consumers; and licenses its products to end-user customers through app stores and website at adobe.com. It markets and distributes its products through distributors, retailers, software developers, mobile app stores, systems integrators, independent software vendors, value-added resellers, and original equipment and hardware manufacturers. The company also provides an online visibility management and content marketing software-as-a-service platform. The company has a strategic alliance with HUMAIN for the development of generative AI models and AI-powered applications. The company was formerly known as Adobe Systems Incorporated and changed its name to Adobe Inc. in October 2018. Adobe Inc. was founded in 1982 and is headquartered in San Jose, California.",
       "Currency": "USD",
       "Price": 205.08999633789062,
-      "Target Price": 232.00063,
-      "Target Upside(%)": 13.121378001184159,
+      "Target Price": 233.00061,
+      "Target Upside(%)": 13.608959071863257,
       "Opinion Score": 3.0,
       "Opinion": "중립",
       "ROE(%)": 61.327,
@@ -2434,7 +2434,7 @@
       "Operating Margin(%)": 38.714,
       "Gross Margin(%)": 67.363,
       "Profit Margin(%)": 32.923,
-      "PER": 35.959843,
+      "PER": 35.54211,
       "Forward PER": 18.547771,
       "PBR": 5.22626,
       "PSR": 11.674952,
@@ -2720,8 +2720,8 @@
       "Business Summary": "American International Group, Inc. provides insurance products for commercial, institutional, and individual customers in North America and internationally. It operates through three segments: North America Commercial, International Commercial, and Global Personal. The company offers commercial and industrial property insurance, including business interruption and package insurance that cover exposure to made and natural disasters; general liability, environmental, commercial automobile liability, workers' compensation, excess casualty, and crisis management insurance products; risk-sharing and other customized structured programs for large corporate and multinational customers; professional liability insurance; and marine, energy-related property insurance products, aviation, political risk, trade credit, and trade finance products. It also provides group personal accident and business travel products for employees, associations, and other organizations; voluntary and sponsor-paid personal accident and supplemental health products for individuals; and personal auto and homeowners in selected markets, comprehensive extended warranty, device protection insurance, home warranty and related services, and insurance for high net-worth individuals. In addition, the company offers mortgage and other loans receivable, such as commercial mortgages, life insurance policy loans, commercial loans, and other loans and notes receivable. American International Group, Inc. was founded in 1919 and is headquartered in New York, New York.",
       "Currency": "USD",
       "Price": 74.4800033569336,
-      "Target Price": 88.71429,
-      "Target Upside(%)": 19.111554781826268,
+      "Target Price": 88.45238,
+      "Target Upside(%)": 18.759903347622075,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 8.225001,
@@ -2854,7 +2854,7 @@
       "Operating Margin(%)": 10.4899995,
       "Gross Margin(%)": 56.393003,
       "Profit Margin(%)": 8.836000400000001,
-      "PER": 46.36965,
+      "PER": 43.8125,
       "Forward PER": 17.278828,
       "PBR": 3.3348258,
       "PSR": 3.9150667,
@@ -3820,7 +3820,7 @@
       "Operating Margin(%)": 7.1819999999999995,
       "Gross Margin(%)": 100.0,
       "Profit Margin(%)": 8.6899996,
-      "PER": 105.15573,
+      "PER": 102.631996,
       "Forward PER": 18.35617,
       "PBR": 12.31781,
       "PSR": 8.550391,
@@ -3980,8 +3980,8 @@
       "Business Summary": "ASML Holding N.V. provides lithography solutions for the development, production, marketing, sales, upgrading, and servicing of advanced semiconductor equipment systems. The company offers lithography, metrology, and inspection systems. It also provides extreme ultraviolet lithography systems; and deep ultraviolet lithography systems comprising immersion and dry lithography systems solutions to manufacture various range of semiconductor nodes and technologies. In addition, the company offers metrology and inspection systems, including YieldStar optical metrology systems, a diffraction-based wafer metrology platform to assess the quality of patterns on the wafers; and HMI electron beam solutions to locate and analyze individual chip defects. Further, it provides computational lithography solutions, and lithography systems and control software solutions; and refurbishes and upgrades lithography systems, as well as offers customer support and related services. Additionally, the company offers hardware, software, and services to chipmakers to produce the patterns of integrated circuits. It operates in Japan, South Korea, Singapore, Taiwan, China, rest of Asia, the Netherlands, rest of Europe, the Middle East, Africa, and the United States. The company was formerly known as ASM Lithography Holding N.V. and changed its name to ASML Holding N.V. in 2001. ASML Holding N.V. was founded in 1984 and is headquartered in Veldhoven, the Netherlands.",
       "Currency": "USD",
       "Price": 1434.4300537109375,
-      "Target Price": 1967.4413,
-      "Target Upside(%)": 37.15839924785023,
+      "Target Price": 1960.0333,
+      "Target Upside(%)": 36.641957196121375,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 65.636003,
@@ -5262,8 +5262,8 @@
       "Total Revenue": 6814000128.0,
       "Net Income": 1202000000.0,
       "Free Cashflow": 1209750016.0,
-      "52W High": 81.57,
-      "52W High Gap(%)": -10.898614312644616,
+      "52W High": 81.47,
+      "52W High Gap(%)": -10.789247201208074,
       "Above MA50": true,
       "Above MA200": true,
       "MA50": 71.88660057067871,
@@ -5585,7 +5585,7 @@
       "Gross Margin(%)": 29.542,
       "Profit Margin(%)": 15.212,
       "PER": 22.352642,
-      "Forward PER": 17.76932,
+      "Forward PER": 17.74192,
       "PBR": 12.164735,
       "PSR": 3.3602486,
       "Dividend Yield(%)": 113.99999999999999,
@@ -5668,7 +5668,7 @@
       "Operating Margin(%)": 36.425999999999995,
       "Gross Margin(%)": 53.876000000000005,
       "Profit Margin(%)": 28.048000000000002,
-      "PER": 26.383629,
+      "PER": 25.922377,
       "Forward PER": 23.587421,
       "PBR": 6.5284166,
       "PSR": 7.3268743,
@@ -5790,24 +5790,24 @@
       "Target Upside(%)": 11.312608,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
-      "ROE(%)": 23.998,
-      "Operating Margin(%)": 15.923999,
-      "Gross Margin(%)": 55.379999999999995,
-      "Profit Margin(%)": 11.3690004,
+      "ROE(%)": 22.938,
+      "Operating Margin(%)": 15.062000000000001,
+      "Gross Margin(%)": 53.769,
+      "Profit Margin(%)": 10.722999,
       "PER": 13.76652,
       "Forward PER": 12.188748,
       "PBR": 2.977892,
-      "PSR": 1.5228162,
+      "PSR": 1.5155114,
       "Dividend Yield(%)": 204.99999999999997,
-      "Revenue Growth(%)": 3.5000000000000004,
-      "Earnings Growth(%)": 5.0,
-      "Debt/Equity": 177.11,
-      "Current Ratio": 0.274,
-      "Cash/Debt": 0.04848581119869043,
+      "Revenue Growth(%)": 2.1,
+      "Earnings Growth(%)": -38.800000000000004,
+      "Debt/Equity": 176.679,
+      "Current Ratio": 0.247,
+      "Cash/Debt": 0.03319467905458834,
       "Market Cap": 42019069952.0,
-      "Total Revenue": 27593000960.0,
-      "Net Income": 3136999936.0,
-      "Free Cashflow": 1807624960.0,
+      "Total Revenue": 27726000128.0,
+      "Net Income": 2972999936.0,
+      "Free Cashflow": null,
       "52W High": 34.03,
       "52W High Gap(%)": -8.169262415515721,
       "Above MA50": true,
@@ -6290,8 +6290,8 @@
       "Business Summary": "Colgate-Palmolive Company, together with its subsidiaries, manufactures and sells consumer products in the United States and internationally. It operates through two segments: Oral, Personal and Home Care; and Pet Nutrition. The Oral, Personal and Home Care segment offers toothpaste, toothbrushes, mouthwash, bar and liquid hand soaps, shower gels, shampoos, conditioners, deodorants and antiperspirants, skin health products, dishwashing detergents, fabric conditioners, household cleaners, and other related items. This segment markets and sells its products under the Colgate, Palmolive, Darlie, elmex, hello, meridol, Sorriso, Tom's of Maine, EltaMD, Filorga, Irish Spring, Lady Speed Stick, PCA SKIN, Protex, Sanex, Softsoap, Speed Stick, Ajax, Axion, Fabuloso, Murphy, Soupline, and Suavitel brands to a range of traditional and eCommerce retailers, wholesalers, and distributors, as well as dentists and skin health professionals. It also offers pharmaceutical products for dentists and other oral health professionals. The Pet Nutrition segment offers pet nutrition products for everyday nutritional needs under the Hill's Science Diet brand; and a range of therapeutic pet products to help nutritionally support dogs and cats in different stages of health under the Hill's Prescription Diet brand; and a fresh pet food sold to pet specialty and other retailers in Australia under Prime100 brand. This segment markets and sells its products through pet supply retailers, veterinarians, and eCommerce retailers. Colgate-Palmolive Company was founded in 1806 and is headquartered in New York, New York.",
       "Currency": "USD",
       "Price": 95.19999694824219,
-      "Target Price": 102.1,
-      "Target Upside(%)": 7.247902597632616,
+      "Target Price": 102.35,
+      "Target Upside(%)": 7.510507648067555,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 231.736,
@@ -6374,8 +6374,8 @@
       "Business Summary": "Comcast Corporation operates as a media and technology company worldwide. The company operates through Residential Connectivity & Platforms, Business Services Connectivity, Media, Studios, and Theme Parks segments. Its Residential Connectivity & Platforms segment provides residential broadband and wireless connectivity services, residential and business video services, sky-branded entertainment television networks, and advertising. The Business Services Connectivity segment offers connectivity services for small business locations, which include broadband, wireline voice, and wireless services; and ethernet network services for medium-sized customers and larger enterprises. Its Media segment operates NBCUniversal's national and regional cable networks; the NBC and Telemundo broadcast networks and owned local broadcast television stations; and Peacock, a direct-to-consumer streaming services. The company also operates international television networks comprising the Sky Sports networks, as well as other digital properties. Its Studios segment operates NBCUniversal and Sky film and television studio production and distribution operations. The Theme Parks segment operates Universal theme parks in Orlando, Florida; Hollywood, California; Osaka, Japan; and Beijing, China. It also offers a consolidated streaming platforms under the Philadelphia Flyers and the Xfinity Mobile Arena in Philadelphia, Pennsylvania; and Xumo. Comcast Corporation was founded in 1963 and is headquartered in Philadelphia, Pennsylvania.",
       "Currency": "USD",
       "Price": 26.6200008392334,
-      "Target Price": 29.27273,
-      "Target Upside(%)": 9.965173092169577,
+      "Target Price": 29.45455,
+      "Target Upside(%)": 10.648193356136026,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 11.432,
@@ -6509,7 +6509,7 @@
       "Gross Margin(%)": 26.239002,
       "Profit Margin(%)": 9.263,
       "PER": 18.157585,
-      "Forward PER": 12.827645,
+      "Forward PER": 12.831805,
       "PBR": 4.454864,
       "PSR": 1.6565877,
       "Dividend Yield(%)": 202.0,
@@ -7214,8 +7214,8 @@
       "Business Summary": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agentforce, which enables customers to build, deploy, and manage enterprise-grade, autonomous AI agents at scale, enabling humans and agents to work together; Agentforce Sales, an integrated platform that brings together the power of humans with AI agents to help sales teams for selling, managing, and automating entire sales processes; Agentforce Service, which enables companies in every industry to bring all of their customer, employee, IT, and field service needs onto one integrated AI-powered platform; Data 360, a data engine that gives AI agents their context and serves as the foundation for how customers unify service offerings, making their data actionable for both humans and agents; Informatica, an AI-powered data management platform that enables customers to discover, integrate, govern, and deliver trusted data at scale across hybrid and multi-cloud environments; and Slack, a conversational interface for the agentic enterprise where people and agents work together, connecting knowledge, actions, and data in real time. It also provides marketing platforms; commerce services, which empower shopping experiences across various customer touchpoints; integration and analytics solutions; Salesforce Starter, a suite for small and medium-sized businesses that brings sales, service, marketing, and commerce together; and a field service solution that enables companies to connect service agents, dispatchers, and mobile employees through one centralized platform to schedule and dispatch work, as well as track and manage jobs. It serves financial services, healthcare and life sciences, manufacturing, automotive, and government sectors. Salesforce, Inc. was incorporated in 1999 and is headquartered in San Francisco, California.",
       "Currency": "USD",
       "Price": 157.66000366210938,
-      "Target Price": 245.48944,
-      "Target Upside(%)": 55.70812780527594,
+      "Target Price": 244.93388,
+      "Target Upside(%)": 55.355749277370634,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 19.033001,
@@ -7428,24 +7428,24 @@
       "Target Upside(%)": 4.598197805803994,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
-      "ROE(%)": 41.375,
-      "Operating Margin(%)": 23.615,
-      "Gross Margin(%)": 50.990002999999994,
-      "Profit Margin(%)": 17.824,
+      "ROE(%)": 44.549,
+      "Operating Margin(%)": 23.79,
+      "Gross Margin(%)": 51.162,
+      "Profit Margin(%)": 17.879998999999998,
       "PER": 44.278107,
       "Forward PER": 36.437504,
       "PBR": 17.23267,
-      "PSR": 7.713304,
+      "PSR": 7.539771,
       "Dividend Yield(%)": 92.0,
-      "Revenue Growth(%)": 10.9,
-      "Earnings Growth(%)": 13.3,
-      "Debt/Equity": 52.096,
-      "Current Ratio": 1.454,
-      "Cash/Debt": 0.13446282115376718,
+      "Revenue Growth(%)": 9.5,
+      "Earnings Growth(%)": 12.4,
+      "Debt/Equity": 59.154,
+      "Current Ratio": 1.369,
+      "Cash/Debt": 0.056798564002857495,
       "Market Cap": 89170575360.0,
-      "Total Revenue": 11560620032.0,
-      "Net Income": 2054306944.0,
-      "Free Cashflow": 1743985280.0,
+      "Total Revenue": 11826695168.0,
+      "Net Income": 2108359936.0,
+      "Free Cashflow": 1594820992.0,
       "52W High": 233.46,
       "52W High Gap(%)": -3.842197595663477,
       "Above MA50": true,
@@ -7676,8 +7676,8 @@
       "Business Summary": "Delta Air Lines, Inc. provides scheduled air transportation for passengers and cargo in the United States and internationally. The company operates through two segments, Airline and Refinery. Its domestic network centered on core hubs in Atlanta, Detroit, Minneapolis-St. Paul, and Salt Lake City, as well as coastal hub positions in Boston, Los Angeles, New York-LaGuardia, New York-JFK, and Seattle; and international network centered on hubs and market presence in Amsterdam, Bogota, Lima, Mexico City, London-Heathrow, Paris-Charles de Gaulle, Santiago (Chile), Sao Paulo, Seoul-Incheon, and Tokyo. It also provides aircraft maintenance and engineering support, repair, and overhaul services; and vacation packages. The company operates through a fleet of approximately 1,314 aircraft. Delta Air Lines, Inc. was founded in 1924 and is headquartered in Atlanta, Georgia.",
       "Currency": "USD",
       "Price": 81.6500015258789,
-      "Target Price": 102.10833,
-      "Target Upside(%)": 25.056127485358147,
+      "Target Price": 101.775,
+      "Target Upside(%)": 24.647884994518332,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 15.913999,
@@ -7740,8 +7740,8 @@
       "Total Revenue": 17061000192.0,
       "Net Income": 1063000000.0,
       "Free Cashflow": 6371375104.0,
-      "52W High": 239.0,
-      "52W High Gap(%)": -28.17154888328648,
+      "52W High": 238.828,
+      "52W High Gap(%)": -28.119819213431708,
       "Above MA50": false,
       "Above MA200": false,
       "MA50": 176.08690032958984,
@@ -7849,23 +7849,23 @@
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 17.886999,
-      "Operating Margin(%)": 13.826999,
-      "Gross Margin(%)": 26.108998,
-      "Profit Margin(%)": 10.188,
+      "Operating Margin(%)": 12.931999999999999,
+      "Gross Margin(%)": 25.22,
+      "Profit Margin(%)": 10.2,
       "PER": 34.69248,
       "Forward PER": 23.532137,
       "PBR": 5.943384,
-      "PSR": 3.5195708,
+      "PSR": 3.523633,
       "Dividend Yield(%)": 111.00000000000001,
-      "Revenue Growth(%)": -1.7999999999999998,
-      "Earnings Growth(%)": -1.0,
-      "Debt/Equity": 216.659,
-      "Current Ratio": 2.164,
-      "Cash/Debt": 0.08711632493857539,
+      "Revenue Growth(%)": -2.3,
+      "Earnings Growth(%)": -0.8999999999999999,
+      "Debt/Equity": 220.156,
+      "Current Ratio": 2.202,
+      "Cash/Debt": 0.08801542731145956,
       "Market Cap": 167897595904.0,
-      "Total Revenue": 47703998464.0,
+      "Total Revenue": 47649001472.0,
       "Net Income": 4860000256.0,
-      "Free Cashflow": 3985125120.0,
+      "Free Cashflow": 2211875072.0,
       "52W High": 721.22,
       "52W High Gap(%)": -13.656029995181774,
       "Above MA50": false,
@@ -8188,7 +8188,7 @@
       "Operating Margin(%)": 16.565001,
       "Gross Margin(%)": 38.022998,
       "Profit Margin(%)": 9.672,
-      "PER": 22.934278,
+      "PER": 22.455652,
       "Forward PER": 15.045093,
       "PBR": 2.007369,
       "PSR": 2.154897,
@@ -8454,8 +8454,8 @@
       "Total Revenue": 5066358784.0,
       "Net Income": 609382976.0,
       "Free Cashflow": 566022976.0,
-      "52W High": 434.3,
-      "52W High Gap(%)": -15.201473916809382,
+      "52W High": 431.94,
+      "52W High Gap(%)": -14.73815836012018,
       "Above MA50": true,
       "Above MA200": true,
       "MA50": 337.5394006347656,
@@ -8608,7 +8608,7 @@
       "Operating Margin(%)": 27.775,
       "Gross Margin(%)": 52.579,
       "Profit Margin(%)": 16.158001,
-      "PER": 18.398827,
+      "PER": 18.37189,
       "Forward PER": 17.482435,
       "PBR": 1.7990222,
       "PSR": 2.9323483,
@@ -9406,7 +9406,7 @@
       "Operating Margin(%)": 23.618001,
       "Gross Margin(%)": 51.739000000000004,
       "Profit Margin(%)": 10.379,
-      "PER": 18.419525,
+      "PER": 18.227154,
       "Forward PER": 14.209385,
       "PBR": 1.6025066,
       "PSR": 1.9114889,
@@ -9776,8 +9776,8 @@
       "Business Summary": "Expedia Group, Inc. operates as an online travel company in the United States and internationally. The company operates through B2C, B2B, and trivago segments. The B2C segment includes Brand Expedia, a full-service online travel brand offers various travel products and services; Hotels.com for lodging accommodations; Vrbo, an online marketplace for the alternative accommodations; and Orbitz, Travelocity, ebookers, and Wotif Group. The B2B segment provides various travel and non-travel companies including airlines, offline travel agents, online retailers, corporate travel management, and financial institutions who leverage its travel technology and tap into its diverse supply to augment their offerings and market Expedia Group rates and availabilities to its travelers. The trivago segment sends referrals to online travel companies and travel service providers from hotel metasearch websites. In addition, it provides brand advertising through online and offline channels, loyalty programs, mobile apps, and search engine marketing, as well as metasearch, social media, direct and personalized traveler communications on its websites, and through direct e-mail communication with its travelers. The company was formerly known as Expedia, Inc. and changed its name to Expedia Group, Inc. in March 2018. Expedia Group, Inc. was founded in 1996 and is headquartered in Seattle, Washington.",
       "Currency": "USD",
       "Price": 234.9499969482422,
-      "Target Price": 328.7353,
-      "Target Upside(%)": 39.91713312191192,
+      "Target Price": 328.7143,
+      "Target Upside(%)": 39.908195049865604,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 76.747,
@@ -10120,7 +10120,7 @@
       "Operating Margin(%)": 6.140000000000001,
       "Gross Margin(%)": 29.278,
       "Profit Margin(%)": 7.446999999999999,
-      "PER": 35.489735,
+      "PER": 35.18023,
       "Forward PER": 23.499027,
       "PBR": -72.03571,
       "PSR": 2.0574262,
@@ -10867,16 +10867,16 @@
       "Industry": "Aerospace & Defense",
       "Business Summary": "General Electric Company, doing business as GE Aerospace, designs and produces commercial and defense aircraft engines, integrated engine components, electric power, and aircraft systems. The company operates through two segments, Commercial Engines & Services, and Defense & Propulsion Technologies. The Commercial Engines & Services segment designs, develops, manufactures, maintenance, repair, and overhaul (MRO) services of jet engines and sale of spare parts for commercial airframes, business aviation, and aeroderivative applications. The Defense & Propulsion Technologies designs, develops, manufactures, and services jet engines and avionics and power systems for governments, militaries, and commercial airframers, as well as MRO of engines and the sale of spare parts. This segment also offers aircraft components and systems, such as small turboprop engines, aeroengine mechanical transmissions, turbines, combustors and controls, additive manufacturing, propeller systems, ignition systems, sensors and engine accessories for fixed wing and rotorcraft applications for commercial and military end users under the Avio Aero, Unison, Dowty Propellers, and Colibrium Additive brands. The company operates in the United States, Europe, Asia, the Americas, the Middle East, and Africa. General Electric Company was incorporated in 1892 and is based in Evendale, Ohio.",
       "Currency": "USD",
-      "Price": 339.44000244140625,
+      "Price": null,
       "Target Price": 377.36365,
-      "Target Upside(%)": 11.172415533181045,
+      "Target Upside(%)": null,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 50.165004,
       "Operating Margin(%)": 19.681999,
       "Gross Margin(%)": 30.064999999999998,
       "Profit Margin(%)": 17.313999,
-      "PER": 38.793144,
+      "PER": 37.926258,
       "Forward PER": 36.396584,
       "PBR": 20.018873,
       "PSR": 6.6715035,
@@ -10891,13 +10891,13 @@
       "Net Income": 9201999872.0,
       "Free Cashflow": 6332375040.0,
       "52W High": 388.84,
-      "52W High Gap(%)": -12.704453646382508,
-      "Above MA50": true,
-      "Above MA200": true,
-      "MA50": 321.0726013183594,
-      "MA200": 324.37480056762695,
-      "One Year Return(%)": 10.491198816051849,
-      "Valuation": "중립"
+      "52W High Gap(%)": null,
+      "Above MA50": false,
+      "Above MA200": false,
+      "MA50": null,
+      "MA200": null,
+      "One Year Return(%)": null,
+      "Valuation": "비싼 편"
     },
     {
       "Ticker": "GEHC",
@@ -11078,8 +11078,8 @@
       "Business Summary": "General Mills, Inc. manufactures and markets branded consumer food in the United States and internationally. The company operates through four segments: North America Retail; International; North America Pet; and North America Foodservice. It offers snacks, including grain, fruit and savory snacks, nutrition bars, and frozen hot snacks; ready-to-eat cereal; convenient meals comprising meal kits, ethnic meals, pizza, soup, side dish mixes, frozen breakfast, and frozen entrees; wholesome natural pet food; refrigerated and frozen dough; baking mixes and ingredients; and ice cream products. The company also offers dog and cat food, such as dry food, wet food, fresh food, and treats. In addition, it operates 232 and franchises 376 ice cream parlors. The company markets its products under the Annie's, Betty Crocker, Bisquick, Blue Buffalo, Bugles, Cascadian Farm, Cheerios, Chex, Cinnamon Toast Crunch, Cocoa Puffs, Cookie Crisp, Dunkaroos, Edgard & Cooper, Fiber One, Fruit by the Foot, Fruit Gushers, Fruit Roll-Ups, Gardetto's, Gold Medal, Golden Grahams, Häagen-Dazs, Kitano, Kix, Lärabar, Latina, Lucky Charms, Nature Valley, Nudges, Oatmeal Crisp, Old El Paso, Pillsbury, Progresso, Tastefuls, Tiki Pets, Total, Totino's, Trix, True Solutions, Wanchai Ferry, Wheaties, Wilderness, and Yoki brands. It sells its products to grocery stores, mass merchandisers, membership stores, natural food chains, drug, dollar and discount chains, e-commerce retailers, commercial and noncommercial foodservice distributors and operators, restaurants, convenience stores, and pet specialty stores. The company was founded in 1866 and is headquartered in Minneapolis, Minnesota.",
       "Currency": "USD",
       "Price": 29.93000030517578,
-      "Target Price": 34.21111,
-      "Target Upside(%)": 14.303740899340678,
+      "Target Price": 33.76667,
+      "Target Upside(%)": 12.81880940763218,
       "Opinion Score": 3.0,
       "Opinion": "중립",
       "ROE(%)": -5.2010003,
@@ -11582,8 +11582,8 @@
       "Business Summary": "Halliburton Company provides products and services to the energy industry worldwide. It operates in two segments, Completion and Production, and Drilling and Evaluation. The Completion and Production segment offers production enhancement services that include stimulation and sand control services; cementing services, such as well bonding and casing, and casing equipment; and completion tools that offer downhole solutions and services, including well completion products and services, intelligent well completions, liner hanger systems, sand control systems, multilateral systems, and service tools. This segment also provides electrical submersible pumps, as well as artificial lift services; production solutions comprising coiled tubing, hydraulic workover units, downhole tools, and pumping and nitrogen services; pipeline and process services, such as pre-commissioning, commissioning, maintenance, and decommissioning; and specialty chemicals and services. The Drilling and Evaluation segment offers drilling fluid systems, performance additives, completion fluids, solids control, specialized testing equipment, and waste management services; drilling systems and services; wireline and perforating services consisting of open-hole logging, and cased-hole and slickline; and drill bits and services comprising roller cone bits, fixed cutter bits, hole enlargement, and related downhole tools and services, as well as coring equipment and services. This segment also provides cloud based digital services and artificial intelligence solutions on an open architecture for subsurface insights, integrated well construction, and reservoir and production management; testing and subsea services, such as acquisition and analysis of reservoir information and optimization solutions; and project management and integrated asset management services. Halliburton Company was founded in 1919 and is based in Houston, Texas.",
       "Currency": "USD",
       "Price": 29.399999618530273,
-      "Target Price": 43.04,
-      "Target Upside(%)": 46.39455972262218,
+      "Target Price": 43.08,
+      "Target Upside(%)": 46.530614146156225,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 18.778999,
@@ -12305,7 +12305,7 @@
       "Gross Margin(%)": 35.015,
       "Profit Margin(%)": 13.783999999999999,
       "PER": 25.109573,
-      "Forward PER": 18.899128,
+      "Forward PER": 18.879461,
       "PBR": 5.603171,
       "PSR": 3.4888418,
       "Dividend Yield(%)": 142.0,
@@ -13018,7 +13018,7 @@
       "Operating Margin(%)": 18.215999,
       "Gross Margin(%)": 42.565,
       "Profit Margin(%)": 17.198999,
-      "PER": 23.648726,
+      "PER": 23.44944,
       "Forward PER": 21.090342,
       "PBR": 3.0522852,
       "PSR": 3.9813182,
@@ -13052,8 +13052,8 @@
       "Business Summary": "IREN Limited operates as a vertically integrated AI cloud services platform in Australia and Canada. It develops, owns, and operates data centers, including the associated land, grid connections, and substations, as well as buildings and cooling. The company also owns and operates compute layers, such as GPUs, CPUs, storage, servers, and networking deployed within that data center infrastructure; and software layers comprising managed services and enterprise support that enables customers to deploy, operate, and manage AI workloads. In addition, it is involved in Bitcoin mining. Further, its division IREN Europe operates a planned AI data center in Badajoz, Spain that deliver approximately 300MW of capacity, including managed services to customers seeking greater choice over where their AI workloads run and how their data and infrastructure are managed in Europe. The company was formerly known as Iris Energy Limited and changed its name to IREN Limited in November 2024. IREN Limited was incorporated in 2018 and is based in Sydney, Australia.",
       "Currency": "USD",
       "Price": 14.180000305175781,
-      "Target Price": 49.71714,
-      "Target Upside(%)": 250.6145199577532,
+      "Target Price": 49.24095,
+      "Target Upside(%)": 247.25633949406028,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": -33.799,
@@ -13434,24 +13434,24 @@
       "Target Upside(%)": 28.20240316807108,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
-      "ROE(%)": 66.369003,
-      "Operating Margin(%)": 5.095000000000001,
-      "Gross Margin(%)": 9.2259996,
-      "Profit Margin(%)": 2.8979999999999997,
+      "ROE(%)": 98.44500000000001,
+      "Operating Margin(%)": 5.205,
+      "Gross Margin(%)": 9.093001000000001,
+      "Profit Margin(%)": 3.237,
       "PER": 25.056845,
       "Forward PER": 11.281521,
-      "PBR": 20.270742,
-      "PSR": 0.89344054,
-      "Dividend Yield(%)": 11.0,
-      "Revenue Growth(%)": 28.599999999999998,
-      "Earnings Growth(%)": 88.8,
-      "Debt/Equity": 268.336,
-      "Current Ratio": 0.993,
-      "Cash/Debt": 0.4007836231736473,
+      "PBR": 25.11919,
+      "PSR": 0.7991731,
+      "Dividend Yield(%)": 10.0,
+      "Revenue Growth(%)": 51.1,
+      "Earnings Growth(%)": 187.4,
+      "Debt/Equity": 313.101,
+      "Current Ratio": 0.985,
+      "Cash/Debt": 0.3498390476876209,
       "Market Cap": 32122761216.0,
-      "Total Revenue": 35953999872.0,
-      "Net Income": 1042000000.0,
-      "Free Cashflow": 1282875008.0,
+      "Total Revenue": 40194998272.0,
+      "Net Income": 1300999936.0,
+      "Free Cashflow": 1470499968.0,
       "52W High": 428.93,
       "52W High Gap(%)": -27.037047663936274,
       "Above MA50": true,
@@ -13469,7 +13469,7 @@
       "Stock": "JCI - Johnson Controls International plc",
       "Sector": "Industrials",
       "Industry": "Building Products & Equipment",
-      "Business Summary": "Johnson Controls International plc, together with its subsidiaries, engages in engineering, manufacturing, commissioning, and retrofitting building products and systems in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific. The company designs, manufactures, sells, installs, and services heating, ventilating, air conditioning, controls, building management, refrigeration, integrated electronic security, integrated fire detection and suppression systems, and digital solutions. It also provides energy solutions and technical services, including inspection, scheduled maintenance, and repair and replacement of mechanical and control systems, as well as data-driven building solutions. It serves airport, commercial real estate, data centers, federal government, healthcare, higher education, hospitality, industrial and manufacturing, K-12 education, local government, marine and navy, pharmaceutical, public and affordable housing, sports and entertainment, and state government industries. Johnson Controls International plc was incorporated in 1885 and is based in Cork, Ireland.",
+      "Business Summary": "Johnson Controls International plc, together with its subsidiaries, engages in engineering, manufacturing, commissioning, and retrofitting building products and systems in the Americas, Europe, the Middle East, Africa, and the Asia-Pacific. The company designs, manufactures, sells, installs, and services heating, ventilating, air conditioning, controls, building management, refrigeration, integrated electronic security, and integrated fire detection and suppression systems, as well as digital solutions. It also provides energy solutions and technical services, including inspection, scheduled maintenance, and repair and replacement of mechanical and control systems, as well as data-driven building solutions. It serves airport, commercial real estate, data centers, federal government, healthcare, higher education, hospitality, industrial and manufacturing, K-12 education, local government, marine and navy, pharmaceutical, public and affordable housing, sports and entertainment, and state government industries. Johnson Controls International plc was incorporated in 1885 and is based in Cork, Ireland.",
       "Currency": "USD",
       "Price": 142.38999938964844,
       "Target Price": 168.5238,
@@ -13721,7 +13721,7 @@
       "Stock": "KEYS - Keysight Technologies, Inc.",
       "Sector": "Technology",
       "Industry": "Scientific & Technical Instruments",
-      "Business Summary": "Keysight Technologies, Inc. provides electronic design and test solutions worldwide. The company operates through Communications Solutions Group and Electronic Industrial Solutions Group segments. It offers electronic design and test software, instrumentation, systems, and related services used in the design, simulation, validation, manufacturing, installation, and optimization of communication systems in wireless, data center ecosystem, enterprise, and aerospace, defense, and government end markets. The company also develops and deploys communications products and services; and operates communications networks. In addition, it provides electronic design, test and simulation software, instrumentation, systems, computer-aided engineering solutions, and related services used in the design, simulation, validation, manufacturing, installation, and optimization of electronic equipment in the automotive and energy, semiconductor solutions, and general electronics industries. Further, the company offers product support; technical and application support for hardware, software, and solutions; and professional services, such as installation, training, engineering, optimization of equipment and solution adoption, utilization, and integration services. Additionally, it provides oscilloscopes; generators, sources and power supplies; software products; analyzers; wireless products; network test and security; modular instruments; meters; network visibility; and other products, as well as KeysightCare support plans, calibration, repair, technology refresh, test as a service, network/security, consulting, financial alternatives, education, software testing, support, managed, device vulnerability analysis, support portal, and used equipment services. Keysight Technologies, Inc. was founded in 1939 and is headquartered in Santa Rosa, California.",
+      "Business Summary": "Keysight Technologies, Inc. provides electronic design and test solutions in the Americas, Europe, and Asia Pacific. The company operates through Communications Solutions Group and Electronic Industrial Solutions Group segments. It offers electronic design and test software, instrumentation, systems, and related services used in the design, simulation, validation, manufacturing, installation, and optimization of communication systems in wireless, data center ecosystem, enterprise, and aerospace, defense, and government end markets. The company also develops and deploys communications products and services; and operates communications networks. In addition, it provides electronic design, test and simulation software, instrumentation, systems, computer-aided engineering solutions, and related services used in the design, simulation, validation, manufacturing, installation, and optimization of electronic equipment in the automotive and energy, semiconductor solutions, and general electronics industries. Further, the company offers product support; technical and application support for hardware, software, and solutions; and professional services, such as installation, training, engineering, optimization of equipment and solution adoption, utilization, and integration services. Additionally, it provides oscilloscopes; generators, sources and power supplies; software products; analyzers; wireless products; network test and security; modular instruments; meters; network visibility; and other products, as well as KeysightCare support plans, calibration, repair, technology refresh, test as a service, network/security, consulting, financial alternatives, education, software testing, support, managed, device vulnerability analysis, support portal, and used equipment services. The company was founded in 1939 and is headquartered in Santa Rosa, California.",
       "Currency": "USD",
       "Price": 332.7799987792969,
       "Target Price": 382.66666,
@@ -14018,8 +14018,8 @@
       "Business Summary": "The Coca-Cola Company, a beverage company, manufactures and sells various nonalcoholic beverages in the United States and internationally. The company provides Trademark Coca-Cola, sparkling soft drinks and flavors; water, sports, coffee, and tea; juice, value-added dairy, and plant-based beverages; and emerging beverages. It also offers beverage concentrates and syrups, as well as fountain syrups to fountain retailers comprising restaurants and convenience stores. The company sells its products under the Coca-Cola, Diet Coke/Coca-Cola Light, Coca-Cola Zero Sugar, caffeine free Diet Coke, Cherry Coke, Fanta, Sprite, Simply, Fanta Orange, Fanta Zero Orange, Fanta Zero Sugar, Fanta Apple, Sprite Zero Sugar, Simply Orange, Simply Apple, Simply Grapefruit, Fresca, Schweppes, Thums Up, Aquarius, Ayataka, BODYARMOR, Ciel, Costa, Crystal, Dasani, Fuze Tea, Georgia, glacéau smartwater, glacéau vitaminwater, Gold Peak, I LOHAS, Powerade, Topo Chico, Core Power, Del Valle, fairlife, innocent, Maaza, Minute Maid, Minute Maid Pulpy, Santa Clara, and dogadan brands. It operates through a network of independent bottling partners, distributors, wholesalers, and retailers, as well as through bottling and distribution operators. The Coca-Cola Company was founded in 1886 and is headquartered in Atlanta, Georgia.",
       "Currency": "USD",
       "Price": 93.37999725341797,
-      "Target Price": 100.8,
-      "Target Upside(%)": 7.946030161518802,
+      "Target Price": 101.08,
+      "Target Upside(%)": 8.245880245300818,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 40.592998,
@@ -14362,7 +14362,7 @@
       "Operating Margin(%)": 27.565,
       "Gross Margin(%)": 47.864000000000004,
       "Profit Margin(%)": 19.336000000000002,
-      "PER": 32.812084,
+      "PER": 32.681877,
       "Forward PER": 25.267101,
       "PBR": 5.754562,
       "PSR": 6.260175,
@@ -14572,7 +14572,7 @@
       "Operating Margin(%)": 10.942,
       "Gross Margin(%)": 32.441002000000005,
       "Profit Margin(%)": 7.2519995,
-      "PER": 18.305368,
+      "PER": 18.092869,
       "Forward PER": 17.295689,
       "PBR": -19.103485,
       "PSR": 1.3252574,
@@ -14670,8 +14670,8 @@
       "Total Revenue": 10871429120.0,
       "Net Income": 1302592000.0,
       "Free Cashflow": 1069660480.0,
-      "52W High": 217.26,
-      "52W High Gap(%)": -58.27119411667616,
+      "52W High": 217.22,
+      "52W High Gap(%)": -58.26350996127918,
       "Above MA50": false,
       "Above MA200": false,
       "MA50": 102.00039993286133,
@@ -14858,8 +14858,8 @@
       "Business Summary": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and services for account holders, merchants, financial institutions, digital partners, businesses, governments, and other organizations, such as programs that enable issuers to provide consumers with credits to defer payments; payment products and solutions that allow its customers to access funds in deposit and other accounts; prepaid programs services; consumer bill payment services; and commercial credit, debit, and prepaid payment products and solutions. It also provides solutions that enable businesses or governments to make payments to businesses, including Virtual Card Number, which is generated dynamically from an existing account and leverages the credit limit of the funding account; and a platform to optimize supplier payment enablement campaigns for financial institutions. In addition, the company offers Mastercard Move, which partners with digital messaging and payment platforms to enable consumers to send money directly within applications to other consumers; and partners with central banks, fintechs, and financial institutions, as well as enables various cross-border payment flows. Further, it provides security solutions; marketing, personalization, and issuer and merchant loyalty services; business and operational intelligence, advanced analytics and AI, consulting and agentic solutions, and payments and portfolio optimization; digital and authentication; processing and gateway solutions; and other solutions. The company offers payment solutions and services under the MasterCard, Maestro, and Cirrus names. Mastercard Incorporated was founded in 1966 and is headquartered in Purchase, New York.",
       "Currency": "USD",
       "Price": 654.7999877929688,
-      "Target Price": 733.45874,
-      "Target Upside(%)": 12.012638007546993,
+      "Target Price": 733.83374,
+      "Target Upside(%)": 12.069907403849832,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 231.366,
@@ -14908,7 +14908,7 @@
       "Operating Margin(%)": 26.301000000000002,
       "Gross Margin(%)": 58.220000000000006,
       "Profit Margin(%)": 17.427,
-      "PER": 35.454544,
+      "PER": 35.67073,
       "Forward PER": 35.675407,
       "PBR": 2.5682113,
       "PSR": 6.254789,
@@ -15236,8 +15236,8 @@
       "Business Summary": "Mondelez International, Inc., through its subsidiaries, manufactures, markets, and sells snack food and beverage products in Latin America, North America, Asia, the Middle East, Africa, and Europe. The company provides biscuits and baked snacks, including cookies, crackers, salted snacks, snack bars, and cakes and pastries; chocolates; and gums and candies, as well as various cheese, grocery, and powdered beverage products. Its brand portfolio includes Oreo, Ritz, LU, CLIF Bar, Tate's Bake Shop biscuits and baked snacks, Cadbury Dairy Milk, Milka, and Toblerone chocolate. It serves supermarket chains, wholesalers, supercenters, club stores, mass merchandisers, distributors, convenience stores, gasoline stations, drug stores, value stores, and other retail food outlets through direct store delivery, company-owned and satellite warehouses, distribution centers, third-party distributors, and other facilities, as well as through independent sales offices and agents. The company also sells products directly to businesses and consumers through e-retail platforms, retailer digital platforms, as well as through its direct-to-consumer websites and social media platforms. Mondelez International, Inc. was formerly known as Kraft Foods Inc. and changed its name to Mondelez International, Inc. in October 2012. The company was incorporated in 2000 and is headquartered in Chicago, Illinois.",
       "Currency": "USD",
       "Price": 63.11000061035156,
-      "Target Price": 71.6087,
-      "Target Upside(%)": 13.466485988679345,
+      "Target Price": 71.69565,
+      "Target Upside(%)": 13.604261300292531,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 15.478,
@@ -16126,7 +16126,7 @@
       "Operating Margin(%)": 24.430999,
       "Gross Margin(%)": 51.74999999999999,
       "Profit Margin(%)": 16.535999,
-      "PER": 44.921963,
+      "PER": 44.49243,
       "Forward PER": 28.56295,
       "PBR": 30.111086,
       "PSR": 7.325174,
@@ -16211,7 +16211,7 @@
       "Gross Margin(%)": 0.0,
       "Profit Margin(%)": 31.868000000000002,
       "PER": 9.820073,
-      "Forward PER": 8.95331,
+      "Forward PER": 8.952601,
       "PBR": 1.0793632,
       "PSR": 2.86202,
       "Dividend Yield(%)": 383.0,
@@ -16283,31 +16283,31 @@
       "Stock": "MU - Micron Technology, Inc.",
       "Sector": "Technology",
       "Industry": "Semiconductors",
-      "Business Summary": "Micron Technology, Inc. engages in the provision of semiconductor memory and storage products in the United States, Taiwan, Mainland China, other Asia Pacific countries, Japan, Europe, and internationally. It operates through Cloud Memory Business Unit, Core Data Center Business Unit, Mobile and Client Business Unit, and Automotive and Embedded Business Unit segments. The company provides dynamic random access memory (DRAM) products, including High-Bandwidth Memory, doublie data rate, low-power DRAM, and graphics DRAM products; NAND products comprising solid state drives, managed NAND, and multi-chip packages; and NOR products. The company sells its products under the Micron brand name and private labels through its own direct sales force, sales or representative offices, as well as through distributors, retailers, and independent sales representatives. Micron Technology, Inc. was founded in 1978 and is headquartered in Boise, Idaho.",
+      "Business Summary": "Micron Technology, Inc. engages in the provision of semiconductor memory and storage products in the United States, Taiwan, Mainland China, other Asia Pacific countries, Japan, Europe, and internationally. It operates through Cloud Memory Business Unit, Core Data Center Business Unit, Mobile and Client Business Unit, and Automotive and Embedded Business Unit segments. The company provides dynamic random access memory (DRAM) products, including High-Bandwidth Memory, doublie data rate, low-power DRAM, and graphics DRAM products; NAND products comprising solid state drives, managed NAND, and multi-chip packages; and NOR products. It also develops silicon carbide (SiC) solutions for advanced packaging. The company sells its products under the Micron brand name and private labels through its own direct sales force, sales or representative offices, as well as through distributors, retailers, and independent sales representatives. Micron Technology, Inc. was founded in 1978 and is headquartered in Boise, Idaho.",
       "Currency": "USD",
       "Price": 806.3699951171875,
       "Target Price": 1312.9111,
       "Target Upside(%)": 62.81745451220544,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
-      "ROE(%)": 88.26,
-      "Operating Margin(%)": 74.586,
-      "Gross Margin(%)": 80.716,
-      "Profit Margin(%)": 63.796,
+      "ROE(%)": 104.47599999999998,
+      "Operating Margin(%)": 79.69500000000001,
+      "Gross Margin(%)": 84.639,
+      "Profit Margin(%)": 69.306,
       "PER": 7.755795,
       "Forward PER": 3.913576,
-      "PBR": 6.5906825,
-      "PSR": 6.871317,
+      "PBR": 4.964385,
+      "PSR": 4.996653,
       "Dividend Yield(%)": 7.000000000000001,
-      "Revenue Growth(%)": 379.3,
-      "Earnings Growth(%)": 1059.5,
-      "Debt/Equity": 3.743,
-      "Current Ratio": 3.314,
-      "Cash/Debt": 8.386561497242674,
+      "Revenue Growth(%)": 366.29999999999995,
+      "Earnings Growth(%)": 795.4,
+      "Debt/Equity": 2.576,
+      "Current Ratio": 4.108,
+      "Cash/Debt": 15.051434091062395,
       "Market Cap": 915176947712.0,
-      "Total Revenue": 133188001792.0,
-      "Net Income": 84968996864.0,
-      "Free Cashflow": 29140250624.0,
+      "Total Revenue": 183157997568.0,
+      "Net Income": 126939996160.0,
+      "Free Cashflow": 43818373120.0,
       "52W High": 1255.0,
       "52W High Gap(%)": -35.74741074763447,
       "Above MA50": true,
@@ -16664,28 +16664,28 @@
       "Business Summary": "NIKE, Inc., together with its subsidiaries, designs, develops, markets, and sells athletic footwear, apparel, equipment, accessories, and services for men, women, and kids in North America, Europe, the Middle East, Africa, Greater China, the Asia Pacific, and Latin America. The company offers its products under the NIKE, Jordan, Converse, Jumpman, Chuck Taylor, All Star, One Star, Star Chevron, and Jack Purcell trademarks. It also provides a line of performance equipment and accessories, including bags, socks, sport balls, eyewear, timepieces, digital devices, bats, gloves, protective equipment, and other equipment for sports activities; and sports apparel, as well as sells products to wholesale customers and directly to consumers through NIKE Direct operations; distributes and licenses casual sneakers, apparel, and accessories; and markets apparel with licensed college and professional team and league logos. In addition, the company offers consumer services and experiences, including sport focused events and activations; fitness and activity apps; sport, fitness, and wellness content; and digital services and features in retail stores. It sells its products to footwear stores; sporting goods stores; athletic specialty stores; department stores; skate, tennis, and golf shops; and other wholesale accounts through NIKE-owned retail stores, independent distributors, licensees, sales representatives, and digital platforms. The company was formerly known as Blue Ribbon Sports, Inc. and changed its name to NIKE, Inc. in May 1971. NIKE, Inc. was founded in 1964 and is headquartered in Beaverton, Oregon.",
       "Currency": "USD",
       "Price": 31.75,
-      "Target Price": 36.10526,
-      "Target Upside(%)": 13.717354330708664,
+      "Target Price": 35.98684,
+      "Target Upside(%)": 13.344377952755915,
       "Opinion Score": 3.0,
       "Opinion": "중립",
-      "ROE(%)": 21.563,
-      "Operating Margin(%)": 9.028,
-      "Gross Margin(%)": 43.407002,
-      "Profit Margin(%)": 6.74,
+      "ROE(%)": 19.188999000000003,
+      "Operating Margin(%)": 8.895000999999999,
+      "Gross Margin(%)": 43.55,
+      "Profit Margin(%)": 6.393000499999999,
       "PER": 15.264423,
       "Forward PER": 23.17332,
       "PBR": 3.0936375,
-      "PSR": 1.027621,
+      "PSR": 1.0600525,
       "Dividend Yield(%)": 482.0,
-      "Revenue Growth(%)": -4.3,
-      "Earnings Growth(%)": -2.1,
-      "Debt/Equity": 73.095,
-      "Current Ratio": 2.075,
-      "Cash/Debt": 0.7521797622994594,
+      "Revenue Growth(%)": -11.3,
+      "Earnings Growth(%)": -31.1,
+      "Debt/Equity": 63.566,
+      "Current Ratio": 2.214,
+      "Cash/Debt": 0.7167559590346173,
       "Market Cap": 47158554624.0,
-      "Total Revenue": 45890998272.0,
-      "Net Income": 3092999936.0,
-      "Free Cashflow": 1766875008.0,
+      "Total Revenue": 44487000064.0,
+      "Net Income": 2844000000.0,
+      "Free Cashflow": null,
       "52W High": 68.49,
       "52W High Gap(%)": -53.642867571908305,
       "Above MA50": false,
@@ -17924,8 +17924,8 @@
       "Business Summary": "PepsiCo, Inc. engages in the manufacture, marketing, distribution, and sale of various beverages and convenient foods worldwide. The company operates through six segments: PepsiCo Foods North America; PepsiCo Beverages North America; International Beverages Franchise; Europe, Middle East and Africa; Latin America Foods; and Asia Pacific Foods. It offers cereals, chips, dips, granola bars, oatmeal, pasta, rice, and syrups and mixes; refrigerated dips and spreads; beverage concentrates, fountain syrups, and finished goods; and ready-to-drink tea and coffee products. The company also provides SodaStream sparkling water makers and related products, as well as various dairy products under the Agusha, Chudo, and Domik v Derevne brands. It serves wholesale and other distributors, foodservice customers, grocery stores, drug stores, convenience stores, discount/dollar stores, mass merchandisers, membership stores, hard discounters, e-commerce retailers and authorized independent bottlers, and others through a network of direct-store-delivery, customer warehouse, and distributor networks, as well as directly to consumers through e-commerce platforms and retailers. PepsiCo, Inc. was founded in 1898 and is based in Purchase, New York.",
       "Currency": "USD",
       "Price": 139.3699951171875,
-      "Target Price": 141.18182,
-      "Target Upside(%)": 1.3000107241799341,
+      "Target Price": 141.54546,
+      "Target Upside(%)": 1.5609277168900482,
       "Opinion Score": 3.0,
       "Opinion": "중립",
       "ROE(%)": 52.187,
@@ -17966,8 +17966,8 @@
       "Business Summary": "Pfizer Inc. discovers, develops, manufactures, markets, distributes, and sells biopharmaceutical products in the United States and internationally. It operates in three segments: Biopharma, PC1, and Pfizer Ignite. The company offers internal medicine products, including cardiovascular metabolic diseases products under the Eliquis brand; migraine products under the Nurtec ODT/Vydura and Zavzpret brand; vaccines under the Prevnar family, Abrysvo, Nimenrix, FSME/IMMUN-TicoVac, and Trumenba brands; and Paxlovid for the treatment of COVID-19. It also provides inflammation and immunology products, such as Xeljanz, Enbrel, Cibinqo, Litfulo, Eucrisa, and Velsipity; rare disease products for therapeutic areas comprising amyloidosis, hemophilia, and endocrine diseases under the Vyndaqel family, Genotropin, BeneFIX, Xyntha, Somavert, Ngenla, and Hympavzi brands; and anti-infective and immunoglobulin medicines under the Zavicefta, Octagam, and Panzyga brands. In addition, the company offers oncology products comprising ADCs, small molecules, bispecific, and other immunotherapies for the treatment of cancers, including breast cancer, genitourinary cancer, and hematologic malignancies, as well as melanoma, gastrointestinal, gynecological, and lung cancer under the Ibrance, Xtandi, Padcev, Adcetris, Inlyta, Lorbrena, Bosulif, Tukysa, Braftovi, Mektovi, Orgovyx, Elrexfio, Tivdak, and Talzenna brands. Further, it provides biosimilars under the Inflectra brand; oncology biosimilars comprising Retacrit, Ruxience, Zirabev, Trazimera and Nivestym, and other biosimilars; and sterile injectables, such as Sulperazon, Atgam, Fragmin, Solu Medrol, Solu Cortef, and Bicillin. The company has collaboration agreements with Bristol-Myers Squibb Company; Astellas Pharma US, Inc.; Merck KGaA; and BioNTech SE, as well as a strategic collaboration with Boltz, PBC to develop and deploy biomolecular AI foundation models. Pfizer Inc. was founded in 1849 and is headquartered in New York, New York.",
       "Currency": "USD",
       "Price": 25.790000915527344,
-      "Target Price": 29.91346,
-      "Target Upside(%)": 15.98859611513257,
+      "Target Price": 29.68269,
+      "Target Upside(%)": 15.093791959227865,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 4.468,
@@ -18050,8 +18050,8 @@
       "Business Summary": "The Procter & Gamble Company provides branded consumer packaged goods worldwide. It operates through five segments: Beauty; Grooming; Health Care; Fabric & Home Care; and Baby, Feminine & Family Care. The company offers conditioners, shampoos, styling aids, and treatments under the Head & Shoulders, Herbal Essences, Pantene, and Rejoice brands; antiperspirants, deodorants, and personal cleansing products under the Native, Old Spice, Safeguard, and Secret brands; and facial moisturizers, cleaners, and treatments under the Olay and SK-II brands. It also provides blades, razors, shave products, appliances, and other grooming products under the Braun, Gillette, and Venus brands. In addition, the company offers toothbrushes, toothpastes, and other oral care products under the Crest and Oral-B brands; and gastrointestinal, pain relief, rapid diagnostics, respiratory, vitamins/minerals/supplements, and other personal health care products under the Metamucil, Neurobion, Pepto-Bismol, and Vicks brands. Further, it provides fabric enhancers, and laundry additives and detergents under the Ariel, Downy, Gain, and Tide brands; and air and dish care, P&G professional, and surface care under the Cascade, Dawn, Fairy, Febreze, Mr. Clean, and Swiffer brands. Additionally, the company offers baby wipes, taped diapers, and pants under the Luvs and Pampers brands; adult incontinence and menstrual care products under the Always, Always Discreet, and Tampax brands; and paper towels, tissues, and toilet papers under the Bounty, Charmin, and Puffs brands. It sells its products through mass merchandisers, social ecommerce channels, grocery and specialty beauty stores, membership club stores, drug and department stores, distributors, wholesalers, airport duty-free and high-frequency stores, pharmacies, electronics stores, and professional channels, as well as directly to consumers. The company was founded in 1837 and is headquartered in Cincinnati, Ohio.",
       "Currency": "USD",
       "Price": 174.27999877929688,
-      "Target Price": 180.73914,
-      "Target Upside(%)": 3.7061861750887326,
+      "Target Price": 181.3913,
+      "Target Upside(%)": 4.080388610576402,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 29.609,
@@ -18226,8 +18226,8 @@
       "Operating Margin(%)": 14.055000000000001,
       "Gross Margin(%)": 21.599,
       "Profit Margin(%)": 7.402,
-      "PER": 28.188658,
-      "Forward PER": 16.072878,
+      "PER": 28.46949,
+      "Forward PER": 16.072233,
       "PBR": 4.213155,
       "PSR": 2.073515,
       "Dividend Yield(%)": 260.0,
@@ -18344,8 +18344,8 @@
       "Business Summary": "Philip Morris International Inc. operates as a tobacco company. The company offers cigarettes and smoke-free products, including heat-not-burn, e-vapor, and oral nicotine products under the IQOS, VEEV, and ZYN brands; and consumer accessories, such as lighters and matches. It also offers wellness products. The company was incorporated in 1987 and is headquartered in Stamford, Connecticut.",
       "Currency": "USD",
       "Price": 180.94000244140625,
-      "Target Price": 212.0625,
-      "Target Upside(%)": 17.20045160752783,
+      "Target Price": 212.5,
+      "Target Upside(%)": 17.44224446377678,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": null,
@@ -19193,7 +19193,7 @@
       "Gross Margin(%)": 0.0,
       "Profit Margin(%)": 31.288,
       "PER": 9.389105,
-      "Forward PER": 8.462123,
+      "Forward PER": 8.455155,
       "PBR": 1.2443275,
       "PSR": 2.7936018,
       "Dividend Yield(%)": 501.99999999999994,
@@ -19780,7 +19780,7 @@
       "Operating Margin(%)": 52.402997,
       "Gross Margin(%)": 74.54799399999999,
       "Profit Margin(%)": 34.542,
-      "PER": 20.323435,
+      "PER": 19.872757,
       "Forward PER": 23.775955,
       "PBR": -4.0648627,
       "PSR": 6.890366,
@@ -19906,7 +19906,7 @@
       "Operating Margin(%)": 51.107,
       "Gross Margin(%)": 97.506,
       "Profit Margin(%)": 39.333,
-      "PER": 15.859829,
+      "PER": 15.725423,
       "Forward PER": 11.971442,
       "PBR": 3.539195,
       "PSR": 5.9177036,
@@ -20024,8 +20024,8 @@
       "Business Summary": "The Sherwin-Williams Company engages in the development, manufacture, distribution, and sale of paint, coatings, and related products to professional, industrial, commercial and retail customers. The company operates through three segments: Paint Stores Group, Consumer Brands Group, and Performance Coatings Group. The Paint Stores Group segment offers architectural paint and coatings; protective and marine products; and OEM product finishes and related products for architectural and industrial paint contractors, and do-it-yourself homeowners under the Sherwin-Williams brand. The Consumer Brands Group segment supplies a portfolio of branded and private-label architectural paints, stains, varnishes, industrial products, wood finishes products, wood preservatives, applicators, corrosion inhibitors, aerosols, caulks, and adhesives to retailers, including home centers and hardware stores, and dedicated dealers and distributors. The Performance Coatings Group segment develops and sells industrial coatings for wood finishing and general industrial applications; automotive refinish products; protective and marine coatings; coil coatings; packaging coatings; and performance-based resins and colorants. This segment serves retailers, dealers, jobbers, licensees, and other third-party distributors. The company operates in North America, South America, the Caribbean, Europe, Asia, and Australia. The Sherwin-Williams Company was founded in 1866 and is headquartered in Cleveland, Ohio.",
       "Currency": "USD",
       "Price": 340.7699890136719,
-      "Target Price": 375.45834,
-      "Target Upside(%)": 10.179403147187482,
+      "Target Price": 377.125,
+      "Target Upside(%)": 10.66848964357292,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 63.70099999999999,
@@ -20066,8 +20066,8 @@
       "Business Summary": "The J. M. Smucker Company manufactures and markets branded food and beverage products worldwide. The company operates through five segments: U.S. Retail Coffee, U.S. Retail Frozen Handheld and Spreads, U.S. Retail Pet Foods, Sweet Baked Snacks, and Away From Home. It offers coffee, sweet baked goods, pet snacks, frozen handheld products, peanut butter, cat and dog food, fruit and specialty spreads, cookies, frozen sandwiches and snacks, hot beverages, portion control products, toppings and syrups, baking mixes and ingredients, and flour. The company provides its products under the Folgers, Café Bustelo, Dunkin', Jif, Smucker's, Uncrustables, Meow Mix, Milk-Bone, Pup-Peroni, Canine Carry Outs, Hostess, and 1850 brand names. It sells its products through direct sales and brokers to food retailers, club stores, discount and dollar stores, online retailers, pet specialty stores, distributors, drug stores, military commissaries, mass merchandisers, supermarket chains, national mass retailers, convenience stores, vending channels, and foodservice distributors and operators. The J. M. Smucker Company was founded in 1897 and is headquartered in Orrville, Ohio.",
       "Currency": "USD",
       "Price": 125.51000213623047,
-      "Target Price": 143.29411,
-      "Target Upside(%)": 14.169474592524,
+      "Target Price": 144.05882,
+      "Target Upside(%)": 14.778756711067832,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 3.9600000000000004,
@@ -20108,8 +20108,8 @@
       "Business Summary": "Skydance Corporation operates as a media and entertainment company worldwide. It operates in three segments: Studios, Direct-to-Consumer, and TV Media. The company operates CBS Television Network, a domestic broadcast television network; CBS Stations, a television station; international free-to-air networks comprising Network 10, Channel 5, Telefe, and Chilevisión; and domestic premium and basic cable networks, such as Nickelodeon, MTV, CMT, Comedy Central, BET, Paramount+ with SHOWTIME, Paramount Network, The Smithsonian Channel, BET Media Group, CBS Sports Network, and international extensions of these brands. It also provides domestic and international television studio operations, including CBS Studios, Paramount Television Studios, and Showtime; CBS Media Ventures, which produces and distributes first-run syndicated programming; and digital properties consist of CBS News and CBS Sports HQ. In addition, the company offers a portfolio of domestic and international pay and free streaming services, including Paramount+, Pluto TV, and BET+. Further, it produces and acquires films, series, and short-form content for release and licensing worldwide, including in theaters, on streaming services, on television, through home entertainment, and DVDs, Blu-ray; and operates a portfolio consisting of Paramount Pictures, Paramount Players, Paramount Animation, Nickelodeon Studio, and Miramax. It provides production, distribution, and advertising solutions. The company was formerly known as Paramount Skydance Corporation and changed its name to Skydance Corporation in October 2026. The company was founded in 1914 and is headquartered in New York, New York.",
       "Currency": "USD",
       "Price": 8.350000381469727,
-      "Target Price": 8.79211,
-      "Target Upside(%)": 5.29472572853289,
+      "Target Price": 8.73947,
+      "Target Upside(%)": 4.664306595656975,
       "Opinion Score": 3.0,
       "Opinion": "중립",
       "ROE(%)": -1.7489999999999999,
@@ -20360,8 +20360,8 @@
       "Business Summary": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The company provides solid state drives for desktop and notebook PCs, gaming consoles, and set top boxes; and flash-based embedded storage products for mobile phones, tablets, notebook PCs and other portable and wearable devices, automotive applications, Internet of Things, industrial, and connected home applications, as well as removable cards, universal serial bus drives, and wafers and components. It sells its products to computer manufacturers and original equipment manufacturers, datacenters, private cloud customers, cloud service providers, resellers, distributors, and retailers through its sales personnel, dealers, distributors, retailers, and subsidiaries. Sandisk Corporation was incorporated in 2024 and is based in Milpitas, California.",
       "Currency": "USD",
       "Price": 92.31999969482422,
-      "Target Price": 223.07292,
-      "Target Upside(%)": 141.63011345038626,
+      "Target Price": 220.44792,
+      "Target Upside(%)": 138.786742557105,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 141.174,
@@ -20453,7 +20453,7 @@
       "Gross Margin(%)": 83.378,
       "Profit Margin(%)": 8.0819994,
       "PER": 115.31895,
-      "Forward PER": 20.477654,
+      "Forward PER": 20.455389,
       "PBR": 2.9930787,
       "PSR": 9.373854,
       "Dividend Yield(%)": 0.0,
@@ -21158,8 +21158,8 @@
       "Business Summary": "Stryker Corporation operates as a medical technology company in the United States and internationally. It operates through two segments, MedSurg and Neurotechnology, and Orthopaedics. The MedSurg and Neurotechnology segment offers surgical equipment, patient and caregiver safety technologies, navigation systems, endoscopic and communications systems, patient handling, emergency medical equipment and intensive care disposable products, clinical communication and artificial intelligence-assisted virtual care platform technology, and minimally invasive products for the treatment of acute ischemic and hemorrhagic stroke and venous thromboembolism; traditional brain and open skull based surgical procedures products; and orthobiologic and biosurgery products, including synthetic bone grafts and vertebral augmentation products. The Orthopaedics segment provides implants for use in total joint replacements, such as hip, knee and shoulder, ankle, and trauma and extremities surgeries; and Mako Shoulder, which expands the smart robotics suite of applications. The company sells its products to doctors, hospitals, and other healthcare facilities through company-owned subsidiaries and branches, as well as third-party dealers and distributors in approximately 61 countries. Stryker Corporation was founded in 1941 and is headquartered in Portage, Michigan.",
       "Currency": "USD",
       "Price": 290.3500061035156,
-      "Target Price": 338.79553,
-      "Target Upside(%)": 16.685215387669917,
+      "Target Price": 339.0369,
+      "Target Upside(%)": 16.7683460902448,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 16.016,
@@ -21242,8 +21242,8 @@
       "Business Summary": "AT&T Inc. provides telecommunications and technology services worldwide. It operates through two segments, Communications and Latin America. The Communications segment offers wireless voice and data communications services; and sells handsets, wireless data cards, wireless computing devices, carrying cases/protective covers, and wireless chargers through its own company-owned stores, agents, and third-party retail stores. It also provides AT&T Dedicated Internet, fiber ethernet and broadband, fixed wireless, and hosted and managed professional services; and copper-based voice and data, Virtual Private Networks (VPN), wholesale, outsourcing, and IP, as well as customer premises equipment for multinational corporations, small and mid-sized businesses, governmental, and wholesale customers. In addition, this segment offers broadband services, including fiber connections, legacy telephony voice communication services, and other VoIP services and equipment to residential customers. This segment markets its communications services and products under the AT&T, AT&T Business, Cricket, AT&T PREPAID, AT&T Fiber, and AT&T Internet Air brand names. Its Latin America segment provides postpaid and prepaid wireless services in Mexico under the AT&T and Unefon brand names, as well as sells smartphones through its stores, agents and third-party retail stores. The company was formerly known as SBC Communications Inc. and changed its name to AT&T Inc. in 2005. AT&T Inc. was incorporated in 1983 and is based in Dallas, Texas.",
       "Currency": "USD",
       "Price": 23.6200008392334,
-      "Target Price": 27.36364,
-      "Target Upside(%)": 15.849445502763594,
+      "Target Price": 27.5,
+      "Target Upside(%)": 16.426752848889947,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 11.613,
@@ -21662,8 +21662,8 @@
       "Business Summary": "T-Mobile US, Inc., together with its subsidiaries, provides wireless communications services in the United States, Puerto Rico, and the United States Virgin Islands. The company offers voice, messaging, and data services to postpaid, prepaid, and wholesale and other services customers. It also provides wireless devices, including smartphones, wearables, tablets, home broadband gateways, headsets, and other mobile communication devices, as well as accessories; financing through equipment installment plans; reinsurance for device insurance policies and extended warranty contracts. The company offers services under the T-Mobile, Metro by T-Mobile, and Mint Mobile brands through its owned and operated retail stores, customer care channels, national retailers, and its websites, as well as through T-Mobile, Metro by T-Mobile, and Mint Mobile apps. It also sells devices to dealers and other third-party distributors for resale through independent third-party retail outlets and various third-party websites. The company has 700 MHz wireless spectrum licenses. It has strategic partnership with Serve Robotics Inc. for the deployment and commercialization of physical AI. The company was founded in 1994 and is headquartered in Bellevue, Washington. T-Mobile US, Inc. operates as a subsidiary of Deutsche Telekom AG.",
       "Currency": "USD",
       "Price": 164.9600067138672,
-      "Target Price": 222.83333,
-      "Target Upside(%)": 35.083244987081905,
+      "Target Price": 222.625,
+      "Target Upside(%)": 34.956953770107525,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 19.354,
@@ -22082,8 +22082,8 @@
       "Business Summary": "Tyson Foods, Inc., together with its subsidiaries, operates as a food products company worldwide. It operates through four segments: Beef, Pork, Chicken, and Prepared Foods. The company processes live fed cattle and hog; fabricates dressed beef and pork carcasses into primal and sub-primal meat cuts, as well as case ready beef and pork, and fully cooked meats; raises and processes chicken into fresh, frozen, and value-added chicken products, including breaded chicken strips, nuggets, patties, and other ready-to-fix or fully cooked chicken parts; and supplies poultry breeding stock. It also manufactures and markets frozen and refrigerated food products, including ready-to-eat sandwich, flame-grilled hamburger, Philly steak, pepperoni, bacon, breakfast sausage, turkey, lunchmeat, hot dogs, flour and corn tortilla products, appetizers, snacks, prepared meals, ethnic foods, side dishes, meat dishes, breadstick, and processed meats under the Tyson, Jimmy Dean, Hillshire Farm, Ball Park, Wright, Aidells, Gallo Salame, ibp, and State Fair brands. The company sells its products through its sales staff to grocery retailers, grocery wholesalers, meat distributors, warehouse club stores, military commissaries, industrial food processing companies, chain restaurants or their distributors, live markets, international export companies, and domestic distributors who serve restaurants and food service operations, such as plant and school cafeterias, convenience stores, hospitals, and other vendors, as well as through independent brokers and trading companies. Tyson Foods, Inc. was founded in 1935 and is headquartered in Springdale, Arkansas.",
       "Currency": "USD",
       "Price": 62.47999954223633,
-      "Target Price": 68.86923,
-      "Target Upside(%)": 10.226041140484599,
+      "Target Price": 69.17692,
+      "Target Upside(%)": 10.718502731800704,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 2.632,
@@ -22300,7 +22300,7 @@
       "Operating Margin(%)": 8.344,
       "Gross Margin(%)": 17.53,
       "Profit Margin(%)": 6.298999499999999,
-      "PER": 14.147483,
+      "PER": 14.021391,
       "Forward PER": 11.637352,
       "PBR": 1.6422741,
       "PSR": 0.8625714,
@@ -22376,8 +22376,8 @@
       "Business Summary": "United Airlines Holdings, Inc., through its subsidiaries, provides air transportation services in the United States, Canada, Atlantic, the Pacific, and Latin America. It transports people and cargo through its mainline and regional fleets. The company also offers ground handling, flight academy, frequent flyer award non-travel redemptions, and maintenance services for third parties. In addition, it provides freight and mail transportation services to commercial businesses, freight forwarders, logistics firms, and national postal services, as well as loyalty programs. The company distributes its products through direct channels, such as the Company's website and the Company's mobile app; and traditional travel agencies, online travel agencies, and other intermediaries. The company was formerly known as United Continental Holdings, Inc. and changed its name to United Airlines Holdings, Inc. in June 2019. United Airlines Holdings, Inc. was incorporated in 1968 and is based in Chicago, Illinois.",
       "Currency": "USD",
       "Price": 106.81999969482422,
-      "Target Price": 151.3913,
-      "Target Upside(%)": 41.72561358595044,
+      "Target Price": 151.65218,
+      "Target Upside(%)": 41.9698375147515,
       "Opinion Score": 5.0,
       "Opinion": "강력매수",
       "ROE(%)": 22.312,
@@ -22628,8 +22628,8 @@
       "Business Summary": "Union Pacific Corporation, through its subsidiary, Union Pacific Railroad Company, operates in the railroad business in the United States. It offers transportation services for grain and grain products, fertilizers, food and refrigerated products, and coal and renewables to grain processors, animal feeders, and ethanol and renewable biofuel producers; and construction products, industrial chemicals, plastics, forest products, specialized products, metals and ores, petroleum, liquid petroleum gases, soda ash, and sand, as well as finished automobiles, automotive parts, and merchandise in intermodal containers. The company was founded in 1862 and is headquartered in Omaha, Nebraska.",
       "Currency": "USD",
       "Price": 281.9200134277344,
-      "Target Price": 332.45834,
-      "Target Upside(%)": 17.92647707333497,
+      "Target Price": 332.20834,
+      "Target Upside(%)": 17.837799438512093,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 38.747,
@@ -22754,8 +22754,8 @@
       "Business Summary": "U.S. Bancorp, a financial services holding company, provides various financial services to individuals, businesses, institutional organizations, governmental entities, and other financial institutions in the United States. The company operates through Wealth, Corporate, Commercial and Institutional Banking; Consumer and Business Banking; Payment Services; and Treasury and Corporate Support segments. It offers depository services, including checking accounts, savings accounts, and time certificate contracts; and lending services, such as traditional credit products and credit card services, lease financing and import/export trade, agricultural finance, asset-backed lending, and other products. The company also provides cash management, capital markets, and trust and investment management services; and ancillary services comprising capital markets, treasury management, and receivable lock-box collection services to corporate and governmental entity customers. In addition, it offers asset management and fiduciary services for individuals, estates, foundations, business corporations, and charitable organizations; and investment and insurance products to its customers principally within its domestic markets, as well as fund administration services to mutual and other funds. Further, the company provides corporate and purchasing card, and corporate trust services; and credit card services, merchant and ATM processing, mortgage banking, insurance, brokerage and leasing services. U.S. Bancorp was founded in 1863 and is headquartered in Minneapolis, Minnesota.",
       "Currency": "USD",
       "Price": 52.400001525878906,
-      "Target Price": 68.22727,
-      "Target Upside(%)": 30.20470994891946,
+      "Target Price": 68.45455,
+      "Target Upside(%)": 30.638450394304286,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 12.843001000000001,
@@ -22922,8 +22922,8 @@
       "Business Summary": "Valero Energy Corporation manufactures, markets, and sells petroleum-based and low-carbon liquid transportation fuels and petrochemical products in the United States, Canada, the United Kingdom, Ireland, Latin America, Mexico, Peru, and internationally. It operates through three segments: Refining, Renewable Diesel, and Ethanol. The company produces California Reformulated Gasoline Blendstock for Oxygenate Blending (CARBOB) and Conventional Blendstock for Oxygenate Blending (CBOB) gasolines, CARB diesel, diesel, jet fuel, heating oil, and asphalt; feedstocks; aromatics; sulfur and residual fuel oil; intermediate oils; and sulfur, sweet, and sour crude oils. It sells its refined products through wholesale rack and bulk markets; and through outlets under the Valero, Beacon, Diamond Shamrock, Shamrock, Ultramar, and Texaco brands. The company also owns and operates renewable diesel and ethanol plants, as well as produces and sells renewable diesel, renewable naphtha, and neat sustainable aviation fuel under the Diamond Green Diesel brand name. In addition, it offers ethanol and various co-products, including dry distillers grains, syrup, and inedible distillers corn oil to animal feed customers. The company was formerly known as Valero Refining and Marketing Company and changed its name to Valero Energy Corporation in August 1997. Valero Energy Corporation was founded in 1980 and is headquartered in San Antonio, Texas.",
       "Currency": "USD",
       "Price": 357.3599853515625,
-      "Target Price": 398.27686,
-      "Target Upside(%)": 11.449763914721567,
+      "Target Price": 396.99115,
+      "Target Upside(%)": 11.089983846246598,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 46.872002,
@@ -23510,8 +23510,8 @@
       "Business Summary": "Verizon Communications Inc., through its subsidiaries, engages in the provision of communications, technology, information, and streaming products and services to consumers, businesses, and governmental entities worldwide. It operates in two segments, Verizon Consumer Group (Consumer) and Verizon Business Group (Business). The Consumer segment provides wireless services across the wireless networks in the United States under the Verizon and TracFone brands and through wholesale and other arrangements; and fixed wireless access (FWA) broadband through its wireless networks, as well as related equipment and devices, such as smartphones, tablets, smartwatches, and other wireless-enabled connected devices. The segment also offers wireline services in the Mid-Atlantic and Northeastern United States, as well as Washington D.C. through its fiber-optic network, Verizon Fios product portfolio, and a copper-based network. The Business segment provides wireless and wireline communications services and products, including FWA and wireline broadband, advanced communication services, corporate networking, security and managed network, local and long-distance voice, and network access services to deliver various IoT services and products to businesses, government customers, and wireless and wireline carriers in the United States and internationally. The company distributes its products and services through direct channels, company-operated stores, digital and omnichannel platforms, indirect agents, business solution resellers, and national retailers. The company was formerly known as Bell Atlantic Corporation and changed its name to Verizon Communications Inc. in June 2000. Verizon Communications Inc. was incorporated in 1983 and is headquartered in New York, New York.",
       "Currency": "USD",
       "Price": 50.11000061035156,
-      "Target Price": 49.95455,
-      "Target Upside(%)": -0.3102187356977426,
+      "Target Price": 50.31818,
+      "Target Upside(%)": 0.4154447956750351,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 15.787,
@@ -23680,8 +23680,8 @@
       "Price": 365.1000061035156,
       "Target Price": 569.5,
       "Target Upside(%)": 55.98465912885564,
-      "Opinion Score": 5.0,
-      "Opinion": "강력매수",
+      "Opinion Score": 4.0,
+      "Opinion": "매수추천",
       "ROE(%)": 129.596,
       "Operating Margin(%)": 40.884998,
       "Gross Margin(%)": 52.603,
@@ -23896,7 +23896,7 @@
       "Operating Margin(%)": 36.632999999999996,
       "Gross Margin(%)": 63.051,
       "Profit Margin(%)": 24.659,
-      "PER": 28.389765,
+      "PER": 27.734617,
       "Forward PER": 28.37033,
       "PBR": 5.746732,
       "PSR": 7.1114693,
@@ -24098,8 +24098,8 @@
       "Business Summary": "Willis Towers Watson Public Limited Company operates as an advisory, broking, and solutions company worldwide. The company operates through two segments: Health, Wealth & Career and Risk & Broking. It offers strategy and design consulting, plan management service and support, broking and administration services for health, wellbeing, and other group benefit programs, including medical, dental, disability, life, voluntary benefits, and other coverages; actuarial support, plan design, and administrative services for pension and retirement savings plans; retirement consulting services and solutions; and integrated solutions that consists of investment discretionary management, pension administration, core actuarial, and communication and change management assistance services. The company also provides advice, data, software, and products to address clients' total rewards and talent issues; and risk advice, insurance brokerage, and consulting services in the areas of property and casualty, affinity, risk and analytics, aerospace, construction, global markets direct and facultative, financial, executive and professional risks, credit risk solutions, crisis management, surety, marine, and natural resources. In addition, it offers software and technology, risk and capital management, products and product pricing, financial and regulatory reporting, financial and capital modeling, M&A, outsourcing, and business management services. The company was formerly known as Willis Group Holdings Public Limited Company and changed its name to Willis Towers Watson Public Limited Company in January 2016. Willis Towers Watson Public Limited Company was founded in 1828 and is based in London, the United Kingdom.",
       "Currency": "USD",
       "Price": 345.1199951171875,
-      "Target Price": 384.89474,
-      "Target Upside(%)": 11.524903061413983,
+      "Target Price": 387.78946,
+      "Target Upside(%)": 12.363660606892356,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 20.179,
@@ -24204,8 +24204,8 @@
       "Total Revenue": 7268730880.0,
       "Net Income": 377864992.0,
       "Free Cashflow": 377973248.0,
-      "52W High": 129.34,
-      "52W High Gap(%)": -36.77903460409277,
+      "52W High": 128.74,
+      "52W High Gap(%)": -36.4843897443946,
       "Above MA50": true,
       "Above MA200": false,
       "MA50": 80.46219955444336,
@@ -24434,16 +24434,16 @@
       "Business Summary": "ExxonMobil Holdings Corporation engages in the exploration and production of crude oil and natural gas in the United States, Canada, and internationally. The company operates through Upstream, Energy Products, Chemical Products, and Specialty Products segments. Its Upstream segment explores for and produces crude oil and natural gas. The Energy Products segment offers fuels, aromatics, and catalysts, as well as licensing services. Its Chemical Products segment manufactures and sells olefins, polyolefins, and intermediates. The Specialty Products segment offers finished lubricants, basestocks, waxes, synthetics, elastomers, and resins. It is also involved in the manufacture, trade, transport, and sale of crude oil, natural gas, petroleum products, petrochemicals, and other specialty products; and pursuit of lower-emission and business opportunities, including carbon capture and storage, hydrogen, lower-emission fuels, Proxxima resin systems, carbon materials, low-carbon data center, and lithium. In addition, the company offers aviation fuel. It sells its products under the Exxon, Esso, and Mobil brands. The company was formerly known as Exxon Mobil Corporation and changed its name to ExxonMobil Holdings Corporation in July 2026. ExxonMobil Holdings Corporation was founded in 1870 and is headquartered in Spring, Texas.",
       "Currency": "USD",
       "Price": 154.30999755859375,
-      "Target Price": 183.34782,
-      "Target Upside(%)": 18.817849070589343,
+      "Target Price": 183.56522,
+      "Target Upside(%)": 18.958734303846803,
       "Opinion Score": 4.0,
       "Opinion": "매수추천",
       "ROE(%)": 15.528,
       "Operating Margin(%)": 12.875,
       "Gross Margin(%)": 29.808,
       "Profit Margin(%)": 10.463000000000001,
-      "PER": 15.875514,
-      "Forward PER": 12.6503725,
+      "PER": 15.446446,
+      "Forward PER": 12.666986,
       "PBR": 2.3682797,
       "PSR": 1.6213626,
       "Dividend Yield(%)": 285.0,
@@ -387403,1514 +387403,6 @@
         "close": 101.94999694824219,
         "ma50": 106.4802001953125,
         "ma200": 93.7227997970581
-      }
-    ],
-    "GE": [
-      {
-        "date": "2025-12-19",
-        "close": 307.2099914550781,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-12-22",
-        "close": 314.7300109863281,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-12-23",
-        "close": 315.5299987792969,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-12-24",
-        "close": 316.75,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-12-26",
-        "close": 315.1400146484375,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-12-29",
-        "close": 311.5799865722656,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-12-30",
-        "close": 311.7900085449219,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2025-12-31",
-        "close": 308.0299987792969,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-02",
-        "close": 320.75,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-05",
-        "close": 324.32000732421875,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-06",
-        "close": 327.5400085449219,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-07",
-        "close": 323.6400146484375,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-08",
-        "close": 314.44000244140625,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-09",
-        "close": 321.5899963378906,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-12",
-        "close": 324.1700134277344,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-13",
-        "close": 327.2300109863281,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-14",
-        "close": 318.8800048828125,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-15",
-        "close": 319.94000244140625,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-16",
-        "close": 325.1199951171875,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-20",
-        "close": 312.3399963378906,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-21",
-        "close": 318.5,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-22",
-        "close": 295.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-23",
-        "close": 293.8699951171875,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-26",
-        "close": 295.05999755859375,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-27",
-        "close": 297.4700012207031,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-28",
-        "close": 292.4800109863281,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-29",
-        "close": 298.8599853515625,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-01-30",
-        "close": 306.7900085449219,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-02",
-        "close": 308.7099914550781,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-03",
-        "close": 309.92999267578125,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-04",
-        "close": 308.3399963378906,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-05",
-        "close": 306.3699951171875,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-06",
-        "close": 321.0,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-09",
-        "close": 316.739990234375,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-10",
-        "close": 316.3299865722656,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-11",
-        "close": 313.7300109863281,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-12",
-        "close": 312.8900146484375,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-13",
-        "close": 315.4100036621094,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-17",
-        "close": 327.0799865722656,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-18",
-        "close": 329.5799865722656,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-19",
-        "close": 334.739990234375,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-20",
-        "close": 343.2200012207031,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-23",
-        "close": 338.989990234375,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-24",
-        "close": 345.6400146484375,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-25",
-        "close": 342.8900146484375,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-26",
-        "close": 340.8399963378906,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-02-27",
-        "close": 342.260009765625,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-02",
-        "close": 345.739990234375,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-03",
-        "close": 334.1400146484375,
-        "ma50": null,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-04",
-        "close": 339.80999755859375,
-        "ma50": 319.06260070800784,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-05",
-        "close": 326.989990234375,
-        "ma50": 319.45820068359376,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-06",
-        "close": 323.1099853515625,
-        "ma50": 319.62580017089846,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-09",
-        "close": 321.92999267578125,
-        "ma50": 319.7538000488281,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-10",
-        "close": 326.5199890136719,
-        "ma50": 319.9491998291016,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-11",
-        "close": 325.1499938964844,
-        "ma50": 320.1493994140625,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-12",
-        "close": 306.70001220703125,
-        "ma50": 320.05179992675784,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-13",
-        "close": 299.69000244140625,
-        "ma50": 319.8097998046875,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-16",
-        "close": 304.0,
-        "ma50": 319.72919982910156,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-17",
-        "close": 302.0899963378906,
-        "ma50": 319.3559997558594,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-18",
-        "close": 300.9599914550781,
-        "ma50": 318.88879943847655,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-19",
-        "close": 291.6099853515625,
-        "ma50": 318.1701989746094,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-20",
-        "close": 286.7900085449219,
-        "ma50": 317.4331988525391,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-23",
-        "close": 291.5400085449219,
-        "ma50": 316.9751989746094,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-24",
-        "close": 290.6300048828125,
-        "ma50": 316.35599914550784,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-25",
-        "close": 296.55999755859375,
-        "ma50": 315.803798828125,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-26",
-        "close": 285.239990234375,
-        "ma50": 314.96399841308596,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-27",
-        "close": 282.80999755859375,
-        "ma50": 314.2425982666016,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-30",
-        "close": 273.25,
-        "ma50": 313.3087982177734,
-        "ma200": null
-      },
-      {
-        "date": "2026-03-31",
-        "close": 283.7699890136719,
-        "ma50": 312.48179809570314,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-01",
-        "close": 292.67999267578125,
-        "ma50": 312.0885980224609,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-02",
-        "close": 281.1600036621094,
-        "ma50": 311.3417980957031,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-06",
-        "close": 288.69000244140625,
-        "ma50": 311.21559814453127,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-07",
-        "close": 288.6000061035156,
-        "ma50": 311.1101983642578,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-08",
-        "close": 308.05999755859375,
-        "ma50": 311.3701983642578,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-09",
-        "close": 313.0199890136719,
-        "ma50": 311.6811981201172,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-10",
-        "close": 308.3500061035156,
-        "ma50": 311.99859802246095,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-13",
-        "close": 311.8999938964844,
-        "ma50": 312.2593981933594,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-14",
-        "close": 318.0,
-        "ma50": 312.4835980224609,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-15",
-        "close": 313.92999267578125,
-        "ma50": 312.587998046875,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-16",
-        "close": 298.2900085449219,
-        "ma50": 312.35519836425783,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-17",
-        "close": 304.1300048828125,
-        "ma50": 312.27099853515625,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-20",
-        "close": 303.6000061035156,
-        "ma50": 312.2155987548828,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-21",
-        "close": 286.7300109863281,
-        "ma50": 311.5301989746094,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-22",
-        "close": 276.2900085449219,
-        "ma50": 310.7211993408203,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-23",
-        "close": 282.3399963378906,
-        "ma50": 310.0413995361328,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-24",
-        "close": 284.6000061035156,
-        "ma50": 309.45879943847655,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-27",
-        "close": 284.55999755859375,
-        "ma50": 308.8921990966797,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-28",
-        "close": 289.20001220703125,
-        "ma50": 308.3679992675781,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-29",
-        "close": 283.57000732421875,
-        "ma50": 307.4977996826172,
-        "ma200": null
-      },
-      {
-        "date": "2026-04-30",
-        "close": 289.92999267578125,
-        "ma50": 306.7047998046875,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-01",
-        "close": 286.510009765625,
-        "ma50": 305.7402001953125,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-04",
-        "close": 280.5199890136719,
-        "ma50": 304.4861999511719,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-05",
-        "close": 286.67999267578125,
-        "ma50": 303.44,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-06",
-        "close": 305.8299865722656,
-        "ma50": 302.64379943847655,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-07",
-        "close": 302.6300048828125,
-        "ma50": 301.8385992431641,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-08",
-        "close": 297.1499938964844,
-        "ma50": 300.9647991943359,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-11",
-        "close": 300.7699890136719,
-        "ma50": 300.1349987792969,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-12",
-        "close": 297.45001220703125,
-        "ma50": 299.16919921875,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-13",
-        "close": 294.7099914550781,
-        "ma50": 298.38059875488284,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-14",
-        "close": 291.5400085449219,
-        "ma50": 297.4151989746094,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-15",
-        "close": 281.5299987792969,
-        "ma50": 296.5059991455078,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-18",
-        "close": 285.989990234375,
-        "ma50": 295.76359924316404,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-19",
-        "close": 285.2799987792969,
-        "ma50": 295.03059936523437,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-20",
-        "close": 300.1700134277344,
-        "ma50": 294.50359985351565,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-21",
-        "close": 301.760009765625,
-        "ma50": 294.0358001708984,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-22",
-        "close": 302.8399963378906,
-        "ma50": 293.95859985351564,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-26",
-        "close": 314.489990234375,
-        "ma50": 294.254599609375,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-27",
-        "close": 317.2099914550781,
-        "ma50": 294.51879943847655,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-28",
-        "close": 320.82000732421875,
-        "ma50": 294.8933996582031,
-        "ma200": null
-      },
-      {
-        "date": "2026-05-29",
-        "close": 323.760009765625,
-        "ma50": 295.3494000244141,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-01",
-        "close": 324.6000061035156,
-        "ma50": 296.00920043945314,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-02",
-        "close": 317.7200012207031,
-        "ma50": 296.62780029296874,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-03",
-        "close": 314.6400146484375,
-        "ma50": 297.08980041503906,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-04",
-        "close": 327.6499938964844,
-        "ma50": 297.8302001953125,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-05",
-        "close": 328.0,
-        "ma50": 298.4590002441406,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-08",
-        "close": 322.0400085449219,
-        "ma50": 299.19500061035154,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-09",
-        "close": 330.44000244140625,
-        "ma50": 300.1476007080078,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-10",
-        "close": 318.7099914550781,
-        "ma50": 301.0568005371094,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-11",
-        "close": 332.760009765625,
-        "ma50": 302.03660095214843,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-12",
-        "close": 335.29998779296875,
-        "ma50": 302.88900085449217,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-15",
-        "close": 342.260009765625,
-        "ma50": 304.1110009765625,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-16",
-        "close": 351.7300109863281,
-        "ma50": 305.3718011474609,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-17",
-        "close": 357.0299987792969,
-        "ma50": 306.7404010009766,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-18",
-        "close": 357.6400146484375,
-        "ma50": 307.73200134277346,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-22",
-        "close": 355.1199951171875,
-        "ma50": 308.5740014648438,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-23",
-        "close": 356.4700012207031,
-        "ma50": 309.5364013671875,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-24",
-        "close": 365.8800048828125,
-        "ma50": 310.6160015869141,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-25",
-        "close": 371.3599853515625,
-        "ma50": 311.68320129394533,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-26",
-        "close": 369.0,
-        "ma50": 312.7846014404297,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-29",
-        "close": 373.7099914550781,
-        "ma50": 314.2930010986328,
-        "ma200": null
-      },
-      {
-        "date": "2026-06-30",
-        "close": 373.7300109863281,
-        "ma50": 315.6850012207031,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-01",
-        "close": 374.94000244140625,
-        "ma50": 317.11180114746094,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-02",
-        "close": 377.5199890136719,
-        "ma50": 318.9276007080078,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-06",
-        "close": 378.67999267578125,
-        "ma50": 320.975400390625,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-07",
-        "close": 366.9800109863281,
-        "ma50": 322.66820068359374,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-08",
-        "close": 356.0299987792969,
-        "ma50": 324.0968005371094,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-09",
-        "close": 359.0400085449219,
-        "ma50": 325.5864007568359,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-10",
-        "close": 359.2699890136719,
-        "ma50": 326.98780029296876,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-13",
-        "close": 353.4200134277344,
-        "ma50": 328.3848004150391,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-14",
-        "close": 353.7300109863281,
-        "ma50": 329.66080078125,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-15",
-        "close": 360.3500061035156,
-        "ma50": 331.1376007080078,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-16",
-        "close": 345.7300109863281,
-        "ma50": 332.4418011474609,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-17",
-        "close": 348.8299865722656,
-        "ma50": 333.68480102539064,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-20",
-        "close": 341.29998779296875,
-        "ma50": 334.3942010498047,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-21",
-        "close": 340.70001220703125,
-        "ma50": 335.15560119628907,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-22",
-        "close": 341.19000244140625,
-        "ma50": 336.0364013671875,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-23",
-        "close": 349.0,
-        "ma50": 337.0010015869141,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-24",
-        "close": 353.7300109863281,
-        "ma50": 338.1266015625,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-27",
-        "close": 361.6099853515625,
-        "ma50": 339.4646014404297,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-28",
-        "close": 363.5899963378906,
-        "ma50": 340.90560119628907,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-29",
-        "close": 350.6300048828125,
-        "ma50": 342.28760131835935,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-30",
-        "close": 355.0400085449219,
-        "ma50": 343.6686016845703,
-        "ma200": null
-      },
-      {
-        "date": "2026-07-31",
-        "close": 360.07000732421875,
-        "ma50": 345.1644018554687,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-03",
-        "close": 368.92999267578125,
-        "ma50": 346.5396014404297,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-04",
-        "close": 377.2799987792969,
-        "ma50": 348.0500012207031,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-05",
-        "close": 381.2200012207031,
-        "ma50": 349.6176013183594,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-06",
-        "close": 374.54998779296875,
-        "ma50": 350.81880126953126,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-07",
-        "close": 370.0799865722656,
-        "ma50": 351.876201171875,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-10",
-        "close": 366.70001220703125,
-        "ma50": 352.79380126953123,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-11",
-        "close": 368.05999755859375,
-        "ma50": 353.67980102539065,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-12",
-        "close": 365.3299865722656,
-        "ma50": 354.4944006347656,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-13",
-        "close": 360.6400146484375,
-        "ma50": 355.3528009033203,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-14",
-        "close": 368.3800048828125,
-        "ma50": 356.4276007080078,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-17",
-        "close": 369.42999267578125,
-        "ma50": 357.26320068359377,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-18",
-        "close": 375.0899963378906,
-        "ma50": 358.2050006103516,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-19",
-        "close": 356.2300109863281,
-        "ma50": 358.8888006591797,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-20",
-        "close": 344.6400146484375,
-        "ma50": 359.1728009033203,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-21",
-        "close": 348.3699951171875,
-        "ma50": 359.7660009765625,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-24",
-        "close": 341.8399963378906,
-        "ma50": 359.9476007080078,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-25",
-        "close": 349.5400085449219,
-        "ma50": 360.2324011230469,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-26",
-        "close": 354.3900146484375,
-        "ma50": 360.4750012207031,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-27",
-        "close": 342.7300109863281,
-        "ma50": 360.2950012207031,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-28",
-        "close": 342.5799865722656,
-        "ma50": 360.0060009765625,
-        "ma200": null
-      },
-      {
-        "date": "2026-08-31",
-        "close": 335.7099914550781,
-        "ma50": 359.5674005126953,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-01",
-        "close": 331.0899963378906,
-        "ma50": 359.08680053710935,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-02",
-        "close": 329.5,
-        "ma50": 358.54740051269533,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-03",
-        "close": 333.4800109863281,
-        "ma50": 357.89940063476564,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-04",
-        "close": 337.1199951171875,
-        "ma50": 357.2146008300781,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-08",
-        "close": 334.9100036621094,
-        "ma50": 356.5328009033203,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-09",
-        "close": 325.4200134277344,
-        "ma50": 355.56700134277344,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-10",
-        "close": 324.1499938964844,
-        "ma50": 354.57540100097657,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-11",
-        "close": 323.6600036621094,
-        "ma50": 353.54980102539065,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-14",
-        "close": 317.55999755859375,
-        "ma50": 352.35060119628906,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-15",
-        "close": 307.04998779296875,
-        "ma50": 350.9180010986328,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-16",
-        "close": 312.8999938964844,
-        "ma50": 349.8364007568359,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-17",
-        "close": 313.4700012207031,
-        "ma50": 348.9852008056641,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-18",
-        "close": 314.2699890136719,
-        "ma50": 348.08980041503906,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-21",
-        "close": 319.010009765625,
-        "ma50": 347.28460083007815,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-22",
-        "close": 319.2200012207031,
-        "ma50": 346.6006005859375,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-23",
-        "close": 319.79998779296875,
-        "ma50": 345.9220001220703,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-24",
-        "close": 319.7799987792969,
-        "ma50": 345.11059997558596,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-25",
-        "close": 327.0899963378906,
-        "ma50": 344.7377996826172,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-28",
-        "close": 318.239990234375,
-        "ma50": 344.12599975585937,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-29",
-        "close": 317.8900146484375,
-        "ma50": 343.6578002929688,
-        "ma200": null
-      },
-      {
-        "date": "2026-09-30",
-        "close": 312.2900085449219,
-        "ma50": 343.08960021972655,
-        "ma200": null
-      },
-      {
-        "date": "2026-10-01",
-        "close": 312.3900146484375,
-        "ma50": 342.5136004638672,
-        "ma200": null
-      },
-      {
-        "date": "2026-10-02",
-        "close": 309.55999755859375,
-        "ma50": 341.72480041503906,
-        "ma200": null
-      },
-      {
-        "date": "2026-10-05",
-        "close": 306.3399963378906,
-        "ma50": 340.7770001220703,
-        "ma200": null
-      },
-      {
-        "date": "2026-10-06",
-        "close": 309.3900146484375,
-        "ma50": 339.7326007080078,
-        "ma200": null
-      },
-      {
-        "date": "2026-10-07",
-        "close": 303.6199951171875,
-        "ma50": 338.53320068359375,
-        "ma200": 323.979150390625
-      },
-      {
-        "date": "2026-10-08",
-        "close": 305.6199951171875,
-        "ma50": 337.63300048828125,
-        "ma200": 323.97120040893554
-      },
-      {
-        "date": "2026-10-09",
-        "close": 308.20001220703125,
-        "ma50": 336.6962005615234,
-        "ma200": 323.93855041503906
-      },
-      {
-        "date": "2026-10-12",
-        "close": 308.6400146484375,
-        "ma50": 335.6676007080078,
-        "ma200": 323.90410049438475
-      },
-      {
-        "date": "2026-10-13",
-        "close": 307.6300048828125,
-        "ma50": 334.44160095214846,
-        "ma200": 323.85850051879885
-      },
-      {
-        "date": "2026-10-14",
-        "close": 307.0199890136719,
-        "ma50": 333.0364007568359,
-        "ma200": 323.817900390625
-      },
-      {
-        "date": "2026-10-15",
-        "close": 312.0,
-        "ma50": 331.65200073242187,
-        "ma200": 323.8200004577637
-      },
-      {
-        "date": "2026-10-16",
-        "close": 313.8299865722656,
-        "ma50": 330.43760070800784,
-        "ma200": 323.8302003479004
-      },
-      {
-        "date": "2026-10-19",
-        "close": 311.2799987792969,
-        "ma50": 329.26160095214846,
-        "ma200": 323.8464503479004
-      },
-      {
-        "date": "2026-10-20",
-        "close": 299.8699951171875,
-        "ma50": 327.92500061035156,
-        "ma200": 323.74205032348635
-      },
-      {
-        "date": "2026-10-21",
-        "close": 295.8800048828125,
-        "ma50": 326.4814007568359,
-        "ma200": 323.5998503112793
-      },
-      {
-        "date": "2026-10-22",
-        "close": 293.5400085449219,
-        "ma50": 325.04560119628906,
-        "ma200": 323.4298503112793
-      },
-      {
-        "date": "2026-10-23",
-        "close": 285.6400146484375,
-        "ma50": 323.54560119628906,
-        "ma200": 323.23985031127927
-      },
-      {
-        "date": "2026-10-26",
-        "close": 288.42999267578125,
-        "ma50": 321.94660095214846,
-        "ma200": 323.1098002624512
-      },
-      {
-        "date": "2026-10-27",
-        "close": 297.6600036621094,
-        "ma50": 320.511201171875,
-        "ma200": 322.99015029907224
-      },
-      {
-        "date": "2026-10-28",
-        "close": 301.1300048828125,
-        "ma50": 319.0320013427734,
-        "ma200": 322.87495025634763
-      },
-      {
-        "date": "2026-10-29",
-        "close": 313.04998779296875,
-        "ma50": 318.16840087890625,
-        "ma200": 322.80405014038087
-      },
-      {
-        "date": "2026-10-30",
-        "close": 301.79998779296875,
-        "ma50": 317.31160034179686,
-        "ma200": 322.71865005493163
-      },
-      {
-        "date": "2026-11-02",
-        "close": 315.7799987792969,
-        "ma50": 316.65980041503906,
-        "ma200": 322.6978500366211
-      },
-      {
-        "date": "2026-11-03",
-        "close": 320.6700134277344,
-        "ma50": 316.23640075683596,
-        "ma200": 322.6756001281738
-      },
-      {
-        "date": "2026-11-04",
-        "close": 329.45001220703125,
-        "ma50": 315.8346008300781,
-        "ma200": 322.7611502075195
-      },
-      {
-        "date": "2026-11-05",
-        "close": 314.7300109863281,
-        "ma50": 315.0414007568359,
-        "ma200": 322.7423002624512
-      },
-      {
-        "date": "2026-11-06",
-        "close": 323.239990234375,
-        "ma50": 314.6516003417969,
-        "ma200": 322.88350021362305
-      },
-      {
-        "date": "2026-11-09",
-        "close": 335.5400085449219,
-        "ma50": 314.51080078125,
-        "ma200": 323.0918502807617
-      },
-      {
-        "date": "2026-11-10",
-        "close": 337.9100036621094,
-        "ma50": 314.55480102539065,
-        "ma200": 323.3061003112793
-      },
-      {
-        "date": "2026-11-11",
-        "close": 342.75,
-        "ma50": 314.78800109863283,
-        "ma200": 323.5325003051758
-      },
-      {
-        "date": "2026-11-12",
-        "close": 330.8599853515625,
-        "ma50": 314.81520080566406,
-        "ma200": 323.72440017700194
-      },
-      {
-        "date": "2026-11-13",
-        "close": 331.80999755859375,
-        "ma50": 314.78180053710935,
-        "ma200": 323.88915023803713
-      },
-      {
-        "date": "2026-11-16",
-        "close": 325.17999267578125,
-        "ma50": 314.5430004882812,
-        "ma200": 323.9811001586914
-      },
-      {
-        "date": "2026-11-17",
-        "close": 326.3999938964844,
-        "ma50": 314.37280029296875,
-        "ma200": 324.0695501708984
-      },
-      {
-        "date": "2026-11-18",
-        "close": 328.1000061035156,
-        "ma50": 314.42640014648435,
-        "ma200": 324.1604002380371
-      },
-      {
-        "date": "2026-11-19",
-        "close": 318.8800048828125,
-        "ma50": 314.3210003662109,
-        "ma200": 324.2131002807617
-      },
-      {
-        "date": "2026-11-20",
-        "close": 309.6199951171875,
-        "ma50": 314.0402001953125,
-        "ma200": 324.2293502807617
-      },
-      {
-        "date": "2026-11-23",
-        "close": 321.260009765625,
-        "ma50": 314.1142004394531,
-        "ma200": 324.2306503295898
-      },
-      {
-        "date": "2026-11-24",
-        "close": 318.0299987792969,
-        "ma50": 314.3338006591797,
-        "ma200": 324.23710037231444
-      },
-      {
-        "date": "2026-11-25",
-        "close": 316.9800109863281,
-        "ma50": 314.41540100097654,
-        "ma200": 324.24035049438476
-      },
-      {
-        "date": "2026-11-27",
-        "close": 323.94000244140625,
-        "ma50": 314.62480102539064,
-        "ma200": 324.29140045166014
-      },
-      {
-        "date": "2026-11-30",
-        "close": 331.70001220703125,
-        "ma50": 314.9734014892578,
-        "ma200": 324.3854504394531
-      },
-      {
-        "date": "2026-12-01",
-        "close": 337.010009765625,
-        "ma50": 315.3334014892578,
-        "ma200": 324.4934504699707
-      },
-      {
-        "date": "2026-12-02",
-        "close": 338.1600036621094,
-        "ma50": 315.71220153808594,
-        "ma200": 324.5488505554199
-      },
-      {
-        "date": "2026-12-03",
-        "close": 339.5400085449219,
-        "ma50": 316.107001953125,
-        "ma200": 324.59865066528323
-      },
-      {
-        "date": "2026-12-04",
-        "close": 336.82000732421875,
-        "ma50": 316.44780212402344,
-        "ma200": 324.6090507507324
-      },
-      {
-        "date": "2026-12-07",
-        "close": 332.6099853515625,
-        "ma50": 316.5582019042969,
-        "ma200": 324.5560006713867
-      },
-      {
-        "date": "2026-12-08",
-        "close": 334.7099914550781,
-        "ma50": 316.8876019287109,
-        "ma200": 324.53460067749023
-      },
-      {
-        "date": "2026-12-09",
-        "close": 346.1199951171875,
-        "ma50": 317.45220153808594,
-        "ma200": 324.537000579834
-      },
-      {
-        "date": "2026-12-10",
-        "close": 335.0,
-        "ma50": 317.9064013671875,
-        "ma200": 324.4975505065918
-      },
-      {
-        "date": "2026-12-11",
-        "close": 346.19000244140625,
-        "ma50": 318.58240112304685,
-        "ma200": 324.52430053710935
-      },
-      {
-        "date": "2026-12-14",
-        "close": 338.3999938964844,
-        "ma50": 319.15920104980466,
-        "ma200": 324.5050004577637
-      },
-      {
-        "date": "2026-12-15",
-        "close": 329.1499938964844,
-        "ma50": 319.6154010009766,
-        "ma200": 324.4220504760742
-      },
-      {
-        "date": "2026-12-16",
-        "close": 320.20001220703125,
-        "ma50": 319.83160095214845,
-        "ma200": 324.3523504638672
-      },
-      {
-        "date": "2026-12-17",
-        "close": 331.8500061035156,
-        "ma50": 320.396201171875,
-        "ma200": 324.3125505065918
-      },
-      {
-        "date": "2026-12-18",
-        "close": 339.44000244140625,
-        "ma50": 321.0726013183594,
-        "ma200": 324.37480056762695
       }
     ],
     "GEHC": [
