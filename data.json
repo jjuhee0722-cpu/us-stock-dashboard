@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T17:37:51+00:00",
+    "generatedAt": "2026-12-26T21:40:33+00:00",
     "source": "Yahoo Finance via yfinance",
     "refreshCadence": "GitHub Actions schedule: every 3 hours",
     "universe": "S&P 500 구성종목 + 주요 ETF + 추가 티커 + 한국 주요 종목/ETF",
@@ -7810,7 +7810,7 @@
       "Operating Margin(%)": 12.931999999999999,
       "Gross Margin(%)": 31.268,
       "Profit Margin(%)": 10.2,
-      "PER": 35.194294,
+      "PER": 35.723675,
       "Forward PER": 24.344759,
       "PBR": 6.120279,
       "PSR": 3.6283693,
